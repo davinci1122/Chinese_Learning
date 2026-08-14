@@ -1,0 +1,15 @@
+[
+  { "hanzi": "网球", "meaning": "テニス" },
+  { "hanzi": "棒球", "meaning": "野球" },
+  { "hanzi": "足球", "meaning": "サッカー" },
+  { "hanzi": "篮球", "meaning": "バスケットボール" },
+  { "hanzi": "羽毛球", "meaning": "バドミントン" },
+  { "hanzi": "高尔夫球", "meaning": "ゴルフ" },
+  { "hanzi": "太极拳", "meaning": "太極拳" },
+  { "hanzi": "体操", "meaning": "体操" },
+  { "hanzi": "游泳", "meaning": "水泳" },
+  { "hanzi": "滑冰", "meaning": "スケート" },
+  { "hanzi": "奥运会", "meaning": "オリンピック" },
+  { "hanzi": "残奥会", "meaning": "パラリンピック" },
+  { "hanzi": "运动员", "meaning": "選手・アスリート" }
+]

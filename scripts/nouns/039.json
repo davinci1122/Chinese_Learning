@@ -1,0 +1,19 @@
+[
+  { "hanzi": "太阳", "meaning": "太陽" },
+  { "hanzi": "地球", "meaning": "地球" },
+  { "hanzi": "宇宙", "meaning": "宇宙" },
+  { "hanzi": "天气", "meaning": "天気" },
+  { "hanzi": "气温", "meaning": "気温" },
+  { "hanzi": "温度", "meaning": "温度" },
+  { "hanzi": "湿度", "meaning": "湿度" },
+  { "hanzi": "阴天", "meaning": "曇り" },
+  { "hanzi": "梅雨", "meaning": "梅雨" },
+  { "hanzi": "台风", "meaning": "台風" },
+  { "hanzi": "洪水", "meaning": "洪水" },
+  { "hanzi": "高气压", "meaning": "高気圧" },
+  { "hanzi": "低气压", "meaning": "低気圧" },
+  { "hanzi": "沙尘暴", "meaning": "砂嵐" },
+  { "hanzi": "雾霾", "meaning": "スモッグ・大気汚染" },
+  { "hanzi": "地震", "meaning": "地震" },
+  { "hanzi": "海啸", "meaning": "津波" }
+]

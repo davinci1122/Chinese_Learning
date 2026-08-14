@@ -143,6 +143,7 @@ if (mode === 'inspect') {
     ids = readdirSync(TR).filter((f) => f.endsWith('.json')).map((f) => f.replace('.json', '')).sort();
   }
   mkdirSync(CLIPS, { recursive: true });
+  const NOUNS = join(ROOT, 'scripts', 'nouns');
 
   const words = [];
   const seen = new Set(); // dedup same headword within a subgroup (noun overview vs sub-tracks)
@@ -152,6 +153,8 @@ if (mode === 'inspect') {
       console.log(`no transcript ${id}`);
       continue;
     }
+    // tracks with an authored noun list are handled below, not by the sentence parser
+    if (existsSync(join(NOUNS, `${id}.json`))) continue;
     const m = meta.get(id) ?? {};
     const srcMp3 = join(AUDIO, `${id}.mp3`);
     const entries = parseEntries(loadSegments(trPath));
@@ -206,6 +209,47 @@ if (mode === 'inspect') {
       });
     }
     console.log(`${id}: ${entries.length} entries`);
+  }
+
+  // ---- authored noun word-lists: scripts/nouns/<track>.json = [{hanzi, meaning, example?, jp?}] ----
+  if (existsSync(NOUNS)) {
+    for (const f of readdirSync(NOUNS).filter((f) => f.endsWith('.json')).sort()) {
+      const tid = f.replace('.json', '');
+      const list = JSON.parse(readFileSync(join(NOUNS, f), 'utf8'));
+      const m = meta.get(tid) ?? {};
+      const src = join(AUDIO, `${tid}.mp3`);
+      const segMap = new Map(); // t2s(word) -> transcript segment (for audio timing)
+      if (existsSync(join(TR, `${tid}.json`))) {
+        for (const s of loadSegments(join(TR, `${tid}.json`))) {
+          const k = t2s(s.text).replace(/\s/g, '');
+          if (!segMap.has(k)) segMap.set(k, s);
+        }
+      }
+      let n = 0;
+      let matched = 0;
+      for (const it of list) {
+        n++;
+        const wid = `n${tid}-${String(n).padStart(2, '0')}`;
+        const seg = segMap.get(it.hanzi);
+        let wordClip = null;
+        if (seg) {
+          matched++;
+          const wc = `clips/${wid}-w.mp3`;
+          cut(src, seg.from, seg.to, join(ROOT, 'app', 'public', wc), 0.12, 0.12);
+          wordClip = '/' + wc;
+        }
+        words.push({
+          id: wid, section: tid, group: m.group ?? '名詞', subgroup: m.subgroup ?? null,
+          source: m.title ?? '', hanzi: it.hanzi, pinyin: py(it.hanzi),
+          katakana: pinyinToKatakana(pyArrNone(it.hanzi)), meaning: it.meaning,
+          example: it.example
+            ? { hanzi: it.example, pinyin: py(it.example), katakana: pinyinToKatakana(pyArrNone(it.example)), jp: it.jp ?? null }
+            : null,
+          wordClip, exampleClip: null,
+        });
+      }
+      console.log(`nouns ${tid}: ${list.length} (audio matched ${matched})`);
+    }
   }
 
   writeFileSync(OUT, JSON.stringify({ book: '新ゼロからスタート中国語単語 BASIC 1000', count: words.length, words }, null, 2) + '\n');

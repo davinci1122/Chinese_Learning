@@ -1,0 +1,18 @@
+[
+  { "hanzi": "冷饮", "meaning": "冷たい飲み物" },
+  { "hanzi": "温饮", "meaning": "温かい飲み物" },
+  { "hanzi": "可乐", "meaning": "コーラ" },
+  { "hanzi": "红茶", "meaning": "紅茶" },
+  { "hanzi": "花茶", "meaning": "ジャスミン茶（花茶）" },
+  { "hanzi": "绿茶", "meaning": "緑茶" },
+  { "hanzi": "黑茶", "meaning": "黒茶" },
+  { "hanzi": "乌龙茶", "meaning": "ウーロン茶" },
+  { "hanzi": "矿泉水", "meaning": "ミネラルウォーター" },
+  { "hanzi": "白开水", "meaning": "白湯（さゆ）" },
+  { "hanzi": "苹果汁", "meaning": "りんごジュース" },
+  { "hanzi": "番茄汁", "meaning": "トマトジュース" },
+  { "hanzi": "白酒", "meaning": "パイチュウ（中国の蒸留酒）" },
+  { "hanzi": "红酒", "meaning": "赤ワイン" },
+  { "hanzi": "绍兴酒", "meaning": "紹興酒" },
+  { "hanzi": "啤酒", "meaning": "ビール" }
+]

@@ -1,0 +1,18 @@
+[
+  { "hanzi": "早饭", "meaning": "朝食" },
+  { "hanzi": "午饭", "meaning": "昼食" },
+  { "hanzi": "晚饭", "meaning": "夕食" },
+  { "hanzi": "中餐", "meaning": "中華料理" },
+  { "hanzi": "西餐", "meaning": "西洋料理" },
+  { "hanzi": "米饭", "meaning": "ご飯・ライス" },
+  { "hanzi": "馒头", "meaning": "マントウ（中華蒸しパン）" },
+  { "hanzi": "粥", "meaning": "おかゆ" },
+  { "hanzi": "面条", "meaning": "麺（ラーメン）" },
+  { "hanzi": "面包", "meaning": "パン" },
+  { "hanzi": "包子", "meaning": "肉まん" },
+  { "hanzi": "饺子", "meaning": "餃子" },
+  { "hanzi": "锅贴", "meaning": "焼き餃子" },
+  { "hanzi": "烧麦", "meaning": "シューマイ" },
+  { "hanzi": "炒饭", "meaning": "チャーハン" },
+  { "hanzi": "奶酪", "meaning": "チーズ" }
+]
