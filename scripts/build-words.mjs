@@ -98,6 +98,7 @@ function buildEntry(e, corr) {
 }
 
 function cut(srcMp3, ms0, ms1, out, padHead = 0.05, padTail = 0.15) {
+  if (existsSync(out)) return; // reuse existing clip (text-only fixes stay fast)
   const s = Math.max(0, ms0 / 1000 - padHead);
   const dur = (ms1 - ms0) / 1000 + padHead + padTail;
   spawnSync(
