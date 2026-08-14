@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 800
+			},
+			"text": "人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,800",
+				"to": "00:00:02,780"
+			},
+			"offsets": {
+				"from": 800,
+				"to": 2780
+			},
+			"text": "男人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,780",
+				"to": "00:00:04,920"
+			},
+			"offsets": {
+				"from": 2780,
+				"to": 4920
+			},
+			"text": "男人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,920",
+				"to": "00:00:06,220"
+			},
+			"offsets": {
+				"from": 4920,
+				"to": 6220
+			},
+			"text": "男性"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,220",
+				"to": "00:00:08,920"
+			},
+			"offsets": {
+				"from": 6220,
+				"to": 8920
+			},
+			"text": "女人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,920",
+				"to": "00:00:10,960"
+			},
+			"offsets": {
+				"from": 8920,
+				"to": 10960
+			},
+			"text": "女人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,960",
+				"to": "00:00:12,300"
+			},
+			"offsets": {
+				"from": 10960,
+				"to": 12300
+			},
+			"text": "女性"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,300",
+				"to": "00:00:14,920"
+			},
+			"offsets": {
+				"from": 12300,
+				"to": 14920
+			},
+			"text": "妇女"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,920",
+				"to": "00:00:17,120"
+			},
+			"offsets": {
+				"from": 14920,
+				"to": 17120
+			},
+			"text": "女人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,120",
+				"to": "00:00:18,400"
+			},
+			"offsets": {
+				"from": 17120,
+				"to": 18400
+			},
+			"text": "女性"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,400",
+				"to": "00:00:21,200"
+			},
+			"offsets": {
+				"from": 18400,
+				"to": 21200
+			},
+			"text": "老大爷"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,200",
+				"to": "00:00:23,340"
+			},
+			"offsets": {
+				"from": 21200,
+				"to": 23340
+			},
+			"text": "おじいさん"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,340",
+				"to": "00:00:26,100"
+			},
+			"offsets": {
+				"from": 23340,
+				"to": 26100
+			},
+			"text": "老大娘"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,100",
+				"to": "00:00:28,300"
+			},
+			"offsets": {
+				"from": 26100,
+				"to": 28300
+			},
+			"text": "おばあさん"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:30,880"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 30880
+			},
+			"text": "大人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,880",
+				"to": "00:00:32,720"
+			},
+			"offsets": {
+				"from": 30880,
+				"to": 32720
+			},
+			"text": "大人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,720",
+				"to": "00:00:33,900"
+			},
+			"offsets": {
+				"from": 32720,
+				"to": 33900
+			},
+			"text": "成人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,900",
+				"to": "00:00:36,600"
+			},
+			"offsets": {
+				"from": 33900,
+				"to": 36600
+			},
+			"text": "児童"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,600",
+				"to": "00:00:39,320"
+			},
+			"offsets": {
+				"from": 36600,
+				"to": 39320
+			},
+			"text": "子供"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,320",
+				"to": "00:00:42,000"
+			},
+			"offsets": {
+				"from": 39320,
+				"to": 42000
+			},
+			"text": "男子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,000",
+				"to": "00:00:45,000"
+			},
+			"offsets": {
+				"from": 42000,
+				"to": 45000
+			},
+			"text": "男子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,000",
+				"to": "00:00:49,620"
+			},
+			"offsets": {
+				"from": 45000,
+				"to": 49620
+			},
+			"text": "息子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,620",
+				"to": "00:00:53,860"
+			},
+			"offsets": {
+				"from": 49620,
+				"to": 53860
+			},
+			"text": "娘"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,860",
+				"to": "00:00:56,680"
+			},
+			"offsets": {
+				"from": 53860,
+				"to": 56680
+			},
+			"text": "孫子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,680",
+				"to": "00:00:58,200"
+			},
+			"offsets": {
+				"from": 56680,
+				"to": 58200
+			},
+			"text": "孫"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,200",
+				"to": "00:01:00,800"
+			},
+			"offsets": {
+				"from": 58200,
+				"to": 60800
+			},
+			"text": "孫女"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,800",
+				"to": "00:01:02,800"
+			},
+			"offsets": {
+				"from": 60800,
+				"to": 62800
+			},
+			"text": "孫娘"
+		}
+	]
+}

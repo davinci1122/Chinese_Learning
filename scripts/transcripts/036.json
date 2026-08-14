@@ -1,0 +1,439 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1200
+			},
+			"text": "動物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:03,260"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 3260
+			},
+			"text": "動物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,260",
+				"to": "00:00:08,040"
+			},
+			"offsets": {
+				"from": 3260,
+				"to": 8040
+			},
+			"text": "老鼠"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,040",
+				"to": "00:00:10,000"
+			},
+			"offsets": {
+				"from": 8040,
+				"to": 10000
+			},
+			"text": "ネズミ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,000",
+				"to": "00:00:12,240"
+			},
+			"offsets": {
+				"from": 10000,
+				"to": 12240
+			},
+			"text": "牛"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,240",
+				"to": "00:00:17,200"
+			},
+			"offsets": {
+				"from": 12240,
+				"to": 17200
+			},
+			"text": "老虎"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,200",
+				"to": "00:00:18,260"
+			},
+			"offsets": {
+				"from": 17200,
+				"to": 18260
+			},
+			"text": "虎"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,260",
+				"to": "00:00:20,700"
+			},
+			"offsets": {
+				"from": 18260,
+				"to": 20700
+			},
+			"text": "蛇"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,700",
+				"to": "00:00:22,200"
+			},
+			"offsets": {
+				"from": 20700,
+				"to": 22200
+			},
+			"text": "蛇"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,200",
+				"to": "00:00:24,600"
+			},
+			"offsets": {
+				"from": 22200,
+				"to": 24600
+			},
+			"text": "羊"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,600",
+				"to": "00:00:26,500"
+			},
+			"offsets": {
+				"from": 24600,
+				"to": 26500
+			},
+			"text": "羊"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,500",
+				"to": "00:00:29,100"
+			},
+			"offsets": {
+				"from": 26500,
+				"to": 29100
+			},
+			"text": "猴子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,100",
+				"to": "00:00:31,100"
+			},
+			"offsets": {
+				"from": 29100,
+				"to": 31100
+			},
+			"text": "猿"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,100",
+				"to": "00:00:32,900"
+			},
+			"offsets": {
+				"from": 31100,
+				"to": 32900
+			},
+			"text": "鸡"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,900",
+				"to": "00:00:35,000"
+			},
+			"offsets": {
+				"from": 32900,
+				"to": 35000
+			},
+			"text": "鶏"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,000",
+				"to": "00:00:37,300"
+			},
+			"offsets": {
+				"from": 35000,
+				"to": 37300
+			},
+			"text": "狗"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,300",
+				"to": "00:00:40,000"
+			},
+			"offsets": {
+				"from": 37300,
+				"to": 40000
+			},
+			"text": "犬"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,000",
+				"to": "00:00:43,000"
+			},
+			"offsets": {
+				"from": 40000,
+				"to": 43000
+			},
+			"text": "豬"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,000",
+				"to": "00:00:45,700"
+			},
+			"offsets": {
+				"from": 43000,
+				"to": 45700
+			},
+			"text": "狮子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,700",
+				"to": "00:00:47,700"
+			},
+			"offsets": {
+				"from": 45700,
+				"to": 47700
+			},
+			"text": "ライオン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,700",
+				"to": "00:00:50,100"
+			},
+			"offsets": {
+				"from": 47700,
+				"to": 50100
+			},
+			"text": "大象"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,100",
+				"to": "00:00:54,000"
+			},
+			"offsets": {
+				"from": 50100,
+				"to": 54000
+			},
+			"text": "猫"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,000",
+				"to": "00:00:55,700"
+			},
+			"offsets": {
+				"from": 54000,
+				"to": 55700
+			},
+			"text": "猫"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,700",
+				"to": "00:00:58,200"
+			},
+			"offsets": {
+				"from": 55700,
+				"to": 58200
+			},
+			"text": "鸟"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,200",
+				"to": "00:00:59,800"
+			},
+			"offsets": {
+				"from": 58200,
+				"to": 59800
+			},
+			"text": "鳥"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,800",
+				"to": "00:01:02,300"
+			},
+			"offsets": {
+				"from": 59800,
+				"to": 62300
+			},
+			"text": "うや"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,300",
+				"to": "00:01:04,300"
+			},
+			"offsets": {
+				"from": 62300,
+				"to": 64300
+			},
+			"text": "カラス"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,300",
+				"to": "00:01:06,500"
+			},
+			"offsets": {
+				"from": 64300,
+				"to": 66500
+			},
+			"text": "蛇"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,500",
+				"to": "00:01:08,500"
+			},
+			"offsets": {
+				"from": 66500,
+				"to": 68500
+			},
+			"text": "鳥"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,500",
+				"to": "00:01:10,800"
+			},
+			"offsets": {
+				"from": 68500,
+				"to": 70800
+			},
+			"text": "鴨"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,800",
+				"to": "00:01:12,800"
+			},
+			"offsets": {
+				"from": 70800,
+				"to": 72800
+			},
+			"text": "アヒル"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,800",
+				"to": "00:01:15,100"
+			},
+			"offsets": {
+				"from": 72800,
+				"to": 75100
+			},
+			"text": "蝦"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,100",
+				"to": "00:01:16,800"
+			},
+			"offsets": {
+				"from": 75100,
+				"to": 76800
+			},
+			"text": "エビ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,800",
+				"to": "00:01:19,400"
+			},
+			"offsets": {
+				"from": 76800,
+				"to": 79400
+			},
+			"text": "螃蟹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,400",
+				"to": "00:01:20,100"
+			},
+			"offsets": {
+				"from": 79400,
+				"to": 80100
+			},
+			"text": "蟹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,100",
+				"to": "00:01:22,100"
+			},
+			"offsets": {
+				"from": 80100,
+				"to": 82100
+			},
+			"text": "蟹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,100",
+				"to": "00:01:22,200"
+			},
+			"offsets": {
+				"from": 82100,
+				"to": 82200
+			},
+			"text": "蟹"
+		}
+	]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "chinese-learning-tools",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Build tooling: transcribe audio (whisper) -> words.json (t2s + pinyin + katakana + clips)",
+  "dependencies": {
+    "opencc-js": "^1.0.5",
+    "pinyin-pro": "^3.25.0"
+  }
+}

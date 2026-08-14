@@ -1,0 +1,395 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3840
+			},
+			"text": "名詞、住、趣味、ニュース"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,840",
+				"to": "00:00:06,020"
+			},
+			"offsets": {
+				"from": 3840,
+				"to": 6020
+			},
+			"text": "音樂會"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,020",
+				"to": "00:00:08,220"
+			},
+			"offsets": {
+				"from": 6020,
+				"to": 8220
+			},
+			"text": "コンサート"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,220",
+				"to": "00:00:12,500"
+			},
+			"offsets": {
+				"from": 8220,
+				"to": 12500
+			},
+			"text": "音樂會七點開演"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,500",
+				"to": "00:00:15,400"
+			},
+			"offsets": {
+				"from": 12500,
+				"to": 15400
+			},
+			"text": "京劇"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,400",
+				"to": "00:00:17,340"
+			},
+			"offsets": {
+				"from": 15400,
+				"to": 17340
+			},
+			"text": "強劇"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,340",
+				"to": "00:00:21,000"
+			},
+			"offsets": {
+				"from": 17340,
+				"to": 21000
+			},
+			"text": "他是京劇演員"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,000",
+				"to": "00:00:24,380"
+			},
+			"offsets": {
+				"from": 21000,
+				"to": 24380
+			},
+			"text": "乒乓球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,380",
+				"to": "00:00:26,380"
+			},
+			"offsets": {
+				"from": 24380,
+				"to": 26380
+			},
+			"text": "卓球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,380",
+				"to": "00:00:30,360"
+			},
+			"offsets": {
+				"from": 27380,
+				"to": 30360
+			},
+			"text": "乒乓球很普及"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,360",
+				"to": "00:00:33,360"
+			},
+			"offsets": {
+				"from": 30360,
+				"to": 33360
+			},
+			"text": "比賽"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,360",
+				"to": "00:00:35,180"
+			},
+			"offsets": {
+				"from": 33360,
+				"to": 35180
+			},
+			"text": "試合"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,180",
+				"to": "00:00:39,840"
+			},
+			"offsets": {
+				"from": 35180,
+				"to": 39840
+			},
+			"text": "比賽已經開始了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,840",
+				"to": "00:00:42,180"
+			},
+			"offsets": {
+				"from": 39840,
+				"to": 42180
+			},
+			"text": "教練"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,180",
+				"to": "00:00:45,080"
+			},
+			"offsets": {
+				"from": 42180,
+				"to": 45080
+			},
+			"text": "コーチ、監督"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,080",
+				"to": "00:00:49,140"
+			},
+			"offsets": {
+				"from": 45080,
+				"to": 49140
+			},
+			"text": "教練是外國人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,140",
+				"to": "00:00:51,820"
+			},
+			"offsets": {
+				"from": 49140,
+				"to": 51820
+			},
+			"text": "媒體"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,820",
+				"to": "00:00:57,360"
+			},
+			"offsets": {
+				"from": 51820,
+				"to": 57360
+			},
+			"text": "媒體有很大"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,360",
+				"to": "00:00:59,140"
+			},
+			"offsets": {
+				"from": 57360,
+				"to": 59140
+			},
+			"text": "很大的影響力"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,140",
+				"to": "00:01:02,060"
+			},
+			"offsets": {
+				"from": 59140,
+				"to": 62060
+			},
+			"text": "電影"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,060",
+				"to": "00:01:03,840"
+			},
+			"offsets": {
+				"from": 62060,
+				"to": 63840
+			},
+			"text": "映画"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,840",
+				"to": "00:01:07,480"
+			},
+			"offsets": {
+				"from": 63840,
+				"to": 67480
+			},
+			"text": "電影的市場很大"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,480",
+				"to": "00:01:10,360"
+			},
+			"offsets": {
+				"from": 67480,
+				"to": 70360
+			},
+			"text": "綜藝"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,360",
+				"to": "00:01:12,840"
+			},
+			"offsets": {
+				"from": 70360,
+				"to": 72840
+			},
+			"text": "バラエティ番組"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,840",
+				"to": "00:01:14,620"
+			},
+			"offsets": {
+				"from": 72840,
+				"to": 74620
+			},
+			"text": "頻道"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,620",
+				"to": "00:01:17,060"
+			},
+			"offsets": {
+				"from": 74620,
+				"to": 77060
+			},
+			"text": "チャンネル"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,060",
+				"to": "00:01:20,740"
+			},
+			"offsets": {
+				"from": 77060,
+				"to": 80740
+			},
+			"text": "這是綜藝頻道"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,740",
+				"to": "00:01:23,960"
+			},
+			"offsets": {
+				"from": 80740,
+				"to": 83960
+			},
+			"text": "電視劇"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,960",
+				"to": "00:01:25,760"
+			},
+			"offsets": {
+				"from": 83960,
+				"to": 85760
+			},
+			"text": "ドラマ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,760",
+				"to": "00:01:28,520"
+			},
+			"offsets": {
+				"from": 85760,
+				"to": 88520
+			},
+			"text": "這個電視劇"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,520",
+				"to": "00:01:30,200"
+			},
+			"offsets": {
+				"from": 88520,
+				"to": 90200
+			},
+			"text": "很有意思"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,200",
+				"to": "00:01:33,440"
+			},
+			"offsets": {
+				"from": 90200,
+				"to": 93440
+			},
+			"text": "直轄市"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,440",
+				"to": "00:01:39,700"
+			},
+			"offsets": {
+				"from": 93440,
+				"to": 99700
+			},
+			"text": "中国有四個直轄市"
+		}
+	]
+}

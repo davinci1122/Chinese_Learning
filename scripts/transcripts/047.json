@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,200"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3200
+			},
+			"text": "名刺4 ショッピング"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,200",
+				"to": "00:00:05,760"
+			},
+			"offsets": {
+				"from": 3200,
+				"to": 5760
+			},
+			"text": "精品女装"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,760",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 5760,
+				"to": 8000
+			},
+			"text": "婦人服"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:11,860"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 11860
+			},
+			"text": "精品女装在二楼"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,860",
+				"to": "00:00:14,860"
+			},
+			"offsets": {
+				"from": 11860,
+				"to": 14860
+			},
+			"text": "旗袍"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,860",
+				"to": "00:00:17,100"
+			},
+			"offsets": {
+				"from": 14860,
+				"to": 17100
+			},
+			"text": "China Dores"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,100",
+				"to": "00:00:21,260"
+			},
+			"offsets": {
+				"from": 17100,
+				"to": 21260
+			},
+			"text": "我想定做一件旗袍"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,260",
+				"to": "00:00:24,520"
+			},
+			"offsets": {
+				"from": 21260,
+				"to": 24520
+			},
+			"text": "连衣裙"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,520",
+				"to": "00:00:26,680"
+			},
+			"offsets": {
+				"from": 24520,
+				"to": 26680
+			},
+			"text": "One Piece"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,800",
+				"to": "00:00:29,800"
+			},
+			"offsets": {
+				"from": 27800,
+				"to": 29800
+			},
+			"text": "这件连衣裙"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,800",
+				"to": "00:00:31,200"
+			},
+			"offsets": {
+				"from": 29800,
+				"to": 31200
+			},
+			"text": "很高雅"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,200",
+				"to": "00:00:34,100"
+			},
+			"offsets": {
+				"from": 31200,
+				"to": 34100
+			},
+			"text": "大衣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,100",
+				"to": "00:00:35,940"
+			},
+			"offsets": {
+				"from": 34100,
+				"to": 35940
+			},
+			"text": "コート"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,940",
+				"to": "00:00:40,300"
+			},
+			"offsets": {
+				"from": 35940,
+				"to": 40300
+			},
+			"text": "我想试一下这件大衣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,300",
+				"to": "00:00:43,320"
+			},
+			"offsets": {
+				"from": 40300,
+				"to": 43320
+			},
+			"text": "蓝色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,320",
+				"to": "00:00:44,800"
+			},
+			"offsets": {
+				"from": 43320,
+				"to": 44800
+			},
+			"text": "青"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,800",
+				"to": "00:00:48,020"
+			},
+			"offsets": {
+				"from": 44800,
+				"to": 48020
+			},
+			"text": "有蓝色的吗"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,020",
+				"to": "00:00:50,740"
+			},
+			"offsets": {
+				"from": 48020,
+				"to": 50740
+			},
+			"text": "紫色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,740",
+				"to": "00:00:52,240"
+			},
+			"offsets": {
+				"from": 50740,
+				"to": 52240
+			},
+			"text": "紫"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,240",
+				"to": "00:00:56,440"
+			},
+			"offsets": {
+				"from": 52240,
+				"to": 56440
+			},
+			"text": "我要这件紫色的"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,440",
+				"to": "00:00:59,600"
+			},
+			"offsets": {
+				"from": 56440,
+				"to": 59600
+			},
+			"text": "收银台"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,600",
+				"to": "00:01:01,320"
+			},
+			"offsets": {
+				"from": 59600,
+				"to": 61320
+			},
+			"text": "レジ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,320",
+				"to": "00:01:03,480"
+			},
+			"offsets": {
+				"from": 61320,
+				"to": 63480
+			},
+			"text": "请问"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,480",
+				"to": "00:01:06,060"
+			},
+			"offsets": {
+				"from": 63480,
+				"to": 66060
+			},
+			"text": "收银台在哪儿"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,060",
+				"to": "00:01:08,600"
+			},
+			"offsets": {
+				"from": 66060,
+				"to": 68600
+			},
+			"text": "名牌"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,600",
+				"to": "00:01:10,640"
+			},
+			"offsets": {
+				"from": 68600,
+				"to": 70640
+			},
+			"text": "ブランド"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,640",
+				"to": "00:01:14,420"
+			},
+			"offsets": {
+				"from": 70640,
+				"to": 74420
+			},
+			"text": "他喜欢这个名牌"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,420",
+				"to": "00:01:17,720"
+			},
+			"offsets": {
+				"from": 74420,
+				"to": 77720
+			},
+			"text": "信用卡"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,720",
+				"to": "00:01:20,260"
+			},
+			"offsets": {
+				"from": 77720,
+				"to": 80260
+			},
+			"text": "クレジットカード"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,260",
+				"to": "00:01:24,160"
+			},
+			"offsets": {
+				"from": 80260,
+				"to": 84160
+			},
+			"text": "可以用信用卡吗"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,160",
+				"to": "00:01:27,240"
+			},
+			"offsets": {
+				"from": 84160,
+				"to": 87240
+			},
+			"text": "便利店"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,240",
+				"to": "00:01:29,980"
+			},
+			"offsets": {
+				"from": 87240,
+				"to": 89980
+			},
+			"text": "コンビニエンスストア"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,980",
+				"to": "00:01:34,600"
+			},
+			"offsets": {
+				"from": 89980,
+				"to": 94600
+			},
+			"text": "附近有两家便利店"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,600",
+				"to": "00:01:35,440"
+			},
+			"offsets": {
+				"from": 94600,
+				"to": 95440
+			},
+			"text": "附近有两家便利店"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,440",
+				"to": "00:01:35,540"
+			},
+			"offsets": {
+				"from": 95440,
+				"to": 95540
+			},
+			"text": "附近有两家便利店"
+		}
+	]
+}

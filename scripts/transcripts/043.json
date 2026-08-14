@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,160"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1160
+			},
+			"text": "果物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,160",
+				"to": "00:00:03,400"
+			},
+			"offsets": {
+				"from": 1160,
+				"to": 3400
+			},
+			"text": "仙果"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,400",
+				"to": "00:00:05,400"
+			},
+			"offsets": {
+				"from": 3400,
+				"to": 5400
+			},
+			"text": "果物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,400",
+				"to": "00:00:08,140"
+			},
+			"offsets": {
+				"from": 5400,
+				"to": 8140
+			},
+			"text": "苹果"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,140",
+				"to": "00:00:10,060"
+			},
+			"offsets": {
+				"from": 8140,
+				"to": 10060
+			},
+			"text": "りんご"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,060",
+				"to": "00:00:12,600"
+			},
+			"offsets": {
+				"from": 10060,
+				"to": 12600
+			},
+			"text": "橘子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,600",
+				"to": "00:00:14,800"
+			},
+			"offsets": {
+				"from": 12600,
+				"to": 14800
+			},
+			"text": "みかん"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,800",
+				"to": "00:00:17,000"
+			},
+			"offsets": {
+				"from": 14800,
+				"to": 17000
+			},
+			"text": "草莓"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,000",
+				"to": "00:00:18,880"
+			},
+			"offsets": {
+				"from": 17000,
+				"to": 18880
+			},
+			"text": "いちご"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,880",
+				"to": "00:00:21,120"
+			},
+			"offsets": {
+				"from": 18880,
+				"to": 21120
+			},
+			"text": "梨"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,120",
+				"to": "00:00:25,380"
+			},
+			"offsets": {
+				"from": 21120,
+				"to": 25380
+			},
+			"text": "葡萄"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,380",
+				"to": "00:00:27,160"
+			},
+			"offsets": {
+				"from": 25380,
+				"to": 27160
+			},
+			"text": "ぶどう"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,160",
+				"to": "00:00:29,500"
+			},
+			"offsets": {
+				"from": 27160,
+				"to": 29500
+			},
+			"text": "桃"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,500",
+				"to": "00:00:31,180"
+			},
+			"offsets": {
+				"from": 29500,
+				"to": 31180
+			},
+			"text": "桃"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,180",
+				"to": "00:00:33,840"
+			},
+			"offsets": {
+				"from": 31180,
+				"to": 33840
+			},
+			"text": "甜瓜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,840",
+				"to": "00:00:36,300"
+			},
+			"offsets": {
+				"from": 33840,
+				"to": 36300
+			},
+			"text": "メロン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,300",
+				"to": "00:00:38,140"
+			},
+			"offsets": {
+				"from": 36300,
+				"to": 38140
+			},
+			"text": "菠萝"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,140",
+				"to": "00:00:40,800"
+			},
+			"offsets": {
+				"from": 38140,
+				"to": 40800
+			},
+			"text": "パイナップル"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,800",
+				"to": "00:00:43,060"
+			},
+			"offsets": {
+				"from": 40800,
+				"to": 43060
+			},
+			"text": "香蕉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,060",
+				"to": "00:00:44,880"
+			},
+			"offsets": {
+				"from": 43060,
+				"to": 44880
+			},
+			"text": "バナナ"
+		}
+	]
+}

@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,460"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2460
+			},
+			"text": "季節 祝祭日"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,460",
+				"to": "00:00:04,620"
+			},
+			"offsets": {
+				"from": 2460,
+				"to": 4620
+			},
+			"text": "春天"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,620",
+				"to": "00:00:06,080"
+			},
+			"offsets": {
+				"from": 4620,
+				"to": 6080
+			},
+			"text": "春"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,080",
+				"to": "00:00:08,960"
+			},
+			"offsets": {
+				"from": 6080,
+				"to": 8960
+			},
+			"text": "夏天"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,960",
+				"to": "00:00:10,520"
+			},
+			"offsets": {
+				"from": 8960,
+				"to": 10520
+			},
+			"text": "夏"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,520",
+				"to": "00:00:13,520"
+			},
+			"offsets": {
+				"from": 10520,
+				"to": 13520
+			},
+			"text": "秋天"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,520",
+				"to": "00:00:15,020"
+			},
+			"offsets": {
+				"from": 13520,
+				"to": 15020
+			},
+			"text": "秋"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,020",
+				"to": "00:00:17,860"
+			},
+			"offsets": {
+				"from": 15020,
+				"to": 17860
+			},
+			"text": "冬天"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,860",
+				"to": "00:00:19,440"
+			},
+			"offsets": {
+				"from": 17860,
+				"to": 19440
+			},
+			"text": "冬"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,440",
+				"to": "00:00:22,180"
+			},
+			"offsets": {
+				"from": 19440,
+				"to": 22180
+			},
+			"text": "暑假"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,180",
+				"to": "00:00:24,940"
+			},
+			"offsets": {
+				"from": 22180,
+				"to": 24940
+			},
+			"text": "夏休み"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,940",
+				"to": "00:00:27,300"
+			},
+			"offsets": {
+				"from": 24940,
+				"to": 27300
+			},
+			"text": "節假日"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,300",
+				"to": "00:00:29,520"
+			},
+			"offsets": {
+				"from": 27300,
+				"to": 29520
+			},
+			"text": "祝祭日"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,520",
+				"to": "00:00:32,360"
+			},
+			"offsets": {
+				"from": 29520,
+				"to": 32360
+			},
+			"text": "新年"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,360",
+				"to": "00:00:35,400"
+			},
+			"offsets": {
+				"from": 32360,
+				"to": 35400
+			},
+			"text": "新年 正月"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,400",
+				"to": "00:00:38,080"
+			},
+			"offsets": {
+				"from": 35400,
+				"to": 38080
+			},
+			"text": "元旦"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,080",
+				"to": "00:00:43,240"
+			},
+			"offsets": {
+				"from": 38080,
+				"to": 43240
+			},
+			"text": "国慶節"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,240",
+				"to": "00:00:45,360"
+			},
+			"offsets": {
+				"from": 43240,
+				"to": 45360
+			},
+			"text": "国慶節"
+		}
+	]
+}

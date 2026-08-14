@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,240"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1240
+			},
+			"text": "金融"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,240",
+				"to": "00:00:03,440"
+			},
+			"offsets": {
+				"from": 1240,
+				"to": 3440
+			},
+			"text": "人民幣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,440",
+				"to": "00:00:05,780"
+			},
+			"offsets": {
+				"from": 3440,
+				"to": 5780
+			},
+			"text": "人民元"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,780",
+				"to": "00:00:08,360"
+			},
+			"offsets": {
+				"from": 5780,
+				"to": 8360
+			},
+			"text": "港幣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,360",
+				"to": "00:00:10,620"
+			},
+			"offsets": {
+				"from": 8360,
+				"to": 10620
+			},
+			"text": "香港ドル"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,620",
+				"to": "00:00:13,140"
+			},
+			"offsets": {
+				"from": 10620,
+				"to": 13140
+			},
+			"text": "台幣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,140",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 13140,
+				"to": 16000
+			},
+			"text": "台湾ドル"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,000",
+				"to": "00:00:17,940"
+			},
+			"offsets": {
+				"from": 16000,
+				"to": 17940
+			},
+			"text": "美金"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,940",
+				"to": "00:00:20,600"
+			},
+			"offsets": {
+				"from": 17940,
+				"to": 20600
+			},
+			"text": "アメリカドル"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,600",
+				"to": "00:00:22,780"
+			},
+			"offsets": {
+				"from": 20600,
+				"to": 22780
+			},
+			"text": "存折"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,780",
+				"to": "00:00:25,320"
+			},
+			"offsets": {
+				"from": 22780,
+				"to": 25320
+			},
+			"text": "預金通帳"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,320",
+				"to": "00:00:27,980"
+			},
+			"offsets": {
+				"from": 25320,
+				"to": 27980
+			},
+			"text": "帳號"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,760",
+				"to": "00:00:30,320"
+			},
+			"offsets": {
+				"from": 28760,
+				"to": 30320
+			},
+			"text": "口座番号"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,320",
+				"to": "00:00:32,940"
+			},
+			"offsets": {
+				"from": 30320,
+				"to": 32940
+			},
+			"text": "用戶"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,940",
+				"to": "00:00:35,260"
+			},
+			"offsets": {
+				"from": 32940,
+				"to": 35260
+			},
+			"text": "ユーザー"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,260",
+				"to": "00:00:36,140"
+			},
+			"offsets": {
+				"from": 35260,
+				"to": 36140
+			},
+			"text": "加入者"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,140",
+				"to": "00:00:38,660"
+			},
+			"offsets": {
+				"from": 36140,
+				"to": 38660
+			},
+			"text": "利息"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,660",
+				"to": "00:00:40,580"
+			},
+			"offsets": {
+				"from": 38660,
+				"to": 40580
+			},
+			"text": "利息"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,580",
+				"to": "00:00:45,060"
+			},
+			"offsets": {
+				"from": 40580,
+				"to": 45060
+			},
+			"text": "外貨"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,060",
+				"to": "00:00:48,420"
+			},
+			"offsets": {
+				"from": 45060,
+				"to": 48420
+			},
+			"text": "自動提款機"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,420",
+				"to": "00:00:50,620"
+			},
+			"offsets": {
+				"from": 48420,
+				"to": 50620
+			},
+			"text": "ATM"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,620",
+				"to": "00:00:53,580"
+			},
+			"offsets": {
+				"from": 50620,
+				"to": 53580
+			},
+			"text": "現金自動預け払機"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,580",
+				"to": "00:01:23,560"
+			},
+			"offsets": {
+				"from": 53580,
+				"to": 83560
+			},
+			"text": "请不吝点赞 订阅 转发 打赏支持明镜与点点栏目"
+		}
+	]
+}

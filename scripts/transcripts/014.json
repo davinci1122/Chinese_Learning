@@ -1,0 +1,505 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4220
+			},
+			"text": "1. 物の形、様子を形容する"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,220",
+				"to": "00:00:05,660"
+			},
+			"offsets": {
+				"from": 4220,
+				"to": 5660
+			},
+			"text": "大"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,660",
+				"to": "00:00:08,840"
+			},
+			"offsets": {
+				"from": 5660,
+				"to": 8840
+			},
+			"text": "大きい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,840",
+				"to": "00:00:11,000"
+			},
+			"offsets": {
+				"from": 8840,
+				"to": 11000
+			},
+			"text": "这个庭院很大"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,000",
+				"to": "00:00:13,780"
+			},
+			"offsets": {
+				"from": 11000,
+				"to": 13780
+			},
+			"text": "小"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,780",
+				"to": "00:00:15,840"
+			},
+			"offsets": {
+				"from": 13780,
+				"to": 15840
+			},
+			"text": "小さい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,840",
+				"to": "00:00:19,300"
+			},
+			"offsets": {
+				"from": 15840,
+				"to": 19300
+			},
+			"text": "衣服有点小"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,300",
+				"to": "00:00:21,820"
+			},
+			"offsets": {
+				"from": 19300,
+				"to": 21820
+			},
+			"text": "多"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,820",
+				"to": "00:00:23,700"
+			},
+			"offsets": {
+				"from": 21820,
+				"to": 23700
+			},
+			"text": "多い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,700",
+				"to": "00:00:27,460"
+			},
+			"offsets": {
+				"from": 23700,
+				"to": 27460
+			},
+			"text": "来的人越来越多"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,340",
+				"to": "00:00:30,300"
+			},
+			"offsets": {
+				"from": 29340,
+				"to": 30300
+			},
+			"text": "少"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,300",
+				"to": "00:00:32,300"
+			},
+			"offsets": {
+				"from": 30300,
+				"to": 32300
+			},
+			"text": "少ない"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,300",
+				"to": "00:00:35,320"
+			},
+			"offsets": {
+				"from": 32300,
+				"to": 35320
+			},
+			"text": "种类很少"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,320",
+				"to": "00:00:38,000"
+			},
+			"offsets": {
+				"from": 35320,
+				"to": 38000
+			},
+			"text": "长"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,000",
+				"to": "00:00:40,680"
+			},
+			"offsets": {
+				"from": 38000,
+				"to": 40680
+			},
+			"text": "長い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,680",
+				"to": "00:00:43,440"
+			},
+			"offsets": {
+				"from": 40680,
+				"to": 43440
+			},
+			"text": "她的头发很长"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,440",
+				"to": "00:00:46,120"
+			},
+			"offsets": {
+				"from": 43440,
+				"to": 46120
+			},
+			"text": "短"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,120",
+				"to": "00:00:47,800"
+			},
+			"offsets": {
+				"from": 46120,
+				"to": 47800
+			},
+			"text": "短"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,800",
+				"to": "00:00:52,800"
+			},
+			"offsets": {
+				"from": 47800,
+				"to": 52800
+			},
+			"text": "这条裙子太短了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,800",
+				"to": "00:00:54,800"
+			},
+			"offsets": {
+				"from": 52800,
+				"to": 54800
+			},
+			"text": "轻"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,800",
+				"to": "00:00:58,680"
+			},
+			"offsets": {
+				"from": 54800,
+				"to": 58680
+			},
+			"text": "这台电脑"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,680",
+				"to": "00:01:00,460"
+			},
+			"offsets": {
+				"from": 58680,
+				"to": 60460
+			},
+			"text": "电脑非常轻"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,460",
+				"to": "00:01:02,940"
+			},
+			"offsets": {
+				"from": 60460,
+				"to": 62940
+			},
+			"text": "重"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,940",
+				"to": "00:01:04,660"
+			},
+			"offsets": {
+				"from": 62940,
+				"to": 64660
+			},
+			"text": "重"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,660",
+				"to": "00:01:08,560"
+			},
+			"offsets": {
+				"from": 64660,
+				"to": 68560
+			},
+			"text": "我的行李不太重"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,560",
+				"to": "00:01:11,120"
+			},
+			"offsets": {
+				"from": 68560,
+				"to": 71120
+			},
+			"text": "高"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,120",
+				"to": "00:01:11,120"
+			},
+			"offsets": {
+				"from": 71120,
+				"to": 71120
+			},
+			"text": "高"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,120",
+				"to": "00:01:12,640"
+			},
+			"offsets": {
+				"from": 72120,
+				"to": 72640
+			},
+			"text": "高"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,640",
+				"to": "00:01:16,100"
+			},
+			"offsets": {
+				"from": 72640,
+				"to": 76100
+			},
+			"text": "这座楼真高"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,100",
+				"to": "00:01:18,620"
+			},
+			"offsets": {
+				"from": 76100,
+				"to": 78620
+			},
+			"text": "低"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,620",
+				"to": "00:01:18,620"
+			},
+			"offsets": {
+				"from": 78620,
+				"to": 78620
+			},
+			"text": "低"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,620",
+				"to": "00:01:20,420"
+			},
+			"offsets": {
+				"from": 78620,
+				"to": 80420
+			},
+			"text": "低"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,420",
+				"to": "00:01:24,040"
+			},
+			"offsets": {
+				"from": 80420,
+				"to": 84040
+			},
+			"text": "这里的地势很低"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,040",
+				"to": "00:01:26,760"
+			},
+			"offsets": {
+				"from": 84040,
+				"to": 86760
+			},
+			"text": "粗"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,760",
+				"to": "00:01:27,900"
+			},
+			"offsets": {
+				"from": 86760,
+				"to": 87900
+			},
+			"text": "太"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,900",
+				"to": "00:01:28,320"
+			},
+			"offsets": {
+				"from": 87900,
+				"to": 88320
+			},
+			"text": "太"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,320",
+				"to": "00:01:29,040"
+			},
+			"offsets": {
+				"from": 88320,
+				"to": 89040
+			},
+			"text": "粗"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,040",
+				"to": "00:01:29,280"
+			},
+			"offsets": {
+				"from": 89040,
+				"to": 89280
+			},
+			"text": "腹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,280",
+				"to": "00:01:34,080"
+			},
+			"offsets": {
+				"from": 89280,
+				"to": 94080
+			},
+			"text": "这棵树又粗又高"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,080",
+				"to": "00:01:36,720"
+			},
+			"offsets": {
+				"from": 94080,
+				"to": 96720
+			},
+			"text": "细"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,720",
+				"to": "00:01:38,420"
+			},
+			"offsets": {
+				"from": 96720,
+				"to": 98420
+			},
+			"text": "細"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,420",
+				"to": "00:01:42,540"
+			},
+			"offsets": {
+				"from": 98420,
+				"to": 102540
+			},
+			"text": "一根又细又长的线"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,540",
+				"to": "00:02:12,520"
+			},
+			"offsets": {
+				"from": 102540,
+				"to": 132520
+			},
+			"text": "请不吝点赞 订阅 转发 打赏支持明镜与点点栏目"
+		}
+	]
+}

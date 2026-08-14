@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,160"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1160
+			},
+			"text": "住居"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,160",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 1160,
+				"to": 3380
+			},
+			"text": "四合院"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:05,780"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 5780
+			},
+			"text": "四合院"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,780",
+				"to": "00:00:08,300"
+			},
+			"offsets": {
+				"from": 5780,
+				"to": 8300
+			},
+			"text": "房间"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,300",
+				"to": "00:00:09,940"
+			},
+			"offsets": {
+				"from": 8300,
+				"to": 9940
+			},
+			"text": "部屋"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,940",
+				"to": "00:00:12,480"
+			},
+			"offsets": {
+				"from": 9940,
+				"to": 12480
+			},
+			"text": "大门"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,480",
+				"to": "00:00:15,000"
+			},
+			"offsets": {
+				"from": 12480,
+				"to": 15000
+			},
+			"text": "玄関のドア"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,000",
+				"to": "00:00:17,660"
+			},
+			"offsets": {
+				"from": 15000,
+				"to": 17660
+			},
+			"text": "窗户"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,660",
+				"to": "00:00:19,160"
+			},
+			"offsets": {
+				"from": 17660,
+				"to": 19160
+			},
+			"text": "窓"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,160",
+				"to": "00:00:22,000"
+			},
+			"offsets": {
+				"from": 19160,
+				"to": 22000
+			},
+			"text": "院子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,000",
+				"to": "00:00:23,240"
+			},
+			"offsets": {
+				"from": 22000,
+				"to": 23240
+			},
+			"text": "庭"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,240",
+				"to": "00:00:26,040"
+			},
+			"offsets": {
+				"from": 23240,
+				"to": 26040
+			},
+			"text": "浴室"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,040",
+				"to": "00:00:27,980"
+			},
+			"offsets": {
+				"from": 26040,
+				"to": 27980
+			},
+			"text": "浴室"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,980",
+				"to": "00:00:30,820"
+			},
+			"offsets": {
+				"from": 27980,
+				"to": 30820
+			},
+			"text": "衛生间"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,820",
+				"to": "00:00:33,220"
+			},
+			"offsets": {
+				"from": 30820,
+				"to": 33220
+			},
+			"text": "お手洗い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,220",
+				"to": "00:00:34,060"
+			},
+			"offsets": {
+				"from": 33220,
+				"to": 34060
+			},
+			"text": "トイレ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,060",
+				"to": "00:00:36,460"
+			},
+			"offsets": {
+				"from": 34060,
+				"to": 36460
+			},
+			"text": "阳台"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,460",
+				"to": "00:00:38,480"
+			},
+			"offsets": {
+				"from": 36460,
+				"to": 38480
+			},
+			"text": "ベランダ"
+		}
+	]
+}

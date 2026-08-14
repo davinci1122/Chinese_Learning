@@ -1,0 +1,318 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,160"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1160
+			},
+			"text": "食器"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,160",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 1160,
+				"to": 3140
+			},
+			"text": "餐具"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:05,280"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 5280
+			},
+			"text": "食器"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,280",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 5280,
+				"to": 8000
+			},
+			"text": "洗涤淋"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:10,000"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 10000
+			},
+			"text": "洗剤"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,000",
+				"to": "00:00:12,240"
+			},
+			"offsets": {
+				"from": 10000,
+				"to": 12240
+			},
+			"text": "鍋"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,240",
+				"to": "00:00:13,880"
+			},
+			"offsets": {
+				"from": 12240,
+				"to": 13880
+			},
+			"text": "鍋"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,880",
+				"to": "00:00:16,280"
+			},
+			"offsets": {
+				"from": 13880,
+				"to": 16280
+			},
+			"text": "碗"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,280",
+				"to": "00:00:17,800"
+			},
+			"offsets": {
+				"from": 16280,
+				"to": 17800
+			},
+			"text": "碗"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,800",
+				"to": "00:00:19,540"
+			},
+			"offsets": {
+				"from": 17800,
+				"to": 19540
+			},
+			"text": "湯飲み"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,540",
+				"to": "00:00:21,460"
+			},
+			"offsets": {
+				"from": 19540,
+				"to": 21460
+			},
+			"text": "茶杯"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,460",
+				"to": "00:00:23,280"
+			},
+			"offsets": {
+				"from": 21460,
+				"to": 23280
+			},
+			"text": "コップ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,280",
+				"to": "00:00:25,920"
+			},
+			"offsets": {
+				"from": 23280,
+				"to": 25920
+			},
+			"text": "茶壺"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,920",
+				"to": "00:00:27,780"
+			},
+			"offsets": {
+				"from": 25920,
+				"to": 27780
+			},
+			"text": "夜間"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,780",
+				"to": "00:00:30,360"
+			},
+			"offsets": {
+				"from": 27780,
+				"to": 30360
+			},
+			"text": "筷子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,360",
+				"to": "00:00:31,960"
+			},
+			"offsets": {
+				"from": 30360,
+				"to": 31960
+			},
+			"text": "箸"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,960",
+				"to": "00:00:34,220"
+			},
+			"offsets": {
+				"from": 31960,
+				"to": 34220
+			},
+			"text": "刀"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,220",
+				"to": "00:00:36,120"
+			},
+			"offsets": {
+				"from": 34220,
+				"to": 36120
+			},
+			"text": "ナイフ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,120",
+				"to": "00:00:38,780"
+			},
+			"offsets": {
+				"from": 36120,
+				"to": 38780
+			},
+			"text": "叉子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,780",
+				"to": "00:00:40,580"
+			},
+			"offsets": {
+				"from": 38780,
+				"to": 40580
+			},
+			"text": "フォーク"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,580",
+				"to": "00:00:43,200"
+			},
+			"offsets": {
+				"from": 40580,
+				"to": 43200
+			},
+			"text": "勺子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,200",
+				"to": "00:00:45,260"
+			},
+			"offsets": {
+				"from": 43200,
+				"to": 45260
+			},
+			"text": "スプーン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,260",
+				"to": "00:00:47,820"
+			},
+			"offsets": {
+				"from": 45260,
+				"to": 47820
+			},
+			"text": "杯子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,820",
+				"to": "00:00:49,600"
+			},
+			"offsets": {
+				"from": 47820,
+				"to": 49600
+			},
+			"text": "カップ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,600",
+				"to": "00:00:52,200"
+			},
+			"offsets": {
+				"from": 49600,
+				"to": 52200
+			},
+			"text": "盤子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,200",
+				"to": "00:00:53,720"
+			},
+			"offsets": {
+				"from": 52200,
+				"to": 53720
+			},
+			"text": "皿"
+		}
+	]
+}

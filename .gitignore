@@ -1,0 +1,9 @@
+node_modules/
+**/node_modules/
+.models/
+音声ファイル/
+dist/
+**/dist/
+*.wav
+.DS_Store
+*.local

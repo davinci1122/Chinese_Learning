@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1220
+			},
+			"text": "業種"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,220",
+				"to": "00:00:03,080"
+			},
+			"offsets": {
+				"from": 1220,
+				"to": 3080
+			},
+			"text": "工業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,080",
+				"to": "00:00:05,180"
+			},
+			"offsets": {
+				"from": 3080,
+				"to": 5180
+			},
+			"text": "工業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,180",
+				"to": "00:00:07,840"
+			},
+			"offsets": {
+				"from": 5180,
+				"to": 7840
+			},
+			"text": "農業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,840",
+				"to": "00:00:10,020"
+			},
+			"offsets": {
+				"from": 7840,
+				"to": 10020
+			},
+			"text": "農業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,020",
+				"to": "00:00:13,220"
+			},
+			"offsets": {
+				"from": 10020,
+				"to": 13220
+			},
+			"text": "工商業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,220",
+				"to": "00:00:15,640"
+			},
+			"offsets": {
+				"from": 13220,
+				"to": 15640
+			},
+			"text": "商工業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,640",
+				"to": "00:00:18,900"
+			},
+			"offsets": {
+				"from": 15640,
+				"to": 18900
+			},
+			"text": "服務行業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,900",
+				"to": "00:00:21,300"
+			},
+			"offsets": {
+				"from": 18900,
+				"to": 21300
+			},
+			"text": "サービス業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,300",
+				"to": "00:00:24,880"
+			},
+			"offsets": {
+				"from": 21300,
+				"to": 24880
+			},
+			"text": "飲食業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,880",
+				"to": "00:00:29,820"
+			},
+			"offsets": {
+				"from": 24880,
+				"to": 29820
+			},
+			"text": "金融業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,220"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32220
+			},
+			"text": "金融業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,220",
+				"to": "00:00:36,860"
+			},
+			"offsets": {
+				"from": 32220,
+				"to": 36860
+			},
+			"text": "教育"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,860",
+				"to": "00:00:41,360"
+			},
+			"offsets": {
+				"from": 36860,
+				"to": 41360
+			},
+			"text": "文化"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,360",
+				"to": "00:00:44,060"
+			},
+			"offsets": {
+				"from": 41360,
+				"to": 44060
+			},
+			"text": "財政"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,060",
+				"to": "00:00:47,200"
+			},
+			"offsets": {
+				"from": 44060,
+				"to": 47200
+			},
+			"text": "財政金融"
+		}
+	]
+}

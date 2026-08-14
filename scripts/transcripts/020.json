@@ -1,0 +1,296 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,920"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2920
+			},
+			"text": "七、天气を形容する"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,920",
+				"to": "00:00:04,520"
+			},
+			"offsets": {
+				"from": 2920,
+				"to": 4520
+			},
+			"text": "冷"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,520",
+				"to": "00:00:07,080"
+			},
+			"offsets": {
+				"from": 4520,
+				"to": 7080
+			},
+			"text": "寒い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:10,900"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 10900
+			},
+			"text": "天气越来越冷了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,900",
+				"to": "00:00:13,060"
+			},
+			"offsets": {
+				"from": 10900,
+				"to": 13060
+			},
+			"text": "热"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,060",
+				"to": "00:00:15,580"
+			},
+			"offsets": {
+				"from": 13060,
+				"to": 15580
+			},
+			"text": "暑い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,580",
+				"to": "00:00:19,620"
+			},
+			"offsets": {
+				"from": 15580,
+				"to": 19620
+			},
+			"text": "今年的夏天太热了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,620",
+				"to": "00:00:21,960"
+			},
+			"offsets": {
+				"from": 19620,
+				"to": 21960
+			},
+			"text": "凉快"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,960",
+				"to": "00:00:24,000"
+			},
+			"offsets": {
+				"from": 21960,
+				"to": 24000
+			},
+			"text": "涼しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,000",
+				"to": "00:00:28,060"
+			},
+			"offsets": {
+				"from": 24000,
+				"to": 28060
+			},
+			"text": "好容易凉快一点了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,120"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31120
+			},
+			"text": "暖和"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,120",
+				"to": "00:00:33,940"
+			},
+			"offsets": {
+				"from": 31120,
+				"to": 33940
+			},
+			"text": "暖かい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,940",
+				"to": "00:00:37,440"
+			},
+			"offsets": {
+				"from": 33940,
+				"to": 37440
+			},
+			"text": "出太阳时很暖和"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,440",
+				"to": "00:00:40,120"
+			},
+			"offsets": {
+				"from": 37440,
+				"to": 40120
+			},
+			"text": "闷热"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,120",
+				"to": "00:00:42,940"
+			},
+			"offsets": {
+				"from": 40120,
+				"to": 42940
+			},
+			"text": "蒸し暑い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,940",
+				"to": "00:00:46,940"
+			},
+			"offsets": {
+				"from": 42940,
+				"to": 46940
+			},
+			"text": "梅雨季节非常闷热"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,940",
+				"to": "00:00:49,600"
+			},
+			"offsets": {
+				"from": 46940,
+				"to": 49600
+			},
+			"text": "干燥"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,600",
+				"to": "00:00:53,600"
+			},
+			"offsets": {
+				"from": 49600,
+				"to": 53600
+			},
+			"text": "乾燥している水分のない"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,600",
+				"to": "00:00:58,100"
+			},
+			"offsets": {
+				"from": 53600,
+				"to": 58100
+			},
+			"text": "北方的气候比较干燥"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,920",
+				"to": "00:01:01,240"
+			},
+			"offsets": {
+				"from": 59920,
+				"to": 61240
+			},
+			"text": "潮湿"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,240",
+				"to": "00:01:03,760"
+			},
+			"offsets": {
+				"from": 61240,
+				"to": 63760
+			},
+			"text": "じめじめしている"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,760",
+				"to": "00:01:05,920"
+			},
+			"offsets": {
+				"from": 63760,
+				"to": 65920
+			},
+			"text": "湿っぽい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,920",
+				"to": "00:01:07,480"
+			},
+			"offsets": {
+				"from": 65920,
+				"to": 67480
+			},
+			"text": "雨缶亭"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,480",
+				"to": "00:01:09,980"
+			},
+			"offsets": {
+				"from": 67480,
+				"to": 69980
+			},
+			"text": "地上很潮湿"
+		}
+	]
+}

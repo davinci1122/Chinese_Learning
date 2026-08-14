@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,120"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1120
+			},
+			"text": "音乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,120",
+				"to": "00:00:03,220"
+			},
+			"offsets": {
+				"from": 1120,
+				"to": 3220
+			},
+			"text": "音乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,220",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 3220,
+				"to": 5220
+			},
+			"text": "音乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,220",
+				"to": "00:00:07,820"
+			},
+			"offsets": {
+				"from": 5220,
+				"to": 7820
+			},
+			"text": "民乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,820",
+				"to": "00:00:10,400"
+			},
+			"offsets": {
+				"from": 7820,
+				"to": 10400
+			},
+			"text": "民族音乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,400",
+				"to": "00:00:13,500"
+			},
+			"offsets": {
+				"from": 10400,
+				"to": 13500
+			},
+			"text": "古典音乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,500",
+				"to": "00:00:16,120"
+			},
+			"offsets": {
+				"from": 13500,
+				"to": 16120
+			},
+			"text": "クラシック音乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,120",
+				"to": "00:00:18,980"
+			},
+			"offsets": {
+				"from": 16120,
+				"to": 18980
+			},
+			"text": "交响乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,980",
+				"to": "00:00:21,220"
+			},
+			"offsets": {
+				"from": 18980,
+				"to": 21220
+			},
+			"text": "公共曲"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,220",
+				"to": "00:00:23,720"
+			},
+			"offsets": {
+				"from": 21220,
+				"to": 23720
+			},
+			"text": "钢琴"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,720",
+				"to": "00:00:25,560"
+			},
+			"offsets": {
+				"from": 23720,
+				"to": 25560
+			},
+			"text": "ピアノ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,560",
+				"to": "00:00:28,500"
+			},
+			"offsets": {
+				"from": 25560,
+				"to": 28500
+			},
+			"text": "小提琴"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,500",
+				"to": "00:00:31,160"
+			},
+			"offsets": {
+				"from": 28500,
+				"to": 31160
+			},
+			"text": "バイオリン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,160",
+				"to": "00:00:33,180"
+			},
+			"offsets": {
+				"from": 31160,
+				"to": 33180
+			},
+			"text": "歌心"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,180",
+				"to": "00:00:34,940"
+			},
+			"offsets": {
+				"from": 33180,
+				"to": 34940
+			},
+			"text": "歌手"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,940",
+				"to": "00:00:37,700"
+			},
+			"offsets": {
+				"from": 34940,
+				"to": 37700
+			},
+			"text": "歌曲"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,700",
+				"to": "00:00:39,860"
+			},
+			"offsets": {
+				"from": 37700,
+				"to": 39860
+			},
+			"text": "歌謡曲"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,860",
+				"to": "00:00:42,500"
+			},
+			"offsets": {
+				"from": 39860,
+				"to": 42500
+			},
+			"text": "舞蹈"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,500",
+				"to": "00:00:44,420"
+			},
+			"offsets": {
+				"from": 42500,
+				"to": 44420
+			},
+			"text": "ダンス"
+		}
+	]
+}

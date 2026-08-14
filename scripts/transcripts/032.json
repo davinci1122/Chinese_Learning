@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3840
+			},
+			"text": "名詞1 時間、季節"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,840",
+				"to": "00:00:05,880"
+			},
+			"offsets": {
+				"from": 3840,
+				"to": 5880
+			},
+			"text": "時間"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,880",
+				"to": "00:00:07,840"
+			},
+			"offsets": {
+				"from": 5880,
+				"to": 7840
+			},
+			"text": "時間"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,840",
+				"to": "00:00:12,000"
+			},
+			"offsets": {
+				"from": 7840,
+				"to": 12000
+			},
+			"text": "你明天有時間嗎?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,200",
+				"to": "00:00:14,940"
+			},
+			"offsets": {
+				"from": 14200,
+				"to": 14940
+			},
+			"text": "今後"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,940",
+				"to": "00:00:20,620"
+			},
+			"offsets": {
+				"from": 14940,
+				"to": 20620
+			},
+			"text": "今後你想怎麼辦?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,920",
+				"to": "00:00:23,700"
+			},
+			"offsets": {
+				"from": 22920,
+				"to": 23700
+			},
+			"text": "最初"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,700",
+				"to": "00:00:26,620"
+			},
+			"offsets": {
+				"from": 23700,
+				"to": 26620
+			},
+			"text": "最初、当初"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,560",
+				"to": "00:00:30,540"
+			},
+			"offsets": {
+				"from": 27560,
+				"to": 30540
+			},
+			"text": "最初我也不相信"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,540",
+				"to": "00:00:33,580"
+			},
+			"offsets": {
+				"from": 30540,
+				"to": 33580
+			},
+			"text": "傍晚"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,580",
+				"to": "00:00:35,480"
+			},
+			"offsets": {
+				"from": 33580,
+				"to": 35480
+			},
+			"text": "夕方"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,480",
+				"to": "00:00:39,680"
+			},
+			"offsets": {
+				"from": 35480,
+				"to": 39680
+			},
+			"text": "到傍晚就涼快了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,680",
+				"to": "00:00:42,320"
+			},
+			"offsets": {
+				"from": 39680,
+				"to": 42320
+			},
+			"text": "每年"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,320",
+				"to": "00:00:48,400"
+			},
+			"offsets": {
+				"from": 42320,
+				"to": 48400
+			},
+			"text": "他每年都去旅遊"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,400",
+				"to": "00:00:51,700"
+			},
+			"offsets": {
+				"from": 48400,
+				"to": 51700
+			},
+			"text": "星期天"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,700",
+				"to": "00:00:54,120"
+			},
+			"offsets": {
+				"from": 51700,
+				"to": 54120
+			},
+			"text": "日曜日"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,120",
+				"to": "00:00:58,680"
+			},
+			"offsets": {
+				"from": 54120,
+				"to": 58680
+			},
+			"text": "我每星期天都去看他"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,680",
+				"to": "00:01:01,700"
+			},
+			"offsets": {
+				"from": 58680,
+				"to": 61700
+			},
+			"text": "季節"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,700",
+				"to": "00:01:03,540"
+			},
+			"offsets": {
+				"from": 61700,
+				"to": 63540
+			},
+			"text": "季節"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,540",
+				"to": "00:01:07,940"
+			},
+			"offsets": {
+				"from": 63540,
+				"to": 67940
+			},
+			"text": "到了櫻花盛開的季節"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,940",
+				"to": "00:01:10,920"
+			},
+			"offsets": {
+				"from": 67940,
+				"to": 70920
+			},
+			"text": "寒假"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,920",
+				"to": "00:01:12,780"
+			},
+			"offsets": {
+				"from": 70920,
+				"to": 72780
+			},
+			"text": "冬休休"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,780",
+				"to": "00:01:16,920"
+			},
+			"offsets": {
+				"from": 72780,
+				"to": 76920
+			},
+			"text": "明天開始放寒假"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,920",
+				"to": "00:01:20,000"
+			},
+			"offsets": {
+				"from": 76920,
+				"to": 80000
+			},
+			"text": "春節"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,000",
+				"to": "00:01:23,920"
+			},
+			"offsets": {
+				"from": 80000,
+				"to": 83920
+			},
+			"text": "旧暦の新年、正月"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,920",
+				"to": "00:01:27,980"
+			},
+			"offsets": {
+				"from": 83920,
+				"to": 87980
+			},
+			"text": "回老家過春節"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,980",
+				"to": "00:01:30,760"
+			},
+			"offsets": {
+				"from": 87980,
+				"to": 90760
+			},
+			"text": "除夕"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,760",
+				"to": "00:01:32,920"
+			},
+			"offsets": {
+				"from": 90760,
+				"to": 92920
+			},
+			"text": "大晦日"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,920",
+				"to": "00:01:35,080"
+			},
+			"offsets": {
+				"from": 92920,
+				"to": 95080
+			},
+			"text": "除夕"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,080",
+				"to": "00:01:37,980"
+			},
+			"offsets": {
+				"from": 95080,
+				"to": 97980
+			},
+			"text": "全家一起吃餃子"
+		}
+	]
+}

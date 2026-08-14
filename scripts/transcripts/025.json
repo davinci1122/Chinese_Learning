@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,660"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4660
+			},
+			"text": "副詞3 範囲 重複を表す"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,660",
+				"to": "00:00:06,140"
+			},
+			"offsets": {
+				"from": 4660,
+				"to": 6140
+			},
+			"text": "也"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,140",
+				"to": "00:00:08,520"
+			},
+			"offsets": {
+				"from": 6140,
+				"to": 8520
+			},
+			"text": "何々も"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,520",
+				"to": "00:00:12,880"
+			},
+			"offsets": {
+				"from": 8520,
+				"to": 12880
+			},
+			"text": "我也喜欢看足球比赛"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,880",
+				"to": "00:00:15,180"
+			},
+			"offsets": {
+				"from": 12880,
+				"to": 15180
+			},
+			"text": "都"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,180",
+				"to": "00:00:19,240"
+			},
+			"offsets": {
+				"from": 15180,
+				"to": 19240
+			},
+			"text": "いずれも 全部 みんな"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,240",
+				"to": "00:00:22,780"
+			},
+			"offsets": {
+				"from": 19240,
+				"to": 22780
+			},
+			"text": "家里人都好吗"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,780",
+				"to": "00:00:25,960"
+			},
+			"offsets": {
+				"from": 22780,
+				"to": 25960
+			},
+			"text": "連 都"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,760",
+				"to": "00:00:28,840"
+			},
+			"offsets": {
+				"from": 26760,
+				"to": 28840
+			},
+			"text": "何々でさえ 何々"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:33,080"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 33080
+			},
+			"text": "这件事 连我 都不知道"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,080",
+				"to": "00:00:35,800"
+			},
+			"offsets": {
+				"from": 33080,
+				"to": 35800
+			},
+			"text": "还"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,800",
+				"to": "00:00:38,720"
+			},
+			"offsets": {
+				"from": 35800,
+				"to": 38720
+			},
+			"text": "まだ やはり"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,720",
+				"to": "00:00:42,140"
+			},
+			"offsets": {
+				"from": 38720,
+				"to": 42140
+			},
+			"text": "到现在 他 还没来"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,140",
+				"to": "00:00:44,640"
+			},
+			"offsets": {
+				"from": 42140,
+				"to": 44640
+			},
+			"text": "又"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,640",
+				"to": "00:00:46,360"
+			},
+			"offsets": {
+				"from": 44640,
+				"to": 46360
+			},
+			"text": "また"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,360",
+				"to": "00:00:50,700"
+			},
+			"offsets": {
+				"from": 46360,
+				"to": 50700
+			},
+			"text": "今天 路上 又堵车了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,700",
+				"to": "00:00:52,860"
+			},
+			"offsets": {
+				"from": 50700,
+				"to": 52860
+			},
+			"text": "再"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,860",
+				"to": "00:00:57,180"
+			},
+			"offsets": {
+				"from": 52860,
+				"to": 57180
+			},
+			"text": "再び 引き続き もう一度"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,180",
+				"to": "00:01:01,420"
+			},
+			"offsets": {
+				"from": 57180,
+				"to": 61420
+			},
+			"text": "明天 再接着做吧"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,420",
+				"to": "00:01:03,300"
+			},
+			"offsets": {
+				"from": 61420,
+				"to": 63300
+			},
+			"text": "只"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,300",
+				"to": "00:01:06,140"
+			},
+			"offsets": {
+				"from": 63300,
+				"to": 66140
+			},
+			"text": "ただ しかない"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,140",
+				"to": "00:01:09,880"
+			},
+			"offsets": {
+				"from": 66140,
+				"to": 69880
+			},
+			"text": "我只 告诉他 一个人"
+		}
+	]
+}

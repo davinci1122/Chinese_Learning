@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,440"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4440
+			},
+			"text": "名詞2 動植物 自然"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:06,440"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 6440
+			},
+			"text": "烏龜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,440",
+				"to": "00:00:08,060"
+			},
+			"offsets": {
+				"from": 6440,
+				"to": 8060
+			},
+			"text": "亀"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,060",
+				"to": "00:00:11,000"
+			},
+			"offsets": {
+				"from": 8060,
+				"to": 11000
+			},
+			"text": "兔子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,000",
+				"to": "00:00:12,760"
+			},
+			"offsets": {
+				"from": 11000,
+				"to": 12760
+			},
+			"text": "ウサギ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,760",
+				"to": "00:00:16,940"
+			},
+			"offsets": {
+				"from": 12760,
+				"to": 16940
+			},
+			"text": "烏龜和兔子赛跑"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,940",
+				"to": "00:00:19,760"
+			},
+			"offsets": {
+				"from": 16940,
+				"to": 19760
+			},
+			"text": "馬"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,760",
+				"to": "00:00:21,400"
+			},
+			"offsets": {
+				"from": 19760,
+				"to": 21400
+			},
+			"text": "馬"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,400",
+				"to": "00:00:24,180"
+			},
+			"offsets": {
+				"from": 21400,
+				"to": 24180
+			},
+			"text": "我數馬的"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,180",
+				"to": "00:00:27,040"
+			},
+			"offsets": {
+				"from": 24180,
+				"to": 27040
+			},
+			"text": "熊貓"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,040",
+				"to": "00:00:28,800"
+			},
+			"offsets": {
+				"from": 27040,
+				"to": 28800
+			},
+			"text": "パンダ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,400"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32400
+			},
+			"text": "熊貓非常可愛"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,400",
+				"to": "00:00:35,000"
+			},
+			"offsets": {
+				"from": 32400,
+				"to": 35000
+			},
+			"text": "魚"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,000",
+				"to": "00:00:36,740"
+			},
+			"offsets": {
+				"from": 35000,
+				"to": 36740
+			},
+			"text": "魚"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,740",
+				"to": "00:00:40,080"
+			},
+			"offsets": {
+				"from": 36740,
+				"to": 40080
+			},
+			"text": "牠喜歡養魚"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,080",
+				"to": "00:00:43,020"
+			},
+			"offsets": {
+				"from": 40080,
+				"to": 43020
+			},
+			"text": "櫻花"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,020",
+				"to": "00:00:49,060"
+			},
+			"offsets": {
+				"from": 43020,
+				"to": 49060
+			},
+			"text": "櫻花盛開"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,060",
+				"to": "00:00:52,280"
+			},
+			"offsets": {
+				"from": 49060,
+				"to": 52280
+			},
+			"text": "玫瑰花"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,280",
+				"to": "00:00:58,420"
+			},
+			"offsets": {
+				"from": 52280,
+				"to": 58420
+			},
+			"text": "玫瑰花開得真好看"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:02,000"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 62000
+			},
+			"text": "天氣預報"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,000",
+				"to": "00:01:04,240"
+			},
+			"offsets": {
+				"from": 62000,
+				"to": 64240
+			},
+			"text": "天氣予報"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,240",
+				"to": "00:01:08,060"
+			},
+			"offsets": {
+				"from": 64240,
+				"to": 68060
+			},
+			"text": "早上聽天氣預報"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,060",
+				"to": "00:01:10,960"
+			},
+			"offsets": {
+				"from": 68060,
+				"to": 70960
+			},
+			"text": "月亮"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,960",
+				"to": "00:01:12,960"
+			},
+			"offsets": {
+				"from": 70960,
+				"to": 72960
+			},
+			"text": "月"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,960",
+				"to": "00:01:15,300"
+			},
+			"offsets": {
+				"from": 72960,
+				"to": 75300
+			},
+			"text": "今晚的月亮"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,300",
+				"to": "00:01:16,640"
+			},
+			"offsets": {
+				"from": 75300,
+				"to": 76640
+			},
+			"text": "特別圓"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,640",
+				"to": "00:01:19,700"
+			},
+			"offsets": {
+				"from": 76640,
+				"to": 79700
+			},
+			"text": "晴天"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,700",
+				"to": "00:01:21,600"
+			},
+			"offsets": {
+				"from": 79700,
+				"to": 81600
+			},
+			"text": "晴天"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,600",
+				"to": "00:01:24,960"
+			},
+			"offsets": {
+				"from": 81600,
+				"to": 84960
+			},
+			"text": "晴天時"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,960",
+				"to": "00:01:26,980"
+			},
+			"offsets": {
+				"from": 84960,
+				"to": 86980
+			},
+			"text": "去公園散步"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,980",
+				"to": "00:01:30,280"
+			},
+			"offsets": {
+				"from": 86980,
+				"to": 90280
+			},
+			"text": "雷震雨"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,280",
+				"to": "00:01:32,280"
+			},
+			"offsets": {
+				"from": 90280,
+				"to": 92280
+			},
+			"text": "雷震雨"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,280",
+				"to": "00:01:33,280"
+			},
+			"offsets": {
+				"from": 92280,
+				"to": 93280
+			},
+			"text": "日月亮"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,280",
+				"to": "00:01:34,280"
+			},
+			"offsets": {
+				"from": 93280,
+				"to": 94280
+			},
+			"text": "雷震雨"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,280",
+				"to": "00:01:36,160"
+			},
+			"offsets": {
+				"from": 94280,
+				"to": 96160
+			},
+			"text": "今天有雷震雨"
+		}
+	]
+}

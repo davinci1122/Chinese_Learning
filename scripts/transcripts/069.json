@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,300"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3300
+			},
+			"text": "职业"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,300",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 3300,
+				"to": 8000
+			},
+			"text": "工人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:13,160"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 13160
+			},
+			"text": "農民"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,160",
+				"to": "00:00:17,580"
+			},
+			"offsets": {
+				"from": 13160,
+				"to": 17580
+			},
+			"text": "护士"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,580",
+				"to": "00:00:22,460"
+			},
+			"offsets": {
+				"from": 17580,
+				"to": 22460
+			},
+			"text": "工程师"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,460",
+				"to": "00:00:27,160"
+			},
+			"offsets": {
+				"from": 22460,
+				"to": 27160
+			},
+			"text": "作家"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,160",
+				"to": "00:00:29,160"
+			},
+			"offsets": {
+				"from": 27160,
+				"to": 29160
+			},
+			"text": "作家"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,160",
+				"to": "00:00:31,740"
+			},
+			"offsets": {
+				"from": 29160,
+				"to": 31740
+			},
+			"text": "翻译"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,740",
+				"to": "00:00:33,860"
+			},
+			"offsets": {
+				"from": 31740,
+				"to": 33860
+			},
+			"text": "通译者"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,860",
+				"to": "00:00:35,240"
+			},
+			"offsets": {
+				"from": 33860,
+				"to": 35240
+			},
+			"text": "翻译者"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,240",
+				"to": "00:00:37,740"
+			},
+			"offsets": {
+				"from": 35240,
+				"to": 37740
+			},
+			"text": "画家"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,740",
+				"to": "00:00:39,600"
+			},
+			"offsets": {
+				"from": 37740,
+				"to": 39600
+			},
+			"text": "画家"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,600",
+				"to": "00:00:42,140"
+			},
+			"offsets": {
+				"from": 39600,
+				"to": 42140
+			},
+			"text": "歌手"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,140",
+				"to": "00:00:46,560"
+			},
+			"offsets": {
+				"from": 42140,
+				"to": 46560
+			},
+			"text": "厨师"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,560",
+				"to": "00:00:48,600"
+			},
+			"offsets": {
+				"from": 46560,
+				"to": 48600
+			},
+			"text": "料理人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,600",
+				"to": "00:00:52,000"
+			},
+			"offsets": {
+				"from": 48600,
+				"to": 52000
+			},
+			"text": "律师"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,000",
+				"to": "00:00:56,660"
+			},
+			"offsets": {
+				"from": 52000,
+				"to": 56660
+			},
+			"text": "教师"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,660",
+				"to": "00:01:01,400"
+			},
+			"offsets": {
+				"from": 56660,
+				"to": 61400
+			},
+			"text": "公务员"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,400",
+				"to": "00:01:03,560"
+			},
+			"offsets": {
+				"from": 61400,
+				"to": 63560
+			},
+			"text": "公務員"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,560",
+				"to": "00:01:06,500"
+			},
+			"offsets": {
+				"from": 63560,
+				"to": 66500
+			},
+			"text": "售票员"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,500",
+				"to": "00:01:09,480"
+			},
+			"offsets": {
+				"from": 66500,
+				"to": 69480
+			},
+			"text": "チケット販売員"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,480",
+				"to": "00:01:12,420"
+			},
+			"offsets": {
+				"from": 69480,
+				"to": 72420
+			},
+			"text": "售貨员"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,420",
+				"to": "00:01:15,780"
+			},
+			"offsets": {
+				"from": 72420,
+				"to": 75780
+			},
+			"text": "店員販売員"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,780",
+				"to": "00:01:18,940"
+			},
+			"offsets": {
+				"from": 75780,
+				"to": 78940
+			},
+			"text": "公司职員"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,940",
+				"to": "00:01:21,000"
+			},
+			"offsets": {
+				"from": 78940,
+				"to": 81000
+			},
+			"text": "会社員"
+		}
+	]
+}

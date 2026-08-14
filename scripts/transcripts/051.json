@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,180"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1180
+			},
+			"text": "店名"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,180",
+				"to": "00:00:03,120"
+			},
+			"offsets": {
+				"from": 1180,
+				"to": 3120
+			},
+			"text": "公司"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,120",
+				"to": "00:00:05,980"
+			},
+			"offsets": {
+				"from": 3120,
+				"to": 5980
+			},
+			"text": "会社、企業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,980",
+				"to": "00:00:08,760"
+			},
+			"offsets": {
+				"from": 5980,
+				"to": 8760
+			},
+			"text": "工厂"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,760",
+				"to": "00:00:10,760"
+			},
+			"offsets": {
+				"from": 8760,
+				"to": 10760
+			},
+			"text": "工場"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,760",
+				"to": "00:00:13,460"
+			},
+			"offsets": {
+				"from": 10760,
+				"to": 13460
+			},
+			"text": "银行"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,460",
+				"to": "00:00:15,640"
+			},
+			"offsets": {
+				"from": 13460,
+				"to": 15640
+			},
+			"text": "銀行"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,640",
+				"to": "00:00:18,360"
+			},
+			"offsets": {
+				"from": 15640,
+				"to": 18360
+			},
+			"text": "商店"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,360",
+				"to": "00:00:21,120"
+			},
+			"offsets": {
+				"from": 18360,
+				"to": 21120
+			},
+			"text": "店、商店"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,120",
+				"to": "00:00:23,840"
+			},
+			"offsets": {
+				"from": 21120,
+				"to": 23840
+			},
+			"text": "超市"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,840",
+				"to": "00:00:27,000"
+			},
+			"offsets": {
+				"from": 23840,
+				"to": 27000
+			},
+			"text": "スーパー"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,000",
+				"to": "00:00:29,160"
+			},
+			"offsets": {
+				"from": 27000,
+				"to": 29160
+			},
+			"text": "购物中心"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,860"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32860
+			},
+			"text": "デパート、ショッピングモール"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,860",
+				"to": "00:00:36,100"
+			},
+			"offsets": {
+				"from": 32860,
+				"to": 36100
+			},
+			"text": "自由市場"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,100",
+				"to": "00:00:41,360"
+			},
+			"offsets": {
+				"from": 36100,
+				"to": 41360
+			},
+			"text": "免税店"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,360",
+				"to": "00:00:46,900"
+			},
+			"offsets": {
+				"from": 41360,
+				"to": 46900
+			},
+			"text": "証券公司"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,900",
+				"to": "00:00:49,380"
+			},
+			"offsets": {
+				"from": 46900,
+				"to": 49380
+			},
+			"text": "証券会社"
+		}
+	]
+}

@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,260"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2260
+			},
+			"text": "9. 自然現象"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,260",
+				"to": "00:00:04,380"
+			},
+			"offsets": {
+				"from": 2260,
+				"to": 4380
+			},
+			"text": "发生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,380",
+				"to": "00:00:06,700"
+			},
+			"offsets": {
+				"from": 4380,
+				"to": 6700
+			},
+			"text": "発生する"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,700",
+				"to": "00:00:10,620"
+			},
+			"offsets": {
+				"from": 6700,
+				"to": 10620
+			},
+			"text": "四川发生了大地震"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,620",
+				"to": "00:00:13,680"
+			},
+			"offsets": {
+				"from": 10620,
+				"to": 13680
+			},
+			"text": "下雨"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,680",
+				"to": "00:00:16,440"
+			},
+			"offsets": {
+				"from": 13680,
+				"to": 16440
+			},
+			"text": "雨が降る"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,440",
+				"to": "00:00:20,020"
+			},
+			"offsets": {
+				"from": 16440,
+				"to": 20020
+			},
+			"text": "一个月都没下雨了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,020",
+				"to": "00:00:22,540"
+			},
+			"offsets": {
+				"from": 20020,
+				"to": 22540
+			},
+			"text": "下雪"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,540",
+				"to": "00:00:25,360"
+			},
+			"offsets": {
+				"from": 22540,
+				"to": 25360
+			},
+			"text": "雪が降る"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,360",
+				"to": "00:00:27,720"
+			},
+			"offsets": {
+				"from": 25360,
+				"to": 27720
+			},
+			"text": "快要下雪了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,500",
+				"to": "00:00:30,520"
+			},
+			"offsets": {
+				"from": 29500,
+				"to": 30520
+			},
+			"text": "刮风"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,520",
+				"to": "00:00:33,060"
+			},
+			"offsets": {
+				"from": 30520,
+				"to": 33060
+			},
+			"text": "風が吹く"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,060",
+				"to": "00:00:35,960"
+			},
+			"offsets": {
+				"from": 33060,
+				"to": 35960
+			},
+			"text": "今天不刮风"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,960",
+				"to": "00:00:38,800"
+			},
+			"offsets": {
+				"from": 35960,
+				"to": 38800
+			},
+			"text": "雷"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,800",
+				"to": "00:00:41,780"
+			},
+			"offsets": {
+				"from": 38800,
+				"to": 41780
+			},
+			"text": "雷が鳴る"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,780",
+				"to": "00:00:45,760"
+			},
+			"offsets": {
+				"from": 41780,
+				"to": 45760
+			},
+			"text": "雷了 快进屋吧"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,760",
+				"to": "00:00:48,220"
+			},
+			"offsets": {
+				"from": 45760,
+				"to": 48220
+			},
+			"text": "下冰雹"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,220",
+				"to": "00:00:50,980"
+			},
+			"offsets": {
+				"from": 48220,
+				"to": 50980
+			},
+			"text": "氷が降る"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,980",
+				"to": "00:00:53,680"
+			},
+			"offsets": {
+				"from": 50980,
+				"to": 53680
+			},
+			"text": "今天下冰雹了"
+		}
+	]
+}

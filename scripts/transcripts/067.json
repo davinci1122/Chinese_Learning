@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1080
+			},
+			"text": "家族"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,080",
+				"to": "00:00:02,960"
+			},
+			"offsets": {
+				"from": 1080,
+				"to": 2960
+			},
+			"text": "爸爸"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,960",
+				"to": "00:00:05,000"
+			},
+			"offsets": {
+				"from": 2960,
+				"to": 5000
+			},
+			"text": "父親"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,000",
+				"to": "00:00:06,860"
+			},
+			"offsets": {
+				"from": 5000,
+				"to": 6860
+			},
+			"text": "お父さん"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,860",
+				"to": "00:00:08,980"
+			},
+			"offsets": {
+				"from": 6860,
+				"to": 8980
+			},
+			"text": "妈妈"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,980",
+				"to": "00:00:10,860"
+			},
+			"offsets": {
+				"from": 8980,
+				"to": 10860
+			},
+			"text": "母親"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,860",
+				"to": "00:00:15,000"
+			},
+			"offsets": {
+				"from": 10860,
+				"to": 15000
+			},
+			"text": "哥哥"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,000",
+				"to": "00:00:16,340"
+			},
+			"offsets": {
+				"from": 15000,
+				"to": 16340
+			},
+			"text": "兄"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,340",
+				"to": "00:00:20,400"
+			},
+			"offsets": {
+				"from": 16340,
+				"to": 20400
+			},
+			"text": "姐姐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,400",
+				"to": "00:00:21,860"
+			},
+			"offsets": {
+				"from": 20400,
+				"to": 21860
+			},
+			"text": "姉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,860",
+				"to": "00:00:25,940"
+			},
+			"offsets": {
+				"from": 21860,
+				"to": 25940
+			},
+			"text": "弟弟"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,940",
+				"to": "00:00:30,600"
+			},
+			"offsets": {
+				"from": 25940,
+				"to": 30600
+			},
+			"text": "妻子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,600",
+				"to": "00:00:33,320"
+			},
+			"offsets": {
+				"from": 30600,
+				"to": 33320
+			},
+			"text": "妻奥さん"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,320",
+				"to": "00:00:35,720"
+			},
+			"offsets": {
+				"from": 33320,
+				"to": 35720
+			},
+			"text": "丈夫"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,720",
+				"to": "00:00:38,720"
+			},
+			"offsets": {
+				"from": 35720,
+				"to": 38720
+			},
+			"text": "夫ご主人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,720",
+				"to": "00:00:41,420"
+			},
+			"offsets": {
+				"from": 38720,
+				"to": 41420
+			},
+			"text": "家庭"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,420",
+				"to": "00:00:44,120"
+			},
+			"offsets": {
+				"from": 41420,
+				"to": 44120
+			},
+			"text": "家庭"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,120",
+				"to": "00:00:46,820"
+			},
+			"offsets": {
+				"from": 44120,
+				"to": 46820
+			},
+			"text": "老家"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:49,740"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 49740
+			},
+			"text": "故郷実家"
+		}
+	]
+}

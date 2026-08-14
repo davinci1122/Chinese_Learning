@@ -1,0 +1,153 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2040
+			},
+			"text": "デザートとお菓子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,040",
+				"to": "00:00:04,020"
+			},
+			"offsets": {
+				"from": 2040,
+				"to": 4020
+			},
+			"text": "零食"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,020",
+				"to": "00:00:05,980"
+			},
+			"offsets": {
+				"from": 4020,
+				"to": 5980
+			},
+			"text": "おやつ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,980",
+				"to": "00:00:08,540"
+			},
+			"offsets": {
+				"from": 5980,
+				"to": 8540
+			},
+			"text": "点心"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,540",
+				"to": "00:00:11,600"
+			},
+			"offsets": {
+				"from": 8540,
+				"to": 11600
+			},
+			"text": "おやつ、デザート"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,600",
+				"to": "00:00:14,400"
+			},
+			"offsets": {
+				"from": 11600,
+				"to": 14400
+			},
+			"text": "甜点"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,400",
+				"to": "00:00:16,680"
+			},
+			"offsets": {
+				"from": 14400,
+				"to": 16680
+			},
+			"text": "デザート"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,680",
+				"to": "00:00:19,180"
+			},
+			"offsets": {
+				"from": 16680,
+				"to": 19180
+			},
+			"text": "冰淇淋"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,180",
+				"to": "00:00:21,520"
+			},
+			"offsets": {
+				"from": 19180,
+				"to": 21520
+			},
+			"text": "アイスクリーム"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,520",
+				"to": "00:00:24,300"
+			},
+			"offsets": {
+				"from": 21520,
+				"to": 24300
+			},
+			"text": "酸奶"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,300",
+				"to": "00:00:26,460"
+			},
+			"offsets": {
+				"from": 24300,
+				"to": 26460
+			},
+			"text": "ヨーグルト"
+		}
+	]
+}

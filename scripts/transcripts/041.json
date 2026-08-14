@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3040
+			},
+			"text": "飲料"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,040",
+				"to": "00:00:07,740"
+			},
+			"offsets": {
+				"from": 3040,
+				"to": 7740
+			},
+			"text": "冷饮"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,740",
+				"to": "00:00:10,760"
+			},
+			"offsets": {
+				"from": 7740,
+				"to": 10760
+			},
+			"text": "冷たい飲物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,760",
+				"to": "00:00:13,080"
+			},
+			"offsets": {
+				"from": 10760,
+				"to": 13080
+			},
+			"text": "温饮"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,080",
+				"to": "00:00:15,920"
+			},
+			"offsets": {
+				"from": 13080,
+				"to": 15920
+			},
+			"text": "温かい飲物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,920",
+				"to": "00:00:18,380"
+			},
+			"offsets": {
+				"from": 15920,
+				"to": 18380
+			},
+			"text": "可乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,380",
+				"to": "00:00:22,840"
+			},
+			"offsets": {
+				"from": 18380,
+				"to": 22840
+			},
+			"text": "紅茶"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,840",
+				"to": "00:00:24,760"
+			},
+			"offsets": {
+				"from": 22840,
+				"to": 24760
+			},
+			"text": "紅茶"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,760",
+				"to": "00:00:27,380"
+			},
+			"offsets": {
+				"from": 24760,
+				"to": 27380
+			},
+			"text": "花茶"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,380",
+				"to": "00:00:32,200"
+			},
+			"offsets": {
+				"from": 27380,
+				"to": 32200
+			},
+			"text": "綠茶"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,200",
+				"to": "00:00:34,200"
+			},
+			"offsets": {
+				"from": 32200,
+				"to": 34200
+			},
+			"text": "黒茶"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,200",
+				"to": "00:00:36,980"
+			},
+			"offsets": {
+				"from": 34200,
+				"to": 36980
+			},
+			"text": "乌龙茶"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,980",
+				"to": "00:00:42,140"
+			},
+			"offsets": {
+				"from": 36980,
+				"to": 42140
+			},
+			"text": "矿泉水"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,140",
+				"to": "00:00:47,740"
+			},
+			"offsets": {
+				"from": 42140,
+				"to": 47740
+			},
+			"text": "白开水"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,740",
+				"to": "00:00:52,320"
+			},
+			"offsets": {
+				"from": 47740,
+				"to": 52320
+			},
+			"text": "苹果汁"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,320",
+				"to": "00:00:55,140"
+			},
+			"offsets": {
+				"from": 52320,
+				"to": 55140
+			},
+			"text": "アップルジュース"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,140",
+				"to": "00:00:57,600"
+			},
+			"offsets": {
+				"from": 55140,
+				"to": 57600
+			},
+			"text": "番茄汁"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,600",
+				"to": "00:01:00,140"
+			},
+			"offsets": {
+				"from": 57600,
+				"to": 60140
+			},
+			"text": "トマトジュース"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,140",
+				"to": "00:01:03,000"
+			},
+			"offsets": {
+				"from": 60140,
+				"to": 63000
+			},
+			"text": "清涼飲料"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,000",
+				"to": "00:01:05,480"
+			},
+			"offsets": {
+				"from": 63000,
+				"to": 65480
+			},
+			"text": "ソフトドリンク"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,480",
+				"to": "00:01:08,140"
+			},
+			"offsets": {
+				"from": 65480,
+				"to": 68140
+			},
+			"text": "白酒"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,140",
+				"to": "00:01:11,140"
+			},
+			"offsets": {
+				"from": 68140,
+				"to": 71140
+			},
+			"text": "白ワイン"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,140",
+				"to": "00:01:12,980"
+			},
+			"offsets": {
+				"from": 71140,
+				"to": 72980
+			},
+			"text": "紅酒"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,980",
+				"to": "00:01:15,960"
+			},
+			"offsets": {
+				"from": 72980,
+				"to": 75960
+			},
+			"text": "赤ワイン"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,960",
+				"to": "00:01:18,160"
+			},
+			"offsets": {
+				"from": 75960,
+				"to": 78160
+			},
+			"text": "紹興酒"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,160",
+				"to": "00:01:20,520"
+			},
+			"offsets": {
+				"from": 78160,
+				"to": 80520
+			},
+			"text": "商工酒"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,520",
+				"to": "00:01:23,200"
+			},
+			"offsets": {
+				"from": 80520,
+				"to": 83200
+			},
+			"text": "啤酒"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,200",
+				"to": "00:01:25,000"
+			},
+			"offsets": {
+				"from": 83200,
+				"to": 85000
+			},
+			"text": "ビール"
+		}
+	]
+}

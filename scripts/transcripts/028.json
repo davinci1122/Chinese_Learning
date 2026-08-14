@@ -1,0 +1,472 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1640
+			},
+			"text": "ギモンダイシ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,640",
+				"to": "00:00:03,360"
+			},
+			"offsets": {
+				"from": 1640,
+				"to": 3360
+			},
+			"text": "谁"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,360",
+				"to": "00:00:05,100"
+			},
+			"offsets": {
+				"from": 3360,
+				"to": 5100
+			},
+			"text": "ダレ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,100",
+				"to": "00:00:08,540"
+			},
+			"offsets": {
+				"from": 5100,
+				"to": 8540
+			},
+			"text": "这是谁买的"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,540",
+				"to": "00:00:11,100"
+			},
+			"offsets": {
+				"from": 8540,
+				"to": 11100
+			},
+			"text": "什么"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,100",
+				"to": "00:00:14,660"
+			},
+			"offsets": {
+				"from": 11100,
+				"to": 14660
+			},
+			"text": "何、何の、どんな"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,660",
+				"to": "00:00:18,100"
+			},
+			"offsets": {
+				"from": 14660,
+				"to": 18100
+			},
+			"text": "你干什么呢"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,100",
+				"to": "00:00:20,060"
+			},
+			"offsets": {
+				"from": 18100,
+				"to": 20060
+			},
+			"text": "哪"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,060",
+				"to": "00:00:22,800"
+			},
+			"offsets": {
+				"from": 20060,
+				"to": 22800
+			},
+			"text": "どこ、どちら"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,800",
+				"to": "00:00:25,760"
+			},
+			"offsets": {
+				"from": 22800,
+				"to": 25760
+			},
+			"text": "你在哪住"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,760",
+				"to": "00:00:28,740"
+			},
+			"offsets": {
+				"from": 25760,
+				"to": 28740
+			},
+			"text": "哪个"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,740",
+				"to": "00:00:30,320"
+			},
+			"offsets": {
+				"from": 28740,
+				"to": 30320
+			},
+			"text": "どれ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,320",
+				"to": "00:00:33,260"
+			},
+			"offsets": {
+				"from": 30320,
+				"to": 33260
+			},
+			"text": "哪个是你的"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,260",
+				"to": "00:00:36,300"
+			},
+			"offsets": {
+				"from": 33260,
+				"to": 36300
+			},
+			"text": "怎么"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,300",
+				"to": "00:00:39,640"
+			},
+			"offsets": {
+				"from": 36300,
+				"to": 39640
+			},
+			"text": "どのように、どうやって"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,640",
+				"to": "00:00:43,740"
+			},
+			"offsets": {
+				"from": 39640,
+				"to": 43740
+			},
+			"text": "你看、怎么办好呢"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,740",
+				"to": "00:00:46,380"
+			},
+			"offsets": {
+				"from": 43740,
+				"to": 46380
+			},
+			"text": "怎么样"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,380",
+				"to": "00:00:49,140"
+			},
+			"offsets": {
+				"from": 46380,
+				"to": 49140
+			},
+			"text": "いかが、どう"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,140",
+				"to": "00:00:52,120"
+			},
+			"offsets": {
+				"from": 49140,
+				"to": 52120
+			},
+			"text": "这个怎么样"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,120",
+				"to": "00:00:54,920"
+			},
+			"offsets": {
+				"from": 52120,
+				"to": 54920
+			},
+			"text": "几"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,920",
+				"to": "00:00:57,480"
+			},
+			"offsets": {
+				"from": 54920,
+				"to": 57480
+			},
+			"text": "いくつ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,480",
+				"to": "00:01:00,420"
+			},
+			"offsets": {
+				"from": 57480,
+				"to": 60420
+			},
+			"text": "你家有几口人"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,420",
+				"to": "00:01:03,160"
+			},
+			"offsets": {
+				"from": 60420,
+				"to": 63160
+			},
+			"text": "多少"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,160",
+				"to": "00:01:05,300"
+			},
+			"offsets": {
+				"from": 63160,
+				"to": 65300
+			},
+			"text": "いくつ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,300",
+				"to": "00:01:09,460"
+			},
+			"offsets": {
+				"from": 65300,
+				"to": 69460
+			},
+			"text": "手机号码是多少"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,460",
+				"to": "00:01:12,400"
+			},
+			"offsets": {
+				"from": 69460,
+				"to": 72400
+			},
+			"text": "多大"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,400",
+				"to": "00:01:14,280"
+			},
+			"offsets": {
+				"from": 72400,
+				"to": 74280
+			},
+			"text": "いくつ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,280",
+				"to": "00:01:16,740"
+			},
+			"offsets": {
+				"from": 74280,
+				"to": 76740
+			},
+			"text": "你今年"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,740",
+				"to": "00:01:16,740"
+			},
+			"offsets": {
+				"from": 76740,
+				"to": 76740
+			},
+			"text": "你今年"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,740",
+				"to": "00:01:18,120"
+			},
+			"offsets": {
+				"from": 76740,
+				"to": 78120
+			},
+			"text": "多大了"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,120",
+				"to": "00:01:21,540"
+			},
+			"offsets": {
+				"from": 78120,
+				"to": 81540
+			},
+			"text": "什么时候"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,540",
+				"to": "00:01:23,140"
+			},
+			"offsets": {
+				"from": 81540,
+				"to": 83140
+			},
+			"text": "いつ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,140",
+				"to": "00:01:26,180"
+			},
+			"offsets": {
+				"from": 83140,
+				"to": 86180
+			},
+			"text": "你什么时候"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,180",
+				"to": "00:01:27,060"
+			},
+			"offsets": {
+				"from": 86180,
+				"to": 87060
+			},
+			"text": "回来"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,060",
+				"to": "00:01:30,720"
+			},
+			"offsets": {
+				"from": 87060,
+				"to": 90720
+			},
+			"text": "多长时间"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,720",
+				"to": "00:01:32,800"
+			},
+			"offsets": {
+				"from": 90720,
+				"to": 92800
+			},
+			"text": "どれくらいの"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,800",
+				"to": "00:01:33,300"
+			},
+			"offsets": {
+				"from": 92800,
+				"to": 93300
+			},
+			"text": "時間"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,300",
+				"to": "00:01:35,800"
+			},
+			"offsets": {
+				"from": 93300,
+				"to": 95800
+			},
+			"text": "你工作"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,800",
+				"to": "00:01:36,280"
+			},
+			"offsets": {
+				"from": 95800,
+				"to": 96280
+			},
+			"text": "你工作了"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,280",
+				"to": "00:01:37,960"
+			},
+			"offsets": {
+				"from": 96280,
+				"to": 97960
+			},
+			"text": "多长时间"
+		}
+	]
+}

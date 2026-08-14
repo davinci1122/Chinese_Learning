@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,460"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1460
+			},
+			"text": "文房具"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,460",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 1460,
+				"to": 3380
+			},
+			"text": "信封"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:05,420"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 5420
+			},
+			"text": "封筒"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,420",
+				"to": "00:00:08,200"
+			},
+			"offsets": {
+				"from": 5420,
+				"to": 8200
+			},
+			"text": "信纸"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,200",
+				"to": "00:00:10,280"
+			},
+			"offsets": {
+				"from": 8200,
+				"to": 10280
+			},
+			"text": "瓶线"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,280",
+				"to": "00:00:13,040"
+			},
+			"offsets": {
+				"from": 10280,
+				"to": 13040
+			},
+			"text": "铅笔"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,040",
+				"to": "00:00:15,120"
+			},
+			"offsets": {
+				"from": 13040,
+				"to": 15120
+			},
+			"text": "鉛筆"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,120",
+				"to": "00:00:17,860"
+			},
+			"offsets": {
+				"from": 15120,
+				"to": 17860
+			},
+			"text": "钢笔"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,860",
+				"to": "00:00:20,260"
+			},
+			"offsets": {
+				"from": 17860,
+				"to": 20260
+			},
+			"text": "万年筆"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,260",
+				"to": "00:00:23,000"
+			},
+			"offsets": {
+				"from": 20260,
+				"to": 23000
+			},
+			"text": "毛笔"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,000",
+				"to": "00:00:24,580"
+			},
+			"offsets": {
+				"from": 23000,
+				"to": 24580
+			},
+			"text": "筆"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,580",
+				"to": "00:00:27,660"
+			},
+			"offsets": {
+				"from": 24580,
+				"to": 27660
+			},
+			"text": "圆珠笔"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,660",
+				"to": "00:00:32,880"
+			},
+			"offsets": {
+				"from": 27660,
+				"to": 32880
+			},
+			"text": "自動铅笔"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,880",
+				"to": "00:00:35,780"
+			},
+			"offsets": {
+				"from": 32880,
+				"to": 35780
+			},
+			"text": "シャーペン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,780",
+				"to": "00:00:37,880"
+			},
+			"offsets": {
+				"from": 35780,
+				"to": 37880
+			},
+			"text": "笔记本"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,880",
+				"to": "00:00:39,780"
+			},
+			"offsets": {
+				"from": 37880,
+				"to": 39780
+			},
+			"text": "ノート"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,780",
+				"to": "00:00:42,380"
+			},
+			"offsets": {
+				"from": 39780,
+				"to": 42380
+			},
+			"text": "图章"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,380",
+				"to": "00:00:45,080"
+			},
+			"offsets": {
+				"from": 42380,
+				"to": 45080
+			},
+			"text": "版印鑑"
+		}
+	]
+}

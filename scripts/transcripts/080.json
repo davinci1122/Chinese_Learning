@@ -1,0 +1,406 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1280
+			},
+			"text": "行政"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,280",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 1280,
+				"to": 3280
+			},
+			"text": "国家"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:06,060"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 6060
+			},
+			"text": "国国家"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,060",
+				"to": "00:00:08,800"
+			},
+			"offsets": {
+				"from": 6060,
+				"to": 8800
+			},
+			"text": "全国"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,800",
+				"to": "00:00:10,900"
+			},
+			"offsets": {
+				"from": 8800,
+				"to": 10900
+			},
+			"text": "全国"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,900",
+				"to": "00:00:13,660"
+			},
+			"offsets": {
+				"from": 10900,
+				"to": 13660
+			},
+			"text": "祖国"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,660",
+				"to": "00:00:15,580"
+			},
+			"offsets": {
+				"from": 13660,
+				"to": 15580
+			},
+			"text": "祖国"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,580",
+				"to": "00:00:18,340"
+			},
+			"offsets": {
+				"from": 15580,
+				"to": 18340
+			},
+			"text": "民族"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,340",
+				"to": "00:00:20,440"
+			},
+			"offsets": {
+				"from": 18340,
+				"to": 20440
+			},
+			"text": "民族"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,440",
+				"to": "00:00:23,040"
+			},
+			"offsets": {
+				"from": 20440,
+				"to": 23040
+			},
+			"text": "国际"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,040",
+				"to": "00:00:26,040"
+			},
+			"offsets": {
+				"from": 23040,
+				"to": 26040
+			},
+			"text": "国際海外"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,040",
+				"to": "00:00:28,580"
+			},
+			"offsets": {
+				"from": 26040,
+				"to": 28580
+			},
+			"text": "世界"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,580",
+				"to": "00:00:33,220"
+			},
+			"offsets": {
+				"from": 28580,
+				"to": 33220
+			},
+			"text": "外国"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,220",
+				"to": "00:00:35,160"
+			},
+			"offsets": {
+				"from": 33220,
+				"to": 35160
+			},
+			"text": "外国"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,160",
+				"to": "00:00:36,380"
+			},
+			"offsets": {
+				"from": 35160,
+				"to": 36380
+			},
+			"text": "海外"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,380",
+				"to": "00:00:38,900"
+			},
+			"offsets": {
+				"from": 36380,
+				"to": 38900
+			},
+			"text": "省"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,900",
+				"to": "00:00:43,020"
+			},
+			"offsets": {
+				"from": 38900,
+				"to": 43020
+			},
+			"text": "省"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,020",
+				"to": "00:00:44,480"
+			},
+			"offsets": {
+				"from": 43020,
+				"to": 44480
+			},
+			"text": "県"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,480",
+				"to": "00:00:46,840"
+			},
+			"offsets": {
+				"from": 44480,
+				"to": 46840
+			},
+			"text": "市"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,840",
+				"to": "00:00:48,440"
+			},
+			"offsets": {
+				"from": 46840,
+				"to": 48440
+			},
+			"text": "市"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,440",
+				"to": "00:00:51,400"
+			},
+			"offsets": {
+				"from": 48440,
+				"to": 51400
+			},
+			"text": "自治区"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,400",
+				"to": "00:00:53,300"
+			},
+			"offsets": {
+				"from": 51400,
+				"to": 53300
+			},
+			"text": "自治区"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,300",
+				"to": "00:00:56,060"
+			},
+			"offsets": {
+				"from": 53300,
+				"to": 56060
+			},
+			"text": "城市"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,060",
+				"to": "00:00:57,780"
+			},
+			"offsets": {
+				"from": 56060,
+				"to": 57780
+			},
+			"text": "都市"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,780",
+				"to": "00:01:00,420"
+			},
+			"offsets": {
+				"from": 57780,
+				"to": 60420
+			},
+			"text": "農村"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,420",
+				"to": "00:01:02,380"
+			},
+			"offsets": {
+				"from": 60420,
+				"to": 62380
+			},
+			"text": "農村"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,380",
+				"to": "00:01:05,380"
+			},
+			"offsets": {
+				"from": 62380,
+				"to": 65380
+			},
+			"text": "首都"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,380",
+				"to": "00:01:09,500"
+			},
+			"offsets": {
+				"from": 65380,
+				"to": 69500
+			},
+			"text": "省区"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,500",
+				"to": "00:01:12,280"
+			},
+			"offsets": {
+				"from": 69500,
+				"to": 72280
+			},
+			"text": "県庁所在地"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,280",
+				"to": "00:01:14,800"
+			},
+			"offsets": {
+				"from": 72280,
+				"to": 74800
+			},
+			"text": "胡同"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,800",
+				"to": "00:01:16,700"
+			},
+			"offsets": {
+				"from": 74800,
+				"to": 76700
+			},
+			"text": "封筒"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,700",
+				"to": "00:01:19,580"
+			},
+			"offsets": {
+				"from": 76700,
+				"to": 79580
+			},
+			"text": "戶口"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,580",
+				"to": "00:01:21,320"
+			},
+			"offsets": {
+				"from": 79580,
+				"to": 81320
+			},
+			"text": "戸籍"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,320",
+				"to": "00:01:22,900"
+			},
+			"offsets": {
+				"from": 81320,
+				"to": 82900
+			},
+			"text": "未经许可,不得翻唱或使用"
+		}
+	]
+}

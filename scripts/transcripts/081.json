@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1840
+			},
+			"text": "今時の単語"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,840",
+				"to": "00:00:03,820"
+			},
+			"offsets": {
+				"from": 1840,
+				"to": 3820
+			},
+			"text": "派对"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,820",
+				"to": "00:00:07,580"
+			},
+			"offsets": {
+				"from": 3820,
+				"to": 7580
+			},
+			"text": "パーティー"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,580",
+				"to": "00:00:08,480"
+			},
+			"offsets": {
+				"from": 7580,
+				"to": 8480
+			},
+			"text": "閨蜜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,480",
+				"to": "00:00:11,740"
+			},
+			"offsets": {
+				"from": 8480,
+				"to": 11740
+			},
+			"text": "仲良しの女友達"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,740",
+				"to": "00:00:17,340"
+			},
+			"offsets": {
+				"from": 11740,
+				"to": 17340
+			},
+			"text": "有名なYouTuber"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,340",
+				"to": "00:00:20,000"
+			},
+			"offsets": {
+				"from": 17340,
+				"to": 20000
+			},
+			"text": "網民"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,000",
+				"to": "00:00:24,000"
+			},
+			"offsets": {
+				"from": 20000,
+				"to": 24000
+			},
+			"text": "インターネットユーザー"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,000",
+				"to": "00:00:27,160"
+			},
+			"offsets": {
+				"from": 24000,
+				"to": 27160
+			},
+			"text": "ファン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,160",
+				"to": "00:00:29,800"
+			},
+			"offsets": {
+				"from": 27160,
+				"to": 29800
+			},
+			"text": "ウェイシン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,800",
+				"to": "00:00:31,940"
+			},
+			"offsets": {
+				"from": 29800,
+				"to": 31940
+			},
+			"text": "ウィーチャット"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,940",
+				"to": "00:00:35,660"
+			},
+			"offsets": {
+				"from": 31940,
+				"to": 35660
+			},
+			"text": "ウェイボー"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,660",
+				"to": "00:00:37,820"
+			},
+			"offsets": {
+				"from": 35660,
+				"to": 37820
+			},
+			"text": "ウェイボーミニブログ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,820",
+				"to": "00:00:40,420"
+			},
+			"offsets": {
+				"from": 37820,
+				"to": 40420
+			},
+			"text": "点赞"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,420",
+				"to": "00:00:42,280"
+			},
+			"offsets": {
+				"from": 40420,
+				"to": 42280
+			},
+			"text": "いいね"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,280",
+				"to": "00:00:45,060"
+			},
+			"offsets": {
+				"from": 42280,
+				"to": 45060
+			},
+			"text": "朋友圈"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,060",
+				"to": "00:00:47,320"
+			},
+			"offsets": {
+				"from": 45060,
+				"to": 47320
+			},
+			"text": "友達の輪"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,320",
+				"to": "00:00:50,140"
+			},
+			"offsets": {
+				"from": 47320,
+				"to": 50140
+			},
+			"text": "兴趣班"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,140",
+				"to": "00:00:52,160"
+			},
+			"offsets": {
+				"from": 50140,
+				"to": 52160
+			},
+			"text": "習い事"
+		}
+	]
+}

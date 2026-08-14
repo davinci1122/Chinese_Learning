@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 880
+			},
+			"text": "家具"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,880",
+				"to": "00:00:02,940"
+			},
+			"offsets": {
+				"from": 880,
+				"to": 2940
+			},
+			"text": "桌子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,940",
+				"to": "00:00:04,420"
+			},
+			"offsets": {
+				"from": 2940,
+				"to": 4420
+			},
+			"text": "机"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,420",
+				"to": "00:00:08,280"
+			},
+			"offsets": {
+				"from": 4420,
+				"to": 8280
+			},
+			"text": "椅子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,280",
+				"to": "00:00:10,000"
+			},
+			"offsets": {
+				"from": 8280,
+				"to": 10000
+			},
+			"text": "椅子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,000",
+				"to": "00:00:12,540"
+			},
+			"offsets": {
+				"from": 10000,
+				"to": 12540
+			},
+			"text": "沙发"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,540",
+				"to": "00:00:17,220"
+			},
+			"offsets": {
+				"from": 12540,
+				"to": 17220
+			},
+			"text": "大衣柜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,220",
+				"to": "00:00:20,060"
+			},
+			"offsets": {
+				"from": 17220,
+				"to": 20060
+			},
+			"text": "洋服ダンス"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,060",
+				"to": "00:00:22,620"
+			},
+			"offsets": {
+				"from": 20060,
+				"to": 22620
+			},
+			"text": "单人床"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,620",
+				"to": "00:00:25,300"
+			},
+			"offsets": {
+				"from": 22620,
+				"to": 25300
+			},
+			"text": "シングルベッド"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,300",
+				"to": "00:00:28,180"
+			},
+			"offsets": {
+				"from": 25300,
+				"to": 28180
+			},
+			"text": "双人床"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,180",
+				"to": "00:00:30,560"
+			},
+			"offsets": {
+				"from": 28180,
+				"to": 30560
+			},
+			"text": "ダブルベッド"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,560",
+				"to": "00:00:33,200"
+			},
+			"offsets": {
+				"from": 30560,
+				"to": 33200
+			},
+			"text": "茶机"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,200",
+				"to": "00:00:35,780"
+			},
+			"offsets": {
+				"from": 33200,
+				"to": 35780
+			},
+			"text": "小型のテーブル"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,780",
+				"to": "00:00:36,680"
+			},
+			"offsets": {
+				"from": 35780,
+				"to": 36680
+			},
+			"text": "茶宅"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,680",
+				"to": "00:00:39,820"
+			},
+			"offsets": {
+				"from": 36680,
+				"to": 39820
+			},
+			"text": "收妆台"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,820",
+				"to": "00:00:41,860"
+			},
+			"offsets": {
+				"from": 39820,
+				"to": 41860
+			},
+			"text": "化粧台"
+		}
+	]
+}

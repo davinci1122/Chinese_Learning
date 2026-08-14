@@ -1,0 +1,461 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4140
+			},
+			"text": "名詞七 人 家族"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,140",
+				"to": "00:00:06,060"
+			},
+			"offsets": {
+				"from": 4140,
+				"to": 6060
+			},
+			"text": "大家"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,060",
+				"to": "00:00:08,900"
+			},
+			"offsets": {
+				"from": 6060,
+				"to": 8900
+			},
+			"text": "みな みんな"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,900",
+				"to": "00:00:12,740"
+			},
+			"offsets": {
+				"from": 8900,
+				"to": 12740
+			},
+			"text": "大家都盼着他来"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,740",
+				"to": "00:00:15,700"
+			},
+			"offsets": {
+				"from": 12740,
+				"to": 15700
+			},
+			"text": "老人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,700",
+				"to": "00:00:19,100"
+			},
+			"offsets": {
+				"from": 15700,
+				"to": 19100
+			},
+			"text": "お年寄 老人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,100",
+				"to": "00:00:23,920"
+			},
+			"offsets": {
+				"from": 19100,
+				"to": 23920
+			},
+			"text": "老人在公園打太极拳"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,920",
+				"to": "00:00:27,320"
+			},
+			"offsets": {
+				"from": 23920,
+				"to": 27320
+			},
+			"text": "年輕人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,120",
+				"to": "00:00:30,480"
+			},
+			"offsets": {
+				"from": 28120,
+				"to": 30480
+			},
+			"text": "若者 青年"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,480",
+				"to": "00:00:34,580"
+			},
+			"offsets": {
+				"from": 30480,
+				"to": 34580
+			},
+			"text": "年輕人都喜歡他"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,580",
+				"to": "00:00:37,380"
+			},
+			"offsets": {
+				"from": 34580,
+				"to": 37380
+			},
+			"text": "孩子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,380",
+				"to": "00:00:39,260"
+			},
+			"offsets": {
+				"from": 37380,
+				"to": 39260
+			},
+			"text": "子供"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,260",
+				"to": "00:00:43,040"
+			},
+			"offsets": {
+				"from": 39260,
+				"to": 43040
+			},
+			"text": "孩子玩得很高興"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,040",
+				"to": "00:00:46,120"
+			},
+			"offsets": {
+				"from": 43040,
+				"to": 46120
+			},
+			"text": "女孩"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,120",
+				"to": "00:00:49,260"
+			},
+			"offsets": {
+				"from": 46120,
+				"to": 49260
+			},
+			"text": "女子 女子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,260",
+				"to": "00:00:52,660"
+			},
+			"offsets": {
+				"from": 49260,
+				"to": 52660
+			},
+			"text": "他有一個女孩"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,660",
+				"to": "00:00:55,600"
+			},
+			"offsets": {
+				"from": 52660,
+				"to": 55600
+			},
+			"text": "客人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,240",
+				"to": "00:00:58,600"
+			},
+			"offsets": {
+				"from": 56240,
+				"to": 58600
+			},
+			"text": "お客さん 顧客"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,600",
+				"to": "00:01:03,580"
+			},
+			"offsets": {
+				"from": 58600,
+				"to": 63580
+			},
+			"text": "今天 家里来客人了"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,580",
+				"to": "00:01:06,180"
+			},
+			"offsets": {
+				"from": 63580,
+				"to": 66180
+			},
+			"text": "同學"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,180",
+				"to": "00:01:09,700"
+			},
+			"offsets": {
+				"from": 66180,
+				"to": 69700
+			},
+			"text": "クラスメイト 学友"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,700",
+				"to": "00:01:13,940"
+			},
+			"offsets": {
+				"from": 69700,
+				"to": 73940
+			},
+			"text": "他 是我大學的同學"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,940",
+				"to": "00:01:17,040"
+			},
+			"offsets": {
+				"from": 73940,
+				"to": 77040
+			},
+			"text": "爺爺"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,040",
+				"to": "00:01:19,900"
+			},
+			"offsets": {
+				"from": 77040,
+				"to": 79900
+			},
+			"text": "祖父 おじいさん"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,900",
+				"to": "00:01:21,840"
+			},
+			"offsets": {
+				"from": 79900,
+				"to": 81840
+			},
+			"text": "奶奶"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,840",
+				"to": "00:01:22,260"
+			},
+			"offsets": {
+				"from": 81840,
+				"to": 82260
+			},
+			"text": "奶奶"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,260",
+				"to": "00:01:25,300"
+			},
+			"offsets": {
+				"from": 82260,
+				"to": 85300
+			},
+			"text": "祖母 おばあさん"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,300",
+				"to": "00:01:30,160"
+			},
+			"offsets": {
+				"from": 85300,
+				"to": 90160
+			},
+			"text": "爺爺 奶奶 身体都很好"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,160",
+				"to": "00:01:33,040"
+			},
+			"offsets": {
+				"from": 90160,
+				"to": 93040
+			},
+			"text": "妹妹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,040",
+				"to": "00:01:33,160"
+			},
+			"offsets": {
+				"from": 93040,
+				"to": 93160
+			},
+			"text": "妹妹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,160",
+				"to": "00:01:34,180"
+			},
+			"offsets": {
+				"from": 93160,
+				"to": 94180
+			},
+			"text": "妹妹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,180",
+				"to": "00:01:34,180"
+			},
+			"offsets": {
+				"from": 94180,
+				"to": 94180
+			},
+			"text": "妹妹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,180",
+				"to": "00:01:35,100"
+			},
+			"offsets": {
+				"from": 94180,
+				"to": 95100
+			},
+			"text": "妹妹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,100",
+				"to": "00:01:39,580"
+			},
+			"offsets": {
+				"from": 95100,
+				"to": 99580
+			},
+			"text": "我妹妹 今年考大学"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,580",
+				"to": "00:01:42,460"
+			},
+			"offsets": {
+				"from": 99580,
+				"to": 102460
+			},
+			"text": "家鄉"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,460",
+				"to": "00:01:42,460"
+			},
+			"offsets": {
+				"from": 102460,
+				"to": 102460
+			},
+			"text": "家鄉"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,460",
+				"to": "00:01:45,520"
+			},
+			"offsets": {
+				"from": 102460,
+				"to": 105520
+			},
+			"text": "ふるさと 故郷"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,520",
+				"to": "00:01:49,100"
+			},
+			"offsets": {
+				"from": 105520,
+				"to": 109100
+			},
+			"text": "家鄉 變化很大"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,100",
+				"to": "00:01:50,280"
+			},
+			"offsets": {
+				"from": 109100,
+				"to": 110280
+			},
+			"text": "优优独播剧场——YoYo Television Series Exclusive"
+		}
+	]
+}

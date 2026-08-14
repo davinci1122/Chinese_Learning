@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,780"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 780
+			},
+			"text": "色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,780",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 780,
+				"to": 2820
+			},
+			"text": "红色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,820",
+				"to": "00:00:04,420"
+			},
+			"offsets": {
+				"from": 2820,
+				"to": 4420
+			},
+			"text": "赤"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,420",
+				"to": "00:00:07,120"
+			},
+			"offsets": {
+				"from": 4420,
+				"to": 7120
+			},
+			"text": "白色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,120",
+				"to": "00:00:08,600"
+			},
+			"offsets": {
+				"from": 7120,
+				"to": 8600
+			},
+			"text": "白"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,600",
+				"to": "00:00:11,440"
+			},
+			"offsets": {
+				"from": 8600,
+				"to": 11440
+			},
+			"text": "黑色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,440",
+				"to": "00:00:12,820"
+			},
+			"offsets": {
+				"from": 11440,
+				"to": 12820
+			},
+			"text": "黄"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,820",
+				"to": "00:00:15,520"
+			},
+			"offsets": {
+				"from": 12820,
+				"to": 15520
+			},
+			"text": "黄色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,520",
+				"to": "00:00:17,360"
+			},
+			"offsets": {
+				"from": 15520,
+				"to": 17360
+			},
+			"text": "黄色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,360",
+				"to": "00:00:20,260"
+			},
+			"offsets": {
+				"from": 17360,
+				"to": 20260
+			},
+			"text": "粉红色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,260",
+				"to": "00:00:22,120"
+			},
+			"offsets": {
+				"from": 20260,
+				"to": 22120
+			},
+			"text": "ピンク"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,120",
+				"to": "00:00:24,800"
+			},
+			"offsets": {
+				"from": 22120,
+				"to": 24800
+			},
+			"text": "棕色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,800",
+				"to": "00:00:26,540"
+			},
+			"offsets": {
+				"from": 24800,
+				"to": 26540
+			},
+			"text": "茶色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,540",
+				"to": "00:00:29,100"
+			},
+			"offsets": {
+				"from": 26540,
+				"to": 29100
+			},
+			"text": "绿色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,100",
+				"to": "00:00:33,820"
+			},
+			"offsets": {
+				"from": 29100,
+				"to": 33820
+			},
+			"text": "金黄色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,820",
+				"to": "00:00:35,760"
+			},
+			"offsets": {
+				"from": 33820,
+				"to": 35760
+			},
+			"text": "金色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,760",
+				"to": "00:00:38,320"
+			},
+			"offsets": {
+				"from": 35760,
+				"to": 38320
+			},
+			"text": "银色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,320",
+				"to": "00:00:40,320"
+			},
+			"offsets": {
+				"from": 38320,
+				"to": 40320
+			},
+			"text": "金色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,320",
+				"to": "00:00:42,880"
+			},
+			"offsets": {
+				"from": 40320,
+				"to": 42880
+			},
+			"text": "灰色"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,880",
+				"to": "00:00:45,920"
+			},
+			"offsets": {
+				"from": 42880,
+				"to": 45920
+			},
+			"text": "グレー"
+		}
+	]
+}

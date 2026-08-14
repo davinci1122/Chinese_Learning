@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4380
+			},
+			"text": "4. 人の品性、行為を形容する"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,380",
+				"to": "00:00:06,200"
+			},
+			"offsets": {
+				"from": 4380,
+				"to": 6200
+			},
+			"text": "聰明"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,200",
+				"to": "00:00:09,720"
+			},
+			"offsets": {
+				"from": 6200,
+				"to": 9720
+			},
+			"text": "頭がいい、聰明である"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,720",
+				"to": "00:00:12,860"
+			},
+			"offsets": {
+				"from": 9720,
+				"to": 12860
+			},
+			"text": "他聰明能幹"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,860",
+				"to": "00:00:15,360"
+			},
+			"offsets": {
+				"from": 12860,
+				"to": 15360
+			},
+			"text": "笨"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,360",
+				"to": "00:00:18,660"
+			},
+			"offsets": {
+				"from": 15360,
+				"to": 18660
+			},
+			"text": "頭が悪い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,660",
+				"to": "00:00:21,140"
+			},
+			"offsets": {
+				"from": 18660,
+				"to": 21140
+			},
+			"text": "他腦筋很笨"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,140",
+				"to": "00:00:23,840"
+			},
+			"offsets": {
+				"from": 21140,
+				"to": 23840
+			},
+			"text": "認真"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,840",
+				"to": "00:00:26,160"
+			},
+			"offsets": {
+				"from": 23840,
+				"to": 26160
+			},
+			"text": "真面目である"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,420",
+				"to": "00:00:30,480"
+			},
+			"offsets": {
+				"from": 27420,
+				"to": 30480
+			},
+			"text": "工作態度非常認真"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,480",
+				"to": "00:00:33,480"
+			},
+			"offsets": {
+				"from": 30480,
+				"to": 33480
+			},
+			"text": "努力"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,480",
+				"to": "00:00:36,880"
+			},
+			"offsets": {
+				"from": 33480,
+				"to": 36880
+			},
+			"text": "努力する、頑張る"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,880",
+				"to": "00:00:40,560"
+			},
+			"offsets": {
+				"from": 36880,
+				"to": 40560
+			},
+			"text": "他学習非常努力"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,560",
+				"to": "00:00:43,400"
+			},
+			"offsets": {
+				"from": 40560,
+				"to": 43400
+			},
+			"text": "老實"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,400",
+				"to": "00:00:46,820"
+			},
+			"offsets": {
+				"from": 43400,
+				"to": 46820
+			},
+			"text": "大人しい、誠実である"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:50,440"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 50440
+			},
+			"text": "他是一個老實人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,440",
+				"to": "00:00:53,340"
+			},
+			"offsets": {
+				"from": 50440,
+				"to": 53340
+			},
+			"text": "謙虛"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,340",
+				"to": "00:00:55,520"
+			},
+			"offsets": {
+				"from": 53340,
+				"to": 55520
+			},
+			"text": "謙虚である"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,520",
+				"to": "00:00:58,900"
+			},
+			"offsets": {
+				"from": 55520,
+				"to": 58900
+			},
+			"text": "你太謙虛了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,900",
+				"to": "00:01:01,460"
+			},
+			"offsets": {
+				"from": 58900,
+				"to": 61460
+			},
+			"text": "勤快"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,460",
+				"to": "00:01:04,980"
+			},
+			"offsets": {
+				"from": 61460,
+				"to": 64980
+			},
+			"text": "勤勉である、豆である"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,980",
+				"to": "00:01:09,040"
+			},
+			"offsets": {
+				"from": 64980,
+				"to": 69040
+			},
+			"text": "他比任何人都勤快"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,040",
+				"to": "00:01:11,720"
+			},
+			"offsets": {
+				"from": 69040,
+				"to": 71720
+			},
+			"text": "懶"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,720",
+				"to": "00:01:15,580"
+			},
+			"offsets": {
+				"from": 71720,
+				"to": 75580
+			},
+			"text": "物腐である、武将である"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,580",
+				"to": "00:01:18,500"
+			},
+			"offsets": {
+				"from": 75580,
+				"to": 78500
+			},
+			"text": "这个人很懶"
+		}
+	]
+}

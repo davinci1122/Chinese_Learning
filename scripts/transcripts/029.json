@@ -1,0 +1,395 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,340"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1340
+			},
+			"text": "助動詞"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,340",
+				"to": "00:00:05,280"
+			},
+			"offsets": {
+				"from": 1340,
+				"to": 5280
+			},
+			"text": "我想吃北京烤鴨"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,280",
+				"to": "00:00:08,140"
+			},
+			"offsets": {
+				"from": 5280,
+				"to": 8140
+			},
+			"text": "想"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,140",
+				"to": "00:00:10,040"
+			},
+			"offsets": {
+				"from": 8140,
+				"to": 10040
+			},
+			"text": "したい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,040",
+				"to": "00:00:13,080"
+			},
+			"offsets": {
+				"from": 10040,
+				"to": 13080
+			},
+			"text": "你想買幾個"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,080",
+				"to": "00:00:15,640"
+			},
+			"offsets": {
+				"from": 13080,
+				"to": 15640
+			},
+			"text": "要"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,640",
+				"to": "00:00:18,280"
+			},
+			"offsets": {
+				"from": 15640,
+				"to": 18280
+			},
+			"text": "しなければならない"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,280",
+				"to": "00:00:22,160"
+			},
+			"offsets": {
+				"from": 18280,
+				"to": 22160
+			},
+			"text": "他说他要去看看"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,160",
+				"to": "00:00:24,740"
+			},
+			"offsets": {
+				"from": 22160,
+				"to": 24740
+			},
+			"text": "得"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,740",
+				"to": "00:00:27,340"
+			},
+			"offsets": {
+				"from": 24740,
+				"to": 27340
+			},
+			"text": "しなければならない"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,440",
+				"to": "00:00:30,980"
+			},
+			"offsets": {
+				"from": 28440,
+				"to": 30980
+			},
+			"text": "我得趕快告诉他"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,980",
+				"to": "00:00:33,820"
+			},
+			"offsets": {
+				"from": 30980,
+				"to": 33820
+			},
+			"text": "打算"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,820",
+				"to": "00:00:36,280"
+			},
+			"offsets": {
+				"from": 33820,
+				"to": 36280
+			},
+			"text": "するつもりである"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,280",
+				"to": "00:00:39,340"
+			},
+			"offsets": {
+				"from": 36280,
+				"to": 39340
+			},
+			"text": "你打算買吗"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,340",
+				"to": "00:00:42,060"
+			},
+			"offsets": {
+				"from": 39340,
+				"to": 42060
+			},
+			"text": "准备"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,060",
+				"to": "00:00:44,680"
+			},
+			"offsets": {
+				"from": 42060,
+				"to": 44680
+			},
+			"text": "する予定だ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,680",
+				"to": "00:00:48,720"
+			},
+			"offsets": {
+				"from": 44680,
+				"to": 48720
+			},
+			"text": "我准备回老家过年"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,720",
+				"to": "00:00:51,680"
+			},
+			"offsets": {
+				"from": 48720,
+				"to": 51680
+			},
+			"text": "应该"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,680",
+				"to": "00:00:53,820"
+			},
+			"offsets": {
+				"from": 51680,
+				"to": 53820
+			},
+			"text": "すべきである"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,860",
+				"to": "00:00:57,820"
+			},
+			"offsets": {
+				"from": 54860,
+				"to": 57820
+			},
+			"text": "你应该去尝试一下"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,820",
+				"to": "00:01:00,780"
+			},
+			"offsets": {
+				"from": 57820,
+				"to": 60780
+			},
+			"text": "愿意"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,780",
+				"to": "00:01:02,560"
+			},
+			"offsets": {
+				"from": 60780,
+				"to": 62560
+			},
+			"text": "したい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,560",
+				"to": "00:01:06,660"
+			},
+			"offsets": {
+				"from": 62560,
+				"to": 66660
+			},
+			"text": "我愿意跟他一起去"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,660",
+				"to": "00:01:09,040"
+			},
+			"offsets": {
+				"from": 66660,
+				"to": 69040
+			},
+			"text": "会"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,040",
+				"to": "00:01:12,500"
+			},
+			"offsets": {
+				"from": 69040,
+				"to": 72500
+			},
+			"text": "できるが可能だ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,500",
+				"to": "00:01:15,860"
+			},
+			"offsets": {
+				"from": 72500,
+				"to": 75860
+			},
+			"text": "你会说汉语吗"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,860",
+				"to": "00:01:18,240"
+			},
+			"offsets": {
+				"from": 75860,
+				"to": 78240
+			},
+			"text": "能"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,240",
+				"to": "00:01:21,660"
+			},
+			"offsets": {
+				"from": 78240,
+				"to": 81660
+			},
+			"text": "できるが可能だ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,660",
+				"to": "00:01:24,500"
+			},
+			"offsets": {
+				"from": 81660,
+				"to": 84500
+			},
+			"text": "你能吃几个"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,500",
+				"to": "00:01:27,300"
+			},
+			"offsets": {
+				"from": 84500,
+				"to": 87300
+			},
+			"text": "可以"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,300",
+				"to": "00:01:29,560"
+			},
+			"offsets": {
+				"from": 87300,
+				"to": 89560
+			},
+			"text": "してもいい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,560",
+				"to": "00:01:33,820"
+			},
+			"offsets": {
+				"from": 89560,
+				"to": 93820
+			},
+			"text": "这里可以使用手机吗"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,820",
+				"to": "00:02:03,800"
+			},
+			"offsets": {
+				"from": 93820,
+				"to": 123800
+			},
+			"text": "谢谢大家"
+		}
+	]
+}

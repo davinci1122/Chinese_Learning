@@ -1,0 +1,439 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2000
+			},
+			"text": "生活用品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,000",
+				"to": "00:00:04,360"
+			},
+			"offsets": {
+				"from": 2000,
+				"to": 4360
+			},
+			"text": "日用品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,360",
+				"to": "00:00:07,240"
+			},
+			"offsets": {
+				"from": 4360,
+				"to": 7240
+			},
+			"text": "生活用品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,240",
+				"to": "00:00:09,660"
+			},
+			"offsets": {
+				"from": 7240,
+				"to": 9660
+			},
+			"text": "毛巾"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,660",
+				"to": "00:00:11,460"
+			},
+			"offsets": {
+				"from": 9660,
+				"to": 11460
+			},
+			"text": "タオル"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,460",
+				"to": "00:00:14,100"
+			},
+			"offsets": {
+				"from": 11460,
+				"to": 14100
+			},
+			"text": "雨伞"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,100",
+				"to": "00:00:15,820"
+			},
+			"offsets": {
+				"from": 14100,
+				"to": 15820
+			},
+			"text": "傘"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,820",
+				"to": "00:00:18,840"
+			},
+			"offsets": {
+				"from": 15820,
+				"to": 18840
+			},
+			"text": "遮阳伞"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,840",
+				"to": "00:00:20,660"
+			},
+			"offsets": {
+				"from": 18840,
+				"to": 20660
+			},
+			"text": "日傘"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,660",
+				"to": "00:00:23,260"
+			},
+			"offsets": {
+				"from": 20660,
+				"to": 23260
+			},
+			"text": "钥匙"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,260",
+				"to": "00:00:24,840"
+			},
+			"offsets": {
+				"from": 23260,
+				"to": 24840
+			},
+			"text": "鍵"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,840",
+				"to": "00:00:27,400"
+			},
+			"offsets": {
+				"from": 24840,
+				"to": 27400
+			},
+			"text": "牙刷"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,400",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 27400,
+				"to": 29440
+			},
+			"text": "歯ブラシ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,440",
+				"to": "00:00:32,040"
+			},
+			"offsets": {
+				"from": 29440,
+				"to": 32040
+			},
+			"text": "牙膏"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,040",
+				"to": "00:00:34,840"
+			},
+			"offsets": {
+				"from": 32040,
+				"to": 34840
+			},
+			"text": "歯磨き"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,840",
+				"to": "00:00:36,780"
+			},
+			"offsets": {
+				"from": 34840,
+				"to": 36780
+			},
+			"text": "香皂"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,780",
+				"to": "00:00:38,780"
+			},
+			"offsets": {
+				"from": 36780,
+				"to": 38780
+			},
+			"text": "石鹸"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,780",
+				"to": "00:00:42,140"
+			},
+			"offsets": {
+				"from": 38780,
+				"to": 42140
+			},
+			"text": "隐形眼镜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,140",
+				"to": "00:00:44,840"
+			},
+			"offsets": {
+				"from": 42140,
+				"to": 44840
+			},
+			"text": "コンタクトレンズ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,840",
+				"to": "00:00:47,360"
+			},
+			"offsets": {
+				"from": 44840,
+				"to": 47360
+			},
+			"text": "指甲刀"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,360",
+				"to": "00:00:49,220"
+			},
+			"offsets": {
+				"from": 47360,
+				"to": 49220
+			},
+			"text": "爪切"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,220",
+				"to": "00:00:52,700"
+			},
+			"offsets": {
+				"from": 49220,
+				"to": 52700
+			},
+			"text": "妇女用品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,700",
+				"to": "00:00:55,100"
+			},
+			"offsets": {
+				"from": 52700,
+				"to": 55100
+			},
+			"text": "生理用品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,100",
+				"to": "00:00:57,800"
+			},
+			"offsets": {
+				"from": 55100,
+				"to": 57800
+			},
+			"text": "手帕"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,800",
+				"to": "00:00:59,840"
+			},
+			"offsets": {
+				"from": 57800,
+				"to": 59840
+			},
+			"text": "ハンカチ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,840",
+				"to": "00:01:02,480"
+			},
+			"offsets": {
+				"from": 59840,
+				"to": 62480
+			},
+			"text": "皮包"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,480",
+				"to": "00:01:04,420"
+			},
+			"offsets": {
+				"from": 62480,
+				"to": 64420
+			},
+			"text": "バッグ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,420",
+				"to": "00:01:07,040"
+			},
+			"offsets": {
+				"from": 64420,
+				"to": 67040
+			},
+			"text": "前包"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,040",
+				"to": "00:01:09,080"
+			},
+			"offsets": {
+				"from": 67040,
+				"to": 69080
+			},
+			"text": "財布"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,080",
+				"to": "00:01:11,560"
+			},
+			"offsets": {
+				"from": 69080,
+				"to": 71560
+			},
+			"text": "墨鏡"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,560",
+				"to": "00:01:14,420"
+			},
+			"offsets": {
+				"from": 71560,
+				"to": 74420
+			},
+			"text": "サングラス"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,420",
+				"to": "00:01:16,540"
+			},
+			"offsets": {
+				"from": 74420,
+				"to": 76540
+			},
+			"text": "口罩"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,540",
+				"to": "00:01:18,480"
+			},
+			"offsets": {
+				"from": 76540,
+				"to": 78480
+			},
+			"text": "マスク"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,480",
+				"to": "00:01:21,540"
+			},
+			"offsets": {
+				"from": 78480,
+				"to": 81540
+			},
+			"text": "充電器"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,540",
+				"to": "00:01:23,780"
+			},
+			"offsets": {
+				"from": 81540,
+				"to": 83780
+			},
+			"text": "充電器"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,780",
+				"to": "00:01:26,780"
+			},
+			"offsets": {
+				"from": 83780,
+				"to": 86780
+			},
+			"text": "打火機"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,780",
+				"to": "00:01:28,740"
+			},
+			"offsets": {
+				"from": 86780,
+				"to": 88740
+			},
+			"text": "ライター"
+		}
+	]
+}

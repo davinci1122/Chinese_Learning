@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2140
+			},
+			"text": "8. その他"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,140",
+				"to": "00:00:03,680"
+			},
+			"offsets": {
+				"from": 2140,
+				"to": 3680
+			},
+			"text": "近"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,680",
+				"to": "00:00:06,040"
+			},
+			"offsets": {
+				"from": 3680,
+				"to": 6040
+			},
+			"text": "近い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,040",
+				"to": "00:00:09,520"
+			},
+			"offsets": {
+				"from": 6040,
+				"to": 9520
+			},
+			"text": "从这儿到车站很近"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,520",
+				"to": "00:00:12,240"
+			},
+			"offsets": {
+				"from": 9520,
+				"to": 12240
+			},
+			"text": "远"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,240",
+				"to": "00:00:13,820"
+			},
+			"offsets": {
+				"from": 12240,
+				"to": 13820
+			},
+			"text": "遠"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,820",
+				"to": "00:00:18,020"
+			},
+			"offsets": {
+				"from": 13820,
+				"to": 18020
+			},
+			"text": "坐地铁去不太远"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,020",
+				"to": "00:00:21,020"
+			},
+			"offsets": {
+				"from": 18020,
+				"to": 21020
+			},
+			"text": "方便"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,020",
+				"to": "00:00:23,220"
+			},
+			"offsets": {
+				"from": 21020,
+				"to": 23220
+			},
+			"text": "便利である"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,220",
+				"to": "00:00:26,700"
+			},
+			"offsets": {
+				"from": 23220,
+				"to": 26700
+			},
+			"text": "交通非常方便"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,700",
+				"to": "00:00:29,660"
+			},
+			"offsets": {
+				"from": 26700,
+				"to": 29660
+			},
+			"text": "好听"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,660",
+				"to": "00:00:32,540"
+			},
+			"offsets": {
+				"from": 29660,
+				"to": 32540
+			},
+			"text": "音が美しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,540",
+				"to": "00:00:36,100"
+			},
+			"offsets": {
+				"from": 32540,
+				"to": 36100
+			},
+			"text": "他的歌声很好听"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,100",
+				"to": "00:00:39,060"
+			},
+			"offsets": {
+				"from": 36100,
+				"to": 39060
+			},
+			"text": "突然"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,060",
+				"to": "00:00:41,060"
+			},
+			"offsets": {
+				"from": 39060,
+				"to": 41060
+			},
+			"text": "突然"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,060",
+				"to": "00:00:45,060"
+			},
+			"offsets": {
+				"from": 41060,
+				"to": 45060
+			},
+			"text": "他来得很突然"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,060",
+				"to": "00:00:47,060"
+			},
+			"offsets": {
+				"from": 45060,
+				"to": 47060
+			},
+			"text": "疼"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,060",
+				"to": "00:00:49,060"
+			},
+			"offsets": {
+				"from": 47060,
+				"to": 49060
+			},
+			"text": "痛い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,060",
+				"to": "00:00:52,060"
+			},
+			"offsets": {
+				"from": 49060,
+				"to": 52060
+			},
+			"text": "我头有点疼"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,060",
+				"to": "00:00:54,640"
+			},
+			"offsets": {
+				"from": 52060,
+				"to": 54640
+			},
+			"text": "累"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,640",
+				"to": "00:00:56,620"
+			},
+			"offsets": {
+				"from": 54640,
+				"to": 56620
+			},
+			"text": "疲れる"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,620",
+				"to": "00:00:59,120"
+			},
+			"offsets": {
+				"from": 56620,
+				"to": 59120
+			},
+			"text": "忙了一天"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,120",
+				"to": "00:01:00,520"
+			},
+			"offsets": {
+				"from": 59120,
+				"to": 60520
+			},
+			"text": "累死了"
+		}
+	]
+}

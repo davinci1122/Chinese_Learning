@@ -1,0 +1,76 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:28,240"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 28240
+			},
+			"text": "人体 身体 身高 身長 姿勢 姿勢 性格 頭 頭 臉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,240",
+				"to": "00:00:56,480"
+			},
+			"offsets": {
+				"from": 28240,
+				"to": 56480
+			},
+			"text": "顔 顔色 顔色 腰 腰 嘴 口 耳 耳 眼睛 鼻子 鼻"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,480",
+				"to": "00:01:24,640"
+			},
+			"offsets": {
+				"from": 56480,
+				"to": 84640
+			},
+			"text": "腿 足 手 手 手指 指 脖子 首 肩 肩 後背 背中 肚子 腹"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,640",
+				"to": "00:01:28,880"
+			},
+			"offsets": {
+				"from": 84640,
+				"to": 88880
+			},
+			"text": "屁股 尻 肩 尻"
+		}
+	]
+}

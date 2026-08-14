@@ -1,0 +1,395 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4040
+			},
+			"text": "名詞3 食べる、飲む"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,040",
+				"to": "00:00:05,640"
+			},
+			"offsets": {
+				"from": 4040,
+				"to": 5640
+			},
+			"text": "咖啡"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,640",
+				"to": "00:00:08,260"
+			},
+			"offsets": {
+				"from": 5640,
+				"to": 8260
+			},
+			"text": "コーヒー"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,260",
+				"to": "00:00:11,300"
+			},
+			"offsets": {
+				"from": 8260,
+				"to": 11300
+			},
+			"text": "我要一杯咖啡"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,300",
+				"to": "00:00:14,300"
+			},
+			"offsets": {
+				"from": 11300,
+				"to": 14300
+			},
+			"text": "橙汁"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,300",
+				"to": "00:00:16,760"
+			},
+			"offsets": {
+				"from": 14300,
+				"to": 16760
+			},
+			"text": "オレンジジュース"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,760",
+				"to": "00:00:19,640"
+			},
+			"offsets": {
+				"from": 16760,
+				"to": 19640
+			},
+			"text": "有橙汁吗"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,640",
+				"to": "00:00:22,620"
+			},
+			"offsets": {
+				"from": 19640,
+				"to": 22620
+			},
+			"text": "日餐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,620",
+				"to": "00:00:24,420"
+			},
+			"offsets": {
+				"from": 22620,
+				"to": 24420
+			},
+			"text": "和食"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,420",
+				"to": "00:00:28,320"
+			},
+			"offsets": {
+				"from": 24420,
+				"to": 28320
+			},
+			"text": "咱们去吃日餐吧"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,480"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31480
+			},
+			"text": "水果"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,480",
+				"to": "00:00:33,500"
+			},
+			"offsets": {
+				"from": 31480,
+				"to": 33500
+			},
+			"text": "果物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,500",
+				"to": "00:00:37,260"
+			},
+			"offsets": {
+				"from": 33500,
+				"to": 37260
+			},
+			"text": "水果的种类很多"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,260",
+				"to": "00:00:40,340"
+			},
+			"offsets": {
+				"from": 37260,
+				"to": 40340
+			},
+			"text": "西瓜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,340",
+				"to": "00:00:45,840"
+			},
+			"offsets": {
+				"from": 40340,
+				"to": 45840
+			},
+			"text": "我喜欢吃西瓜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,840",
+				"to": "00:00:49,020"
+			},
+			"offsets": {
+				"from": 45840,
+				"to": 49020
+			},
+			"text": "蔬菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,020",
+				"to": "00:00:55,680"
+			},
+			"offsets": {
+				"from": 49020,
+				"to": 55680
+			},
+			"text": "在超市买了一些蔬菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,680",
+				"to": "00:00:59,040"
+			},
+			"offsets": {
+				"from": 55680,
+				"to": 59040
+			},
+			"text": "西红柿"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:00,980"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 60980
+			},
+			"text": "トマト"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,980",
+				"to": "00:01:03,180"
+			},
+			"offsets": {
+				"from": 60980,
+				"to": 63180
+			},
+			"text": "鸡蛋"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,180",
+				"to": "00:01:04,980"
+			},
+			"offsets": {
+				"from": 63180,
+				"to": 64980
+			},
+			"text": "たまんご"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,980",
+				"to": "00:01:08,900"
+			},
+			"offsets": {
+				"from": 64980,
+				"to": 68900
+			},
+			"text": "西红柿炒鸡蛋"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,900",
+				"to": "00:01:12,200"
+			},
+			"offsets": {
+				"from": 68900,
+				"to": 72200
+			},
+			"text": "巧克力"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,200",
+				"to": "00:01:14,220"
+			},
+			"offsets": {
+				"from": 72200,
+				"to": 74220
+			},
+			"text": "チョコレート"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,220",
+				"to": "00:01:16,540"
+			},
+			"offsets": {
+				"from": 74220,
+				"to": 76540
+			},
+			"text": "蛋糕"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,540",
+				"to": "00:01:18,500"
+			},
+			"offsets": {
+				"from": 76540,
+				"to": 78500
+			},
+			"text": "ケーキ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,500",
+				"to": "00:01:23,180"
+			},
+			"offsets": {
+				"from": 78500,
+				"to": 83180
+			},
+			"text": "巧克力蛋糕没有了"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,180",
+				"to": "00:01:25,920"
+			},
+			"offsets": {
+				"from": 83180,
+				"to": 85920
+			},
+			"text": "海鲜"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,920",
+				"to": "00:01:27,820"
+			},
+			"offsets": {
+				"from": 85920,
+				"to": 87820
+			},
+			"text": "海鲜"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,820",
+				"to": "00:01:32,240"
+			},
+			"offsets": {
+				"from": 87820,
+				"to": 92240
+			},
+			"text": "今天吃海鲜火锅"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,240",
+				"to": "00:01:35,400"
+			},
+			"offsets": {
+				"from": 92240,
+				"to": 95400
+			},
+			"text": "香油"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,400",
+				"to": "00:01:37,380"
+			},
+			"offsets": {
+				"from": 95400,
+				"to": 97380
+			},
+			"text": "胡麻油"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,380",
+				"to": "00:01:40,680"
+			},
+			"offsets": {
+				"from": 97380,
+				"to": 100680
+			},
+			"text": "放一点香油"
+		}
+	]
+}

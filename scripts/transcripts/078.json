@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,340"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1340
+			},
+			"text": "スポーツ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,340",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 1340,
+				"to": 3380
+			},
+			"text": "網球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 5560
+			},
+			"text": "テニス"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:08,040"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 8040
+			},
+			"text": "棒球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,040",
+				"to": "00:00:09,960"
+			},
+			"offsets": {
+				"from": 8040,
+				"to": 9960
+			},
+			"text": "野球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,960",
+				"to": "00:00:12,760"
+			},
+			"offsets": {
+				"from": 9960,
+				"to": 12760
+			},
+			"text": "足球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,760",
+				"to": "00:00:15,840"
+			},
+			"offsets": {
+				"from": 12760,
+				"to": 15840
+			},
+			"text": "サッカー"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,840",
+				"to": "00:00:17,560"
+			},
+			"offsets": {
+				"from": 15840,
+				"to": 17560
+			},
+			"text": "範球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,560",
+				"to": "00:00:20,080"
+			},
+			"offsets": {
+				"from": 17560,
+				"to": 20080
+			},
+			"text": "バスケットボール"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,080",
+				"to": "00:00:23,120"
+			},
+			"offsets": {
+				"from": 20080,
+				"to": 23120
+			},
+			"text": "羽毛球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,120",
+				"to": "00:00:26,040"
+			},
+			"offsets": {
+				"from": 23120,
+				"to": 26040
+			},
+			"text": "バドミントン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,040",
+				"to": "00:00:28,620"
+			},
+			"offsets": {
+				"from": 26040,
+				"to": 28620
+			},
+			"text": "高爾夫球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,620",
+				"to": "00:00:30,560"
+			},
+			"offsets": {
+				"from": 28620,
+				"to": 30560
+			},
+			"text": "ゴルフ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,560",
+				"to": "00:00:34,560"
+			},
+			"offsets": {
+				"from": 30560,
+				"to": 34560
+			},
+			"text": "マラソン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,560",
+				"to": "00:00:36,560"
+			},
+			"offsets": {
+				"from": 34560,
+				"to": 36560
+			},
+			"text": "マラソン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,560",
+				"to": "00:00:38,560"
+			},
+			"offsets": {
+				"from": 36560,
+				"to": 38560
+			},
+			"text": "太極拳"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,560",
+				"to": "00:00:40,760"
+			},
+			"offsets": {
+				"from": 38560,
+				"to": 40760
+			},
+			"text": "太極拳"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,760",
+				"to": "00:00:43,440"
+			},
+			"offsets": {
+				"from": 40760,
+				"to": 43440
+			},
+			"text": "体操"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,440",
+				"to": "00:00:45,500"
+			},
+			"offsets": {
+				"from": 43440,
+				"to": 45500
+			},
+			"text": "体操"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,500",
+				"to": "00:00:48,560"
+			},
+			"offsets": {
+				"from": 45500,
+				"to": 48560
+			},
+			"text": "游泳"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,560",
+				"to": "00:00:50,560"
+			},
+			"offsets": {
+				"from": 48560,
+				"to": 50560
+			},
+			"text": "水泳"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,560",
+				"to": "00:00:53,020"
+			},
+			"offsets": {
+				"from": 50560,
+				"to": 53020
+			},
+			"text": "滑冰"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,020",
+				"to": "00:00:55,100"
+			},
+			"offsets": {
+				"from": 53020,
+				"to": 55100
+			},
+			"text": "スケート"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,100",
+				"to": "00:00:57,980"
+			},
+			"offsets": {
+				"from": 55100,
+				"to": 57980
+			},
+			"text": "奥运会"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,980",
+				"to": "00:01:00,320"
+			},
+			"offsets": {
+				"from": 57980,
+				"to": 60320
+			},
+			"text": "オリンピック"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,320",
+				"to": "00:01:03,400"
+			},
+			"offsets": {
+				"from": 60320,
+				"to": 63400
+			},
+			"text": "残奥会"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,400",
+				"to": "00:01:05,860"
+			},
+			"offsets": {
+				"from": 63400,
+				"to": 65860
+			},
+			"text": "パラリンピック"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,860",
+				"to": "00:01:08,840"
+			},
+			"offsets": {
+				"from": 65860,
+				"to": 68840
+			},
+			"text": "運動員"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,840",
+				"to": "00:01:10,940"
+			},
+			"offsets": {
+				"from": 68840,
+				"to": 70940
+			},
+			"text": "アスリート"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,940",
+				"to": "00:01:12,580"
+			},
+			"offsets": {
+				"from": 70940,
+				"to": 72580
+			},
+			"text": "運動選手"
+		}
+	]
+}

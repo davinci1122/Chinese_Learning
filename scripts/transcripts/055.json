@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,180"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3180
+			},
+			"text": "感冒药"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,180",
+				"to": "00:00:08,360"
+			},
+			"offsets": {
+				"from": 3180,
+				"to": 8360
+			},
+			"text": "肠胃药"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,360",
+				"to": "00:00:13,400"
+			},
+			"offsets": {
+				"from": 8360,
+				"to": 13400
+			},
+			"text": "安眠药"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,400",
+				"to": "00:00:18,400"
+			},
+			"offsets": {
+				"from": 13400,
+				"to": 18400
+			},
+			"text": "止疼片"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,400",
+				"to": "00:00:23,360"
+			},
+			"offsets": {
+				"from": 18400,
+				"to": 23360
+			},
+			"text": "退烧药"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,360",
+				"to": "00:00:28,340"
+			},
+			"offsets": {
+				"from": 23360,
+				"to": 28340
+			},
+			"text": "消炎药"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,340",
+				"to": "00:00:30,840"
+			},
+			"offsets": {
+				"from": 28340,
+				"to": 30840
+			},
+			"text": "抗炎消薬"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,840",
+				"to": "00:00:33,620"
+			},
+			"offsets": {
+				"from": 30840,
+				"to": 33620
+			},
+			"text": "运车药"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,620",
+				"to": "00:00:35,420"
+			},
+			"offsets": {
+				"from": 33620,
+				"to": 35420
+			},
+			"text": "酉止"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,420",
+				"to": "00:00:38,900"
+			},
+			"offsets": {
+				"from": 35420,
+				"to": 38900
+			},
+			"text": "消毒液"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,900",
+				"to": "00:00:40,700"
+			},
+			"offsets": {
+				"from": 38900,
+				"to": 40700
+			},
+			"text": "消毒液"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,700",
+				"to": "00:00:43,520"
+			},
+			"offsets": {
+				"from": 40700,
+				"to": 43520
+			},
+			"text": "创可贴"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,520",
+				"to": "00:00:45,740"
+			},
+			"offsets": {
+				"from": 43520,
+				"to": 45740
+			},
+			"text": "バンドエイド"
+		}
+	]
+}

@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1200
+			},
+			"text": "通信"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:03,180"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 3180
+			},
+			"text": "電話"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,180",
+				"to": "00:00:05,140"
+			},
+			"offsets": {
+				"from": 3180,
+				"to": 5140
+			},
+			"text": "電話"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,140",
+				"to": "00:00:07,620"
+			},
+			"offsets": {
+				"from": 5140,
+				"to": 7620
+			},
+			"text": "電報"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,620",
+				"to": "00:00:12,360"
+			},
+			"offsets": {
+				"from": 7620,
+				"to": 12360
+			},
+			"text": "電腦"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,360",
+				"to": "00:00:15,500"
+			},
+			"offsets": {
+				"from": 12360,
+				"to": 15500
+			},
+			"text": "パソコン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,500",
+				"to": "00:00:21,180"
+			},
+			"offsets": {
+				"from": 15500,
+				"to": 21180
+			},
+			"text": "ノートパソコン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,180",
+				"to": "00:00:23,320"
+			},
+			"offsets": {
+				"from": 21180,
+				"to": 23320
+			},
+			"text": "台式機"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,320",
+				"to": "00:00:29,320"
+			},
+			"offsets": {
+				"from": 23320,
+				"to": 29320
+			},
+			"text": "平板電腦"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,460"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31460
+			},
+			"text": "タブレット"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,460",
+				"to": "00:00:36,500"
+			},
+			"offsets": {
+				"from": 31460,
+				"to": 36500
+			},
+			"text": "ネットワーク"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,500",
+				"to": "00:00:41,780"
+			},
+			"offsets": {
+				"from": 36500,
+				"to": 41780
+			},
+			"text": "インターネット"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,780",
+				"to": "00:00:46,900"
+			},
+			"offsets": {
+				"from": 41780,
+				"to": 46900
+			},
+			"text": "無線LAN"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,900",
+				"to": "00:00:53,380"
+			},
+			"offsets": {
+				"from": 46900,
+				"to": 53380
+			},
+			"text": "スマートフォン"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,380",
+				"to": "00:00:57,240"
+			},
+			"offsets": {
+				"from": 53380,
+				"to": 57240
+			},
+			"text": "電子メール"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,760",
+				"to": "00:00:59,880"
+			},
+			"offsets": {
+				"from": 58760,
+				"to": 59880
+			},
+			"text": "予算"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,880",
+				"to": "00:01:02,200"
+			},
+			"offsets": {
+				"from": 59880,
+				"to": 62200
+			},
+			"text": "メールボックス"
+		}
+	]
+}

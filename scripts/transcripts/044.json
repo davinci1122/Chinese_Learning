@@ -1,0 +1,351 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1060
+			},
+			"text": "野菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,060",
+				"to": "00:00:03,160"
+			},
+			"offsets": {
+				"from": 1060,
+				"to": 3160
+			},
+			"text": "青菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,160",
+				"to": "00:00:05,000"
+			},
+			"offsets": {
+				"from": 3160,
+				"to": 5000
+			},
+			"text": "野菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,000",
+				"to": "00:00:07,760"
+			},
+			"offsets": {
+				"from": 5000,
+				"to": 7760
+			},
+			"text": "白菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,760",
+				"to": "00:00:09,600"
+			},
+			"offsets": {
+				"from": 7760,
+				"to": 9600
+			},
+			"text": "白菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,600",
+				"to": "00:00:12,680"
+			},
+			"offsets": {
+				"from": 9600,
+				"to": 12680
+			},
+			"text": "洋白菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,680",
+				"to": "00:00:14,500"
+			},
+			"offsets": {
+				"from": 12680,
+				"to": 14500
+			},
+			"text": "キャベツ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,500",
+				"to": "00:00:16,840"
+			},
+			"offsets": {
+				"from": 14500,
+				"to": 16840
+			},
+			"text": "葱"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,840",
+				"to": "00:00:18,500"
+			},
+			"offsets": {
+				"from": 16840,
+				"to": 18500
+			},
+			"text": "ネギ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,500",
+				"to": "00:00:21,220"
+			},
+			"offsets": {
+				"from": 18500,
+				"to": 21220
+			},
+			"text": "洋葱"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,220",
+				"to": "00:00:23,220"
+			},
+			"offsets": {
+				"from": 21220,
+				"to": 23220
+			},
+			"text": "玉ねぎ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,220",
+				"to": "00:00:25,560"
+			},
+			"offsets": {
+				"from": 23220,
+				"to": 25560
+			},
+			"text": "蒜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,560",
+				"to": "00:00:27,600"
+			},
+			"offsets": {
+				"from": 25560,
+				"to": 27600
+			},
+			"text": "にんにく"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,600",
+				"to": "00:00:30,300"
+			},
+			"offsets": {
+				"from": 27600,
+				"to": 30300
+			},
+			"text": "生姜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,300",
+				"to": "00:00:32,280"
+			},
+			"offsets": {
+				"from": 30300,
+				"to": 32280
+			},
+			"text": "生姜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,280",
+				"to": "00:00:34,940"
+			},
+			"offsets": {
+				"from": 32280,
+				"to": 34940
+			},
+			"text": "茄子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,940",
+				"to": "00:00:36,620"
+			},
+			"offsets": {
+				"from": 34940,
+				"to": 36620
+			},
+			"text": "茄子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,620",
+				"to": "00:00:39,220"
+			},
+			"offsets": {
+				"from": 36620,
+				"to": 39220
+			},
+			"text": "菠菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,220",
+				"to": "00:00:41,480"
+			},
+			"offsets": {
+				"from": 39220,
+				"to": 41480
+			},
+			"text": "ほうれん草"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,480",
+				"to": "00:00:44,180"
+			},
+			"offsets": {
+				"from": 41480,
+				"to": 44180
+			},
+			"text": "土豆"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,180",
+				"to": "00:00:46,520"
+			},
+			"offsets": {
+				"from": 44180,
+				"to": 46520
+			},
+			"text": "じゃがいも"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,520",
+				"to": "00:00:49,160"
+			},
+			"offsets": {
+				"from": 46520,
+				"to": 49160
+			},
+			"text": "胡蘿蔔"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,160",
+				"to": "00:00:51,240"
+			},
+			"offsets": {
+				"from": 49160,
+				"to": 51240
+			},
+			"text": "にんじん"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,240",
+				"to": "00:00:53,880"
+			},
+			"offsets": {
+				"from": 51240,
+				"to": 53880
+			},
+			"text": "白蘿蔔"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,880",
+				"to": "00:00:55,780"
+			},
+			"offsets": {
+				"from": 53880,
+				"to": 55780
+			},
+			"text": "大根"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,780",
+				"to": "00:00:58,580"
+			},
+			"offsets": {
+				"from": 55780,
+				"to": 58580
+			},
+			"text": "青椒"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,580",
+				"to": "00:01:01,060"
+			},
+			"offsets": {
+				"from": 58580,
+				"to": 61060
+			},
+			"text": "ピーマン"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,060",
+				"to": "00:01:03,120"
+			},
+			"offsets": {
+				"from": 61060,
+				"to": 63120
+			},
+			"text": "黄瓜"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,120",
+				"to": "00:01:04,960"
+			},
+			"offsets": {
+				"from": 63120,
+				"to": 64960
+			},
+			"text": "きゅうり"
+		}
+	]
+}

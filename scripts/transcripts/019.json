@@ -1,0 +1,538 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2840
+			},
+			"text": "6. 食を形容する"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,840",
+				"to": "00:00:04,460"
+			},
+			"offsets": {
+				"from": 2840,
+				"to": 4460
+			},
+			"text": "酸"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,460",
+				"to": "00:00:06,380"
+			},
+			"offsets": {
+				"from": 4460,
+				"to": 6380
+			},
+			"text": "酸白"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,380",
+				"to": "00:00:10,200"
+			},
+			"offsets": {
+				"from": 6380,
+				"to": 10200
+			},
+			"text": "葡萄还有点酸"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,200",
+				"to": "00:00:12,920"
+			},
+			"offsets": {
+				"from": 10200,
+				"to": 12920
+			},
+			"text": "甜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,920",
+				"to": "00:00:15,160"
+			},
+			"offsets": {
+				"from": 12920,
+				"to": 15160
+			},
+			"text": "甘い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,160",
+				"to": "00:00:18,920"
+			},
+			"offsets": {
+				"from": 15160,
+				"to": 18920
+			},
+			"text": "这个蛋糕太甜了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,920",
+				"to": "00:00:21,120"
+			},
+			"offsets": {
+				"from": 18920,
+				"to": 21120
+			},
+			"text": "苦"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,120",
+				"to": "00:00:22,720"
+			},
+			"offsets": {
+				"from": 21120,
+				"to": 22720
+			},
+			"text": "苦"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,720",
+				"to": "00:00:26,600"
+			},
+			"offsets": {
+				"from": 22720,
+				"to": 26600
+			},
+			"text": "这个药苦不苦啊"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,600",
+				"to": "00:00:29,160"
+			},
+			"offsets": {
+				"from": 26600,
+				"to": 29160
+			},
+			"text": "辣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,160",
+				"to": "00:00:31,580"
+			},
+			"offsets": {
+				"from": 29160,
+				"to": 31580
+			},
+			"text": "辛い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,580",
+				"to": "00:00:34,560"
+			},
+			"offsets": {
+				"from": 31580,
+				"to": 34560
+			},
+			"text": "四川菜特别辣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,560",
+				"to": "00:00:37,060"
+			},
+			"offsets": {
+				"from": 34560,
+				"to": 37060
+			},
+			"text": "咸"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,060",
+				"to": "00:00:39,900"
+			},
+			"offsets": {
+				"from": 37060,
+				"to": 39900
+			},
+			"text": "塩辛い"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,900",
+				"to": "00:00:42,520"
+			},
+			"offsets": {
+				"from": 39900,
+				"to": 42520
+			},
+			"text": "咸一点不要紧"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,520",
+				"to": "00:00:45,100"
+			},
+			"offsets": {
+				"from": 42520,
+				"to": 45100
+			},
+			"text": "热"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,100",
+				"to": "00:00:47,980"
+			},
+			"offsets": {
+				"from": 45100,
+				"to": 47980
+			},
+			"text": "暖かい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,980",
+				"to": "00:00:49,880"
+			},
+			"offsets": {
+				"from": 47980,
+				"to": 49880
+			},
+			"text": "趁热吃吧"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,880",
+				"to": "00:00:52,460"
+			},
+			"offsets": {
+				"from": 49880,
+				"to": 52460
+			},
+			"text": "凉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,460",
+				"to": "00:00:55,440"
+			},
+			"offsets": {
+				"from": 52460,
+				"to": 55440
+			},
+			"text": "冷たい冷める"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,440",
+				"to": "00:00:58,320"
+			},
+			"offsets": {
+				"from": 55440,
+				"to": 58320
+			},
+			"text": "饭都凉了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,320",
+				"to": "00:01:00,520"
+			},
+			"offsets": {
+				"from": 58320,
+				"to": 60520
+			},
+			"text": "烫"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,520",
+				"to": "00:01:01,780"
+			},
+			"offsets": {
+				"from": 60520,
+				"to": 61780
+			},
+			"text": "烫"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,780",
+				"to": "00:01:02,780"
+			},
+			"offsets": {
+				"from": 61780,
+				"to": 62780
+			},
+			"text": "暑い"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,780",
+				"to": "00:01:04,840"
+			},
+			"offsets": {
+				"from": 62780,
+				"to": 64840
+			},
+			"text": "刚做好"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,840",
+				"to": "00:01:06,280"
+			},
+			"offsets": {
+				"from": 64840,
+				"to": 66280
+			},
+			"text": "还有点烫"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,280",
+				"to": "00:01:07,900"
+			},
+			"offsets": {
+				"from": 66280,
+				"to": 67900
+			},
+			"text": "好吃"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,900",
+				"to": "00:01:09,060"
+			},
+			"offsets": {
+				"from": 67900,
+				"to": 69060
+			},
+			"text": "好吃"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,740",
+				"to": "00:01:12,020"
+			},
+			"offsets": {
+				"from": 69740,
+				"to": 72020
+			},
+			"text": "食べ物が美味しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,020",
+				"to": "00:01:15,980"
+			},
+			"offsets": {
+				"from": 72020,
+				"to": 75980
+			},
+			"text": "今天的饺子真好吃"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,980",
+				"to": "00:01:19,020"
+			},
+			"offsets": {
+				"from": 75980,
+				"to": 79020
+			},
+			"text": "好喝"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,020",
+				"to": "00:01:21,480"
+			},
+			"offsets": {
+				"from": 79020,
+				"to": 81480
+			},
+			"text": "飲み物が美味しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,480",
+				"to": "00:01:25,720"
+			},
+			"offsets": {
+				"from": 81480,
+				"to": 85720
+			},
+			"text": "这家的咖啡很美味しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,720",
+				"to": "00:01:28,180"
+			},
+			"offsets": {
+				"from": 85720,
+				"to": 88180
+			},
+			"text": "难吃"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,180",
+				"to": "00:01:29,480"
+			},
+			"offsets": {
+				"from": 88180,
+				"to": 89480
+			},
+			"text": "吃"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,480",
+				"to": "00:01:31,460"
+			},
+			"offsets": {
+				"from": 89480,
+				"to": 91460
+			},
+			"text": "食べ物が美味しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,460",
+				"to": "00:01:34,800"
+			},
+			"offsets": {
+				"from": 91460,
+				"to": 94800
+			},
+			"text": "今天的菜很難吃"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,800",
+				"to": "00:01:37,740"
+			},
+			"offsets": {
+				"from": 94800,
+				"to": 97740
+			},
+			"text": "難喝"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,740",
+				"to": "00:01:40,340"
+			},
+			"offsets": {
+				"from": 97740,
+				"to": 100340
+			},
+			"text": "飲み物がまずい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,340",
+				"to": "00:01:41,320"
+			},
+			"offsets": {
+				"from": 100340,
+				"to": 101320
+			},
+			"text": "飲みづらい"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,320",
+				"to": "00:01:44,860"
+			},
+			"offsets": {
+				"from": 101320,
+				"to": 104860
+			},
+			"text": "这个中药真难喝"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,860",
+				"to": "00:01:47,740"
+			},
+			"offsets": {
+				"from": 104860,
+				"to": 107740
+			},
+			"text": "新鲜"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,740",
+				"to": "00:01:50,140"
+			},
+			"offsets": {
+				"from": 107740,
+				"to": 110140
+			},
+			"text": "新鲜である"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,140",
+				"to": "00:01:54,380"
+			},
+			"offsets": {
+				"from": 110140,
+				"to": 114380
+			},
+			"text": "蔬菜又新鲜又便宜"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,380",
+				"to": "00:01:56,180"
+			},
+			"offsets": {
+				"from": 114380,
+				"to": 116180
+			},
+			"text": "明镜需要您的支持 欢迎订阅明镜"
+		}
+	]
+}

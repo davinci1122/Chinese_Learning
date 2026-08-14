@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,760"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4760
+			},
+			"text": "名詞、旧、交通、公共施設"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,760",
+				"to": "00:00:06,780"
+			},
+			"offsets": {
+				"from": 4760,
+				"to": 6780
+			},
+			"text": "交通"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,780",
+				"to": "00:00:13,040"
+			},
+			"offsets": {
+				"from": 6780,
+				"to": 13040
+			},
+			"text": "城市的交通很發達"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,040",
+				"to": "00:00:16,060"
+			},
+			"offsets": {
+				"from": 13040,
+				"to": 16060
+			},
+			"text": "小路"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,060",
+				"to": "00:00:17,880"
+			},
+			"offsets": {
+				"from": 16060,
+				"to": 17880
+			},
+			"text": "小道"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,880",
+				"to": "00:00:21,360"
+			},
+			"offsets": {
+				"from": 17880,
+				"to": 21360
+			},
+			"text": "走小路比較近"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,360",
+				"to": "00:00:24,220"
+			},
+			"offsets": {
+				"from": 21360,
+				"to": 24220
+			},
+			"text": "馬路"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,220",
+				"to": "00:00:26,980"
+			},
+			"offsets": {
+				"from": 24220,
+				"to": 26980
+			},
+			"text": "通り、道路"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,980",
+				"to": "00:00:30,460"
+			},
+			"offsets": {
+				"from": 27980,
+				"to": 30460
+			},
+			"text": "這條馬路很寬"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,460",
+				"to": "00:00:33,720"
+			},
+			"offsets": {
+				"from": 30460,
+				"to": 33720
+			},
+			"text": "步行街"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,720",
+				"to": "00:00:36,260"
+			},
+			"offsets": {
+				"from": 33720,
+				"to": 36260
+			},
+			"text": "歩行者天国"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,260",
+				"to": "00:00:40,720"
+			},
+			"offsets": {
+				"from": 36260,
+				"to": 40720
+			},
+			"text": "周末步行街很熱鬧"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,720",
+				"to": "00:00:43,640"
+			},
+			"offsets": {
+				"from": 40720,
+				"to": 43640
+			},
+			"text": "地鐵站"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,640",
+				"to": "00:00:50,300"
+			},
+			"offsets": {
+				"from": 43640,
+				"to": 50300
+			},
+			"text": "地鐵站在前面"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,300",
+				"to": "00:00:52,520"
+			},
+			"offsets": {
+				"from": 50300,
+				"to": 52520
+			},
+			"text": "機場"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,520",
+				"to": "00:00:54,500"
+			},
+			"offsets": {
+				"from": 52520,
+				"to": 54500
+			},
+			"text": "空空"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,500",
+				"to": "00:00:59,200"
+			},
+			"offsets": {
+				"from": 54500,
+				"to": 59200
+			},
+			"text": "到機場要一個小時"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,200",
+				"to": "00:01:02,260"
+			},
+			"offsets": {
+				"from": 59200,
+				"to": 62260
+			},
+			"text": "飛機"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,260",
+				"to": "00:01:04,480"
+			},
+			"offsets": {
+				"from": 62260,
+				"to": 64480
+			},
+			"text": "飛行機"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,480",
+				"to": "00:01:08,200"
+			},
+			"offsets": {
+				"from": 64480,
+				"to": 68200
+			},
+			"text": "飛機準時起飛"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,200",
+				"to": "00:01:11,420"
+			},
+			"offsets": {
+				"from": 68200,
+				"to": 71420
+			},
+			"text": "公交車"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,420",
+				"to": "00:01:13,100"
+			},
+			"offsets": {
+				"from": 71420,
+				"to": 73100
+			},
+			"text": "バス"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,100",
+				"to": "00:01:17,160"
+			},
+			"offsets": {
+				"from": 73100,
+				"to": 77160
+			},
+			"text": "坐公交車很便宜"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,160",
+				"to": "00:01:20,160"
+			},
+			"offsets": {
+				"from": 77160,
+				"to": 80160
+			},
+			"text": "往返"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,160",
+				"to": "00:01:22,160"
+			},
+			"offsets": {
+				"from": 80160,
+				"to": 82160
+			},
+			"text": "往復"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,160",
+				"to": "00:01:24,160"
+			},
+			"offsets": {
+				"from": 82160,
+				"to": 84160
+			},
+			"text": "票"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,160",
+				"to": "00:01:25,900"
+			},
+			"offsets": {
+				"from": 84160,
+				"to": 85900
+			},
+			"text": "キップ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,900",
+				"to": "00:01:27,120"
+			},
+			"offsets": {
+				"from": 85900,
+				"to": 87120
+			},
+			"text": "チケット"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,120",
+				"to": "00:01:30,840"
+			},
+			"offsets": {
+				"from": 87120,
+				"to": 90840
+			},
+			"text": "我買一張往返票"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,840",
+				"to": "00:01:33,820"
+			},
+			"offsets": {
+				"from": 90840,
+				"to": 93820
+			},
+			"text": "餐廳"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,820",
+				"to": "00:01:36,900"
+			},
+			"offsets": {
+				"from": 93820,
+				"to": 96900
+			},
+			"text": "レストラン"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,900",
+				"to": "00:01:39,520"
+			},
+			"offsets": {
+				"from": 96900,
+				"to": 99520
+			},
+			"text": "這家餐廳很火"
+		}
+	]
+}

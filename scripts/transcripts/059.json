@@ -1,0 +1,109 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2900
+			},
+			"text": "家電 電視"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,900",
+				"to": "00:00:07,740"
+			},
+			"offsets": {
+				"from": 2900,
+				"to": 7740
+			},
+			"text": "テレビ 洗衣機"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,740",
+				"to": "00:00:12,760"
+			},
+			"offsets": {
+				"from": 7740,
+				"to": 12760
+			},
+			"text": "洗濯機 電飯包"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,760",
+				"to": "00:00:17,840"
+			},
+			"offsets": {
+				"from": 12760,
+				"to": 17840
+			},
+			"text": "炊飯器 微波爐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,840",
+				"to": "00:00:23,120"
+			},
+			"offsets": {
+				"from": 17840,
+				"to": 23120
+			},
+			"text": "電子レンジ 吸塵器"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,120",
+				"to": "00:00:25,600"
+			},
+			"offsets": {
+				"from": 23120,
+				"to": 25600
+			},
+			"text": "電気掃除機"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,000",
+				"to": "00:00:32,400"
+			},
+			"offsets": {
+				"from": 27000,
+				"to": 32400
+			},
+			"text": "電風扇 扇風機"
+		}
+	]
+}

@@ -1,0 +1,494 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1280
+			},
+			"text": "服装"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,280",
+				"to": "00:00:04,060"
+			},
+			"offsets": {
+				"from": 1280,
+				"to": 4060
+			},
+			"text": "精品男裝"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,060",
+				"to": "00:00:07,660"
+			},
+			"offsets": {
+				"from": 4060,
+				"to": 7660
+			},
+			"text": "紳士服、メンズ服"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,660",
+				"to": "00:00:11,140"
+			},
+			"offsets": {
+				"from": 7660,
+				"to": 11140
+			},
+			"text": "嬰兒用品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,140",
+				"to": "00:00:13,760"
+			},
+			"offsets": {
+				"from": 11140,
+				"to": 13760
+			},
+			"text": "ベビー用品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,760",
+				"to": "00:00:17,100"
+			},
+			"offsets": {
+				"from": 13760,
+				"to": 17100
+			},
+			"text": "兒童服裝"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,100",
+				"to": "00:00:19,280"
+			},
+			"offsets": {
+				"from": 17100,
+				"to": 19280
+			},
+			"text": "子供服"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,280",
+				"to": "00:00:22,420"
+			},
+			"offsets": {
+				"from": 19280,
+				"to": 22420
+			},
+			"text": "休閒服"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,420",
+				"to": "00:00:24,760"
+			},
+			"offsets": {
+				"from": 22420,
+				"to": 24760
+			},
+			"text": "カジュアル服"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,760",
+				"to": "00:00:27,500"
+			},
+			"offsets": {
+				"from": 24760,
+				"to": 27500
+			},
+			"text": "裙子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,500",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 27500,
+				"to": 29440
+			},
+			"text": "スカート"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,080"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32080
+			},
+			"text": "毛衣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,080",
+				"to": "00:00:35,200"
+			},
+			"offsets": {
+				"from": 32080,
+				"to": 35200
+			},
+			"text": "セーター、ニット"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,200",
+				"to": "00:00:37,840"
+			},
+			"offsets": {
+				"from": 35200,
+				"to": 37840
+			},
+			"text": "内衣"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,840",
+				"to": "00:00:39,660"
+			},
+			"offsets": {
+				"from": 37840,
+				"to": 39660
+			},
+			"text": "下着"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,660",
+				"to": "00:00:42,360"
+			},
+			"offsets": {
+				"from": 39660,
+				"to": 42360
+			},
+			"text": "裤子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,360",
+				"to": "00:00:45,020"
+			},
+			"offsets": {
+				"from": 42360,
+				"to": 45020
+			},
+			"text": "ズボン、パンツ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,020",
+				"to": "00:00:48,480"
+			},
+			"offsets": {
+				"from": 45020,
+				"to": 48480
+			},
+			"text": "西服套裝"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,480",
+				"to": "00:00:50,540"
+			},
+			"offsets": {
+				"from": 48480,
+				"to": 50540
+			},
+			"text": "スーツ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,540",
+				"to": "00:00:53,280"
+			},
+			"offsets": {
+				"from": 50540,
+				"to": 53280
+			},
+			"text": "衬衫"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,280",
+				"to": "00:00:55,040"
+			},
+			"offsets": {
+				"from": 53280,
+				"to": 55040
+			},
+			"text": "シャツ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,040",
+				"to": "00:00:57,560"
+			},
+			"offsets": {
+				"from": 55040,
+				"to": 57560
+			},
+			"text": "袜子"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,560",
+				"to": "00:00:59,440"
+			},
+			"offsets": {
+				"from": 57560,
+				"to": 59440
+			},
+			"text": "靴下"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,440",
+				"to": "00:01:01,520"
+			},
+			"offsets": {
+				"from": 59440,
+				"to": 61520
+			},
+			"text": "帽子"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,080",
+				"to": "00:01:03,520"
+			},
+			"offsets": {
+				"from": 62080,
+				"to": 63520
+			},
+			"text": "帽子"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,520",
+				"to": "00:01:04,520"
+			},
+			"offsets": {
+				"from": 63520,
+				"to": 64520
+			},
+			"text": "帽子"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,520",
+				"to": "00:01:06,660"
+			},
+			"offsets": {
+				"from": 64520,
+				"to": 66660
+			},
+			"text": "围巾"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,660",
+				"to": "00:01:09,520"
+			},
+			"offsets": {
+				"from": 66660,
+				"to": 69520
+			},
+			"text": "マフラー"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,520",
+				"to": "00:01:11,520"
+			},
+			"offsets": {
+				"from": 69520,
+				"to": 71520
+			},
+			"text": "手套"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,520",
+				"to": "00:01:12,520"
+			},
+			"offsets": {
+				"from": 71520,
+				"to": 72520
+			},
+			"text": "手袋"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,520",
+				"to": "00:01:15,520"
+			},
+			"offsets": {
+				"from": 72520,
+				"to": 75520
+			},
+			"text": "鞋"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,520",
+				"to": "00:01:17,520"
+			},
+			"offsets": {
+				"from": 75520,
+				"to": 77520
+			},
+			"text": "靴"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,520",
+				"to": "00:01:20,180"
+			},
+			"offsets": {
+				"from": 77520,
+				"to": 80180
+			},
+			"text": "靴子"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,180",
+				"to": "00:01:21,260"
+			},
+			"offsets": {
+				"from": 80180,
+				"to": 81260
+			},
+			"text": "ブーツ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,260",
+				"to": "00:01:21,960"
+			},
+			"offsets": {
+				"from": 81260,
+				"to": 81960
+			},
+			"text": "ブーツ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,960",
+				"to": "00:01:24,260"
+			},
+			"offsets": {
+				"from": 81960,
+				"to": 84260
+			},
+			"text": "运動鞋"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,260",
+				"to": "00:01:28,260"
+			},
+			"offsets": {
+				"from": 84260,
+				"to": 88260
+			},
+			"text": "スニーカー"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,260",
+				"to": "00:01:30,260"
+			},
+			"offsets": {
+				"from": 88260,
+				"to": 90260
+			},
+			"text": "涼鞋"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,260",
+				"to": "00:01:32,260"
+			},
+			"offsets": {
+				"from": 90260,
+				"to": 92260
+			},
+			"text": "サンダル"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,260",
+				"to": "00:01:34,100"
+			},
+			"offsets": {
+				"from": 92260,
+				"to": 94100
+			},
+			"text": "帽子"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,100",
+				"to": "00:01:36,340"
+			},
+			"offsets": {
+				"from": 94100,
+				"to": 96340
+			},
+			"text": "帽子"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,340",
+				"to": "00:01:38,100"
+			},
+			"offsets": {
+				"from": 96340,
+				"to": 98100
+			},
+			"text": "帽子"
+		}
+	]
+}

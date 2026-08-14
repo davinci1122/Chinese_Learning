@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,540"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1540
+			},
+			"text": "人の故障"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,540",
+				"to": "00:00:03,620"
+			},
+			"offsets": {
+				"from": 1540,
+				"to": 3620
+			},
+			"text": "同志"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,620",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 3620,
+				"to": 5580
+			},
+			"text": "同志"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,580",
+				"to": "00:00:08,220"
+			},
+			"offsets": {
+				"from": 5580,
+				"to": 8220
+			},
+			"text": "先生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,220",
+				"to": "00:00:12,440"
+			},
+			"offsets": {
+				"from": 8220,
+				"to": 12440
+			},
+			"text": "何々さん男性を指す"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,440",
+				"to": "00:00:14,720"
+			},
+			"offsets": {
+				"from": 12440,
+				"to": 14720
+			},
+			"text": "女士"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,720",
+				"to": "00:00:19,440"
+			},
+			"offsets": {
+				"from": 14720,
+				"to": 19440
+			},
+			"text": "何々さん女性を指す"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,440",
+				"to": "00:00:21,080"
+			},
+			"offsets": {
+				"from": 19440,
+				"to": 21080
+			},
+			"text": "朋友"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,080",
+				"to": "00:00:23,200"
+			},
+			"offsets": {
+				"from": 21080,
+				"to": 23200
+			},
+			"text": "友達"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,200",
+				"to": "00:00:25,800"
+			},
+			"offsets": {
+				"from": 23200,
+				"to": 25800
+			},
+			"text": "同事"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,800",
+				"to": "00:00:28,340"
+			},
+			"offsets": {
+				"from": 25800,
+				"to": 28340
+			},
+			"text": "職場の同僚"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,340",
+				"to": "00:00:31,180"
+			},
+			"offsets": {
+				"from": 28340,
+				"to": 31180
+			},
+			"text": "師父"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,180",
+				"to": "00:00:34,100"
+			},
+			"offsets": {
+				"from": 31180,
+				"to": 34100
+			},
+			"text": "師匠先生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,100",
+				"to": "00:00:36,860"
+			},
+			"offsets": {
+				"from": 34100,
+				"to": 36860
+			},
+			"text": "徒弟"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,860",
+				"to": "00:00:39,640"
+			},
+			"offsets": {
+				"from": 36860,
+				"to": 39640
+			},
+			"text": "弟子生徒"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,640",
+				"to": "00:00:42,300"
+			},
+			"offsets": {
+				"from": 39640,
+				"to": 42300
+			},
+			"text": "老师"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,300",
+				"to": "00:00:44,300"
+			},
+			"offsets": {
+				"from": 42300,
+				"to": 44300
+			},
+			"text": "先生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,300",
+				"to": "00:00:47,100"
+			},
+			"offsets": {
+				"from": 44300,
+				"to": 47100
+			},
+			"text": "学生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,100",
+				"to": "00:00:50,240"
+			},
+			"offsets": {
+				"from": 47100,
+				"to": 50240
+			},
+			"text": "学生生徒"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,240",
+				"to": "00:00:53,040"
+			},
+			"offsets": {
+				"from": 50240,
+				"to": 53040
+			},
+			"text": "小学生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,040",
+				"to": "00:00:55,400"
+			},
+			"offsets": {
+				"from": 53040,
+				"to": 55400
+			},
+			"text": "小学生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,400",
+				"to": "00:00:56,680"
+			},
+			"offsets": {
+				"from": 55400,
+				"to": 56680
+			},
+			"text": "中学生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,680",
+				"to": "00:00:58,300"
+			},
+			"offsets": {
+				"from": 56680,
+				"to": 58300
+			},
+			"text": "中学生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,300",
+				"to": "00:01:01,100"
+			},
+			"offsets": {
+				"from": 58300,
+				"to": 61100
+			},
+			"text": "中高校生"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,100",
+				"to": "00:01:04,080"
+			},
+			"offsets": {
+				"from": 61100,
+				"to": 64080
+			},
+			"text": "初中生"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,080",
+				"to": "00:01:06,440"
+			},
+			"offsets": {
+				"from": 64080,
+				"to": 66440
+			},
+			"text": "中学生"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,440",
+				"to": "00:01:09,360"
+			},
+			"offsets": {
+				"from": 66440,
+				"to": 69360
+			},
+			"text": "高中生"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,360",
+				"to": "00:01:11,720"
+			},
+			"offsets": {
+				"from": 69360,
+				"to": 71720
+			},
+			"text": "高校生"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,720",
+				"to": "00:01:14,640"
+			},
+			"offsets": {
+				"from": 71720,
+				"to": 74640
+			},
+			"text": "大学生"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,640",
+				"to": "00:01:16,780"
+			},
+			"offsets": {
+				"from": 74640,
+				"to": 76780
+			},
+			"text": "大学生"
+		}
+	]
+}

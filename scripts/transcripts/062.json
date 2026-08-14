@@ -1,0 +1,109 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4900
+			},
+			"text": "寝陀 枕枕"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,900",
+				"to": "00:00:09,560"
+			},
+			"offsets": {
+				"from": 4900,
+				"to": 9560
+			},
+			"text": "床单 シーツ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,560",
+				"to": "00:00:13,920"
+			},
+			"offsets": {
+				"from": 9560,
+				"to": 13920
+			},
+			"text": "被子 布团"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,920",
+				"to": "00:00:19,140"
+			},
+			"offsets": {
+				"from": 13920,
+				"to": 19140
+			},
+			"text": "羽毛被 羽毛布团"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,140",
+				"to": "00:00:23,840"
+			},
+			"offsets": {
+				"from": 19140,
+				"to": 23840
+			},
+			"text": "毛毯 毛布"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,840",
+				"to": "00:00:26,560"
+			},
+			"offsets": {
+				"from": 23840,
+				"to": 26560
+			},
+			"text": "窗帘"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,560",
+				"to": "00:00:28,560"
+			},
+			"offsets": {
+				"from": 26560,
+				"to": 28560
+			},
+			"text": "カーテン"
+		}
+	]
+}

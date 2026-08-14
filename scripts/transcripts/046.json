@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,240"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1240
+			},
+			"text": "食材"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,240",
+				"to": "00:00:03,560"
+			},
+			"offsets": {
+				"from": 1240,
+				"to": 3560
+			},
+			"text": "食品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,560",
+				"to": "00:00:05,720"
+			},
+			"offsets": {
+				"from": 3560,
+				"to": 5720
+			},
+			"text": "食品"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,720",
+				"to": "00:00:08,400"
+			},
+			"offsets": {
+				"from": 5720,
+				"to": 8400
+			},
+			"text": "鮮肉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,400",
+				"to": "00:00:12,860"
+			},
+			"offsets": {
+				"from": 8400,
+				"to": 12860
+			},
+			"text": "鲜鱼"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,860",
+				"to": "00:00:14,680"
+			},
+			"offsets": {
+				"from": 12860,
+				"to": 14680
+			},
+			"text": "魚"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,680",
+				"to": "00:00:17,320"
+			},
+			"offsets": {
+				"from": 14680,
+				"to": 17320
+			},
+			"text": "豬肉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,320",
+				"to": "00:00:19,340"
+			},
+			"offsets": {
+				"from": 17320,
+				"to": 19340
+			},
+			"text": "豚肉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,340",
+				"to": "00:00:22,060"
+			},
+			"offsets": {
+				"from": 19340,
+				"to": 22060
+			},
+			"text": "牛肉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,060",
+				"to": "00:00:26,700"
+			},
+			"offsets": {
+				"from": 22060,
+				"to": 26700
+			},
+			"text": "鸡肉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,700",
+				"to": "00:00:28,680"
+			},
+			"offsets": {
+				"from": 26700,
+				"to": 28680
+			},
+			"text": "鶏肉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,680",
+				"to": "00:00:31,400"
+			},
+			"offsets": {
+				"from": 28680,
+				"to": 31400
+			},
+			"text": "羊肉"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,400",
+				"to": "00:00:33,060"
+			},
+			"offsets": {
+				"from": 31400,
+				"to": 33060
+			},
+			"text": "ラム"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,060",
+				"to": "00:00:35,240"
+			},
+			"offsets": {
+				"from": 33060,
+				"to": 35240
+			},
+			"text": "塩"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,240",
+				"to": "00:00:37,240"
+			},
+			"offsets": {
+				"from": 35240,
+				"to": 37240
+			},
+			"text": "塩"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,240",
+				"to": "00:00:39,360"
+			},
+			"offsets": {
+				"from": 37240,
+				"to": 39360
+			},
+			"text": "糖"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,360",
+				"to": "00:00:43,640"
+			},
+			"offsets": {
+				"from": 39360,
+				"to": 43640
+			},
+			"text": "醤"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,640",
+				"to": "00:00:45,240"
+			},
+			"offsets": {
+				"from": 43640,
+				"to": 45240
+			},
+			"text": "酢"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,240",
+				"to": "00:00:47,920"
+			},
+			"offsets": {
+				"from": 45240,
+				"to": 47920
+			},
+			"text": "醬油"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,920",
+				"to": "00:00:49,860"
+			},
+			"offsets": {
+				"from": 47920,
+				"to": 49860
+			},
+			"text": "醤油"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,860",
+				"to": "00:00:52,460"
+			},
+			"offsets": {
+				"from": 49860,
+				"to": 52460
+			},
+			"text": "辣油"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,460",
+				"to": "00:00:54,300"
+			},
+			"offsets": {
+				"from": 52460,
+				"to": 54300
+			},
+			"text": "辣油"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,300",
+				"to": "00:00:54,300"
+			},
+			"offsets": {
+				"from": 54300,
+				"to": 54300
+			},
+			"text": "辣油"
+		}
+	]
+}

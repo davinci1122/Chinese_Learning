@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,540"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1540
+			},
+			"text": "穀物など"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,540",
+				"to": "00:00:03,480"
+			},
+			"offsets": {
+				"from": 1540,
+				"to": 3480
+			},
+			"text": "庄甲"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,480",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 3480,
+				"to": 5560
+			},
+			"text": "作物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:08,280"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 8280
+			},
+			"text": "糧食"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,280",
+				"to": "00:00:10,300"
+			},
+			"offsets": {
+				"from": 8280,
+				"to": 10300
+			},
+			"text": "穀物"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,300",
+				"to": "00:00:13,140"
+			},
+			"offsets": {
+				"from": 10300,
+				"to": 13140
+			},
+			"text": "小麦"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,140",
+				"to": "00:00:14,940"
+			},
+			"offsets": {
+				"from": 13140,
+				"to": 14940
+			},
+			"text": "小麦"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,940",
+				"to": "00:00:17,660"
+			},
+			"offsets": {
+				"from": 14940,
+				"to": 17660
+			},
+			"text": "大米"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,660",
+				"to": "00:00:19,320"
+			},
+			"offsets": {
+				"from": 17660,
+				"to": 19320
+			},
+			"text": "米"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,320",
+				"to": "00:00:22,100"
+			},
+			"offsets": {
+				"from": 19320,
+				"to": 22100
+			},
+			"text": "玉米"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,100",
+				"to": "00:00:24,440"
+			},
+			"offsets": {
+				"from": 22100,
+				"to": 24440
+			},
+			"text": "とうもろこし"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,440",
+				"to": "00:00:27,040"
+			},
+			"offsets": {
+				"from": 24440,
+				"to": 27040
+			},
+			"text": "黄豆"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,040",
+				"to": "00:00:28,860"
+			},
+			"offsets": {
+				"from": 27040,
+				"to": 28860
+			},
+			"text": "大豆"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,880"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31880
+			},
+			"text": "小豆"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,880",
+				"to": "00:00:33,780"
+			},
+			"offsets": {
+				"from": 31880,
+				"to": 33780
+			},
+			"text": "小豆"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,780",
+				"to": "00:00:36,540"
+			},
+			"offsets": {
+				"from": 33780,
+				"to": 36540
+			},
+			"text": "棉花"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,540",
+				"to": "00:00:40,980"
+			},
+			"offsets": {
+				"from": 36540,
+				"to": 40980
+			},
+			"text": "花生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,980",
+				"to": "00:00:43,040"
+			},
+			"offsets": {
+				"from": 40980,
+				"to": 43040
+			},
+			"text": "落花生"
+		}
+	]
+}

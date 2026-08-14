@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2980
+			},
+			"text": "福祉四、その他"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,980",
+				"to": "00:00:04,700"
+			},
+			"offsets": {
+				"from": 2980,
+				"to": 4700
+			},
+			"text": "一起"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,700",
+				"to": "00:00:07,300"
+			},
+			"offsets": {
+				"from": 4700,
+				"to": 7300
+			},
+			"text": "一緒に"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,300",
+				"to": "00:00:11,140"
+			},
+			"offsets": {
+				"from": 7300,
+				"to": 11140
+			},
+			"text": "我们一起打造会场"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,140",
+				"to": "00:00:14,060"
+			},
+			"offsets": {
+				"from": 11140,
+				"to": 14060
+			},
+			"text": "大概"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,060",
+				"to": "00:00:18,320"
+			},
+			"offsets": {
+				"from": 14060,
+				"to": 18320
+			},
+			"text": "およそ、多分、おそらく"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,320",
+				"to": "00:00:22,920"
+			},
+			"offsets": {
+				"from": 18320,
+				"to": 22920
+			},
+			"text": "坐飞机大概四个小时"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,920",
+				"to": "00:00:25,900"
+			},
+			"offsets": {
+				"from": 22920,
+				"to": 25900
+			},
+			"text": "恐怕"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,900",
+				"to": "00:00:27,940"
+			},
+			"offsets": {
+				"from": 25900,
+				"to": 27940
+			},
+			"text": "おそらく"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,820",
+				"to": "00:00:31,920"
+			},
+			"offsets": {
+				"from": 28820,
+				"to": 31920
+			},
+			"text": "他恐怕不会同意"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,920",
+				"to": "00:00:34,920"
+			},
+			"offsets": {
+				"from": 31920,
+				"to": 34920
+			},
+			"text": "也许"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,920",
+				"to": "00:00:38,640"
+			},
+			"offsets": {
+				"from": 34920,
+				"to": 38640
+			},
+			"text": "もしかして、かもしれない"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,640",
+				"to": "00:00:42,180"
+			},
+			"offsets": {
+				"from": 38640,
+				"to": 42180
+			},
+			"text": "我也许去不了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,180",
+				"to": "00:00:44,800"
+			},
+			"offsets": {
+				"from": 42180,
+				"to": 44800
+			},
+			"text": "就"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,800",
+				"to": "00:00:47,920"
+			},
+			"offsets": {
+				"from": 44800,
+				"to": 47920
+			},
+			"text": "すぐ、じきに"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,920",
+				"to": "00:00:52,240"
+			},
+			"offsets": {
+				"from": 47920,
+				"to": 52240
+			},
+			"text": "下了车、走五分钟就到"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,240",
+				"to": "00:00:56,800"
+			},
+			"offsets": {
+				"from": 52240,
+				"to": 56800
+			},
+			"text": "とっくに、すでに、もう"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,640",
+				"to": "00:01:01,060"
+			},
+			"offsets": {
+				"from": 57640,
+				"to": 61060
+			},
+			"text": "我一个小时前就到了"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,060",
+				"to": "00:01:05,680"
+			},
+			"offsets": {
+				"from": 61060,
+				"to": 65680
+			},
+			"text": "ぜったいに、ほかでもない"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,680",
+				"to": "00:01:08,920"
+			},
+			"offsets": {
+				"from": 65680,
+				"to": 68920
+			},
+			"text": "我就在这儿上班"
+		}
+	]
+}

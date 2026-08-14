@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2640
+			},
+			"text": "五、感情を表す"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,640",
+				"to": "00:00:04,540"
+			},
+			"offsets": {
+				"from": 2640,
+				"to": 4540
+			},
+			"text": "高兴"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,540",
+				"to": "00:00:07,640"
+			},
+			"offsets": {
+				"from": 4540,
+				"to": 7640
+			},
+			"text": "嬉しい、喜ぶ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,640",
+				"to": "00:00:11,960"
+			},
+			"offsets": {
+				"from": 7640,
+				"to": 11960
+			},
+			"text": "我今天太高兴了"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,960",
+				"to": "00:00:14,400"
+			},
+			"offsets": {
+				"from": 11960,
+				"to": 14400
+			},
+			"text": "愉快"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,400",
+				"to": "00:00:18,040"
+			},
+			"offsets": {
+				"from": 14400,
+				"to": 18040
+			},
+			"text": "愉快である、楽しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,040",
+				"to": "00:00:21,500"
+			},
+			"offsets": {
+				"from": 18040,
+				"to": 21500
+			},
+			"text": "祝你旅途愉快"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,500",
+				"to": "00:00:24,460"
+			},
+			"offsets": {
+				"from": 21500,
+				"to": 24460
+			},
+			"text": "快乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,460",
+				"to": "00:00:27,740"
+			},
+			"offsets": {
+				"from": 24460,
+				"to": 27740
+			},
+			"text": "楽しい、愉快である"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,800",
+				"to": "00:00:31,500"
+			},
+			"offsets": {
+				"from": 28800,
+				"to": 31500
+			},
+			"text": "祝你新年快乐"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,500",
+				"to": "00:00:34,500"
+			},
+			"offsets": {
+				"from": 31500,
+				"to": 34500
+			},
+			"text": "开心"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,500",
+				"to": "00:00:37,920"
+			},
+			"offsets": {
+				"from": 34500,
+				"to": 37920
+			},
+			"text": "愉快である、嬉しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,920",
+				"to": "00:00:41,660"
+			},
+			"offsets": {
+				"from": 37920,
+				"to": 41660
+			},
+			"text": "他们玩得很开心"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,660",
+				"to": "00:00:44,760"
+			},
+			"offsets": {
+				"from": 41660,
+				"to": 44760
+			},
+			"text": "幸福"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,760",
+				"to": "00:00:49,260"
+			},
+			"offsets": {
+				"from": 44760,
+				"to": 49260
+			},
+			"text": "幸福である、幸福である"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,260",
+				"to": "00:00:53,480"
+			},
+			"offsets": {
+				"from": 49260,
+				"to": 53480
+			},
+			"text": "老两口生活得很幸福"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,480",
+				"to": "00:00:56,400"
+			},
+			"offsets": {
+				"from": 53480,
+				"to": 56400
+			},
+			"text": "难过"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,600",
+				"to": "00:00:59,520"
+			},
+			"offsets": {
+				"from": 57600,
+				"to": 59520
+			},
+			"text": "苦しい、悲しい"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,520",
+				"to": "00:01:04,060"
+			},
+			"offsets": {
+				"from": 59520,
+				"to": 64060
+			},
+			"text": "这件事让我很难过"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,060",
+				"to": "00:01:07,000"
+			},
+			"offsets": {
+				"from": 64060,
+				"to": 67000
+			},
+			"text": "冷静"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,000",
+				"to": "00:01:08,800"
+			},
+			"offsets": {
+				"from": 67000,
+				"to": 68800
+			},
+			"text": "冷静"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,800",
+				"to": "00:01:20,000"
+			},
+			"offsets": {
+				"from": 68800,
+				"to": 80000
+			},
+			"text": "寂静"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,000",
+				"to": "00:01:21,860"
+			},
+			"offsets": {
+				"from": 80000,
+				"to": 81860
+			},
+			"text": "他人很寂寞"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,860",
+				"to": "00:01:24,820"
+			},
+			"offsets": {
+				"from": 81860,
+				"to": 84820
+			},
+			"text": "激动"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,820",
+				"to": "00:01:28,780"
+			},
+			"offsets": {
+				"from": 84820,
+				"to": 88780
+			},
+			"text": "興奮する、感情が高ぶる"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,780",
+				"to": "00:01:31,660"
+			},
+			"offsets": {
+				"from": 88780,
+				"to": 91660
+			},
+			"text": "他很激动"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,660",
+				"to": "00:01:34,620"
+			},
+			"offsets": {
+				"from": 91660,
+				"to": 94620
+			},
+			"text": "抱歉"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,620",
+				"to": "00:01:39,100"
+			},
+			"offsets": {
+				"from": 94620,
+				"to": 99100
+			},
+			"text": "申し訳ない、すまなく思う"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,100",
+				"to": "00:01:43,240"
+			},
+			"offsets": {
+				"from": 99100,
+				"to": 103240
+			},
+			"text": "我来晚了、非常抱歉"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,240",
+				"to": "00:01:45,100"
+			},
+			"offsets": {
+				"from": 103240,
+				"to": 105100
+			},
+			"text": "请不吝点赞 订阅 转发 打赏支持明镜与点点栏目"
+		}
+	]
+}

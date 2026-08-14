@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3140
+			},
+			"text": "名詞8 仕事"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:05,100"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 5100
+			},
+			"text": "医生"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,100",
+				"to": "00:00:06,840"
+			},
+			"offsets": {
+				"from": 5100,
+				"to": 6840
+			},
+			"text": "医者"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,840",
+				"to": "00:00:11,340"
+			},
+			"offsets": {
+				"from": 6840,
+				"to": 11340
+			},
+			"text": "医生说了 你不能去"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,340",
+				"to": "00:00:14,260"
+			},
+			"offsets": {
+				"from": 11340,
+				"to": 14260
+			},
+			"text": "演员"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,260",
+				"to": "00:00:16,260"
+			},
+			"offsets": {
+				"from": 14260,
+				"to": 16260
+			},
+			"text": "俳優"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,260",
+				"to": "00:00:20,340"
+			},
+			"offsets": {
+				"from": 16260,
+				"to": 20340
+			},
+			"text": "这个演员 很有人气"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,340",
+				"to": "00:00:23,320"
+			},
+			"offsets": {
+				"from": 20340,
+				"to": 23320
+			},
+			"text": "司机"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,320",
+				"to": "00:00:29,420"
+			},
+			"offsets": {
+				"from": 23320,
+				"to": 29420
+			},
+			"text": "他是出租车司机"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,780"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32780
+			},
+			"text": "服务员"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,780",
+				"to": "00:00:34,780"
+			},
+			"offsets": {
+				"from": 32780,
+				"to": 34780
+			},
+			"text": "店員"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,780",
+				"to": "00:00:38,260"
+			},
+			"offsets": {
+				"from": 34780,
+				"to": 38260
+			},
+			"text": "服务员 点菜"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,260",
+				"to": "00:00:41,440"
+			},
+			"offsets": {
+				"from": 38260,
+				"to": 41440
+			},
+			"text": "旅游业"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,440",
+				"to": "00:00:43,700"
+			},
+			"offsets": {
+				"from": 41440,
+				"to": 43700
+			},
+			"text": "旅行業"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,700",
+				"to": "00:00:47,520"
+			},
+			"offsets": {
+				"from": 43700,
+				"to": 47520
+			},
+			"text": "旅游业发展很快"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,520",
+				"to": "00:00:50,440"
+			},
+			"offsets": {
+				"from": 47520,
+				"to": 50440
+			},
+			"text": "广告"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,440",
+				"to": "00:00:52,420"
+			},
+			"offsets": {
+				"from": 50440,
+				"to": 52420
+			},
+			"text": "広告"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,420",
+				"to": "00:00:56,280"
+			},
+			"offsets": {
+				"from": 53420,
+				"to": 56280
+			},
+			"text": "这个广告很精彩"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,280",
+				"to": "00:00:59,280"
+			},
+			"offsets": {
+				"from": 56280,
+				"to": 59280
+			},
+			"text": "银行"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,280",
+				"to": "00:01:01,380"
+			},
+			"offsets": {
+				"from": 59280,
+				"to": 61380
+			},
+			"text": "銀行"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,380",
+				"to": "00:01:05,420"
+			},
+			"offsets": {
+				"from": 61380,
+				"to": 65420
+			},
+			"text": "我去银行取点钱"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,420",
+				"to": "00:01:08,380"
+			},
+			"offsets": {
+				"from": 65420,
+				"to": 68380
+			},
+			"text": "密码"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,380",
+				"to": "00:01:11,000"
+			},
+			"offsets": {
+				"from": 68380,
+				"to": 71000
+			},
+			"text": "暗証番号"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,000",
+				"to": "00:01:14,580"
+			},
+			"offsets": {
+				"from": 71000,
+				"to": 74580
+			},
+			"text": "请输入密码"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,580",
+				"to": "00:01:17,300"
+			},
+			"offsets": {
+				"from": 74580,
+				"to": 77300
+			},
+			"text": "通信"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,300",
+				"to": "00:01:19,340"
+			},
+			"offsets": {
+				"from": 77300,
+				"to": 79340
+			},
+			"text": "通信"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,340",
+				"to": "00:01:22,060"
+			},
+			"offsets": {
+				"from": 79340,
+				"to": 82060
+			},
+			"text": "通信行业"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,060",
+				"to": "00:01:23,760"
+			},
+			"offsets": {
+				"from": 82060,
+				"to": 83760
+			},
+			"text": "飞速发展"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,760",
+				"to": "00:01:26,700"
+			},
+			"offsets": {
+				"from": 83760,
+				"to": 86700
+			},
+			"text": "手机"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,700",
+				"to": "00:01:29,180"
+			},
+			"offsets": {
+				"from": 86700,
+				"to": 89180
+			},
+			"text": "携带电话"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,180",
+				"to": "00:01:32,400"
+			},
+			"offsets": {
+				"from": 89180,
+				"to": 92400
+			},
+			"text": "我的手机丢了"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,400",
+				"to": "00:01:34,000"
+			},
+			"offsets": {
+				"from": 92400,
+				"to": 94000
+			},
+			"text": "中文字幕志愿者 李宗盛"
+		}
+	]
+}

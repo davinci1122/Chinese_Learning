@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,720"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2720
+			},
+			"text": "气候 自然現象"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,720",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 2720,
+				"to": 4680
+			},
+			"text": "太阳"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:06,580"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 6580
+			},
+			"text": "太阳"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,580",
+				"to": "00:00:09,360"
+			},
+			"offsets": {
+				"from": 6580,
+				"to": 9360
+			},
+			"text": "地球"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,360",
+				"to": "00:00:13,740"
+			},
+			"offsets": {
+				"from": 9360,
+				"to": 13740
+			},
+			"text": "宇宙"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,740",
+				"to": "00:00:18,360"
+			},
+			"offsets": {
+				"from": 13740,
+				"to": 18360
+			},
+			"text": "天气"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,360",
+				"to": "00:00:23,740"
+			},
+			"offsets": {
+				"from": 18360,
+				"to": 23740
+			},
+			"text": "气温"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,740",
+				"to": "00:00:26,520"
+			},
+			"offsets": {
+				"from": 23740,
+				"to": 26520
+			},
+			"text": "気温 温度"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,520",
+				"to": "00:00:29,040"
+			},
+			"offsets": {
+				"from": 26520,
+				"to": 29040
+			},
+			"text": "温度"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,040",
+				"to": "00:00:33,540"
+			},
+			"offsets": {
+				"from": 29040,
+				"to": 33540
+			},
+			"text": "湿度"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,540",
+				"to": "00:00:35,480"
+			},
+			"offsets": {
+				"from": 33540,
+				"to": 35480
+			},
+			"text": "湿度"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,480",
+				"to": "00:00:38,080"
+			},
+			"offsets": {
+				"from": 35480,
+				"to": 38080
+			},
+			"text": "阴天"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,080",
+				"to": "00:00:40,480"
+			},
+			"offsets": {
+				"from": 38080,
+				"to": 40480
+			},
+			"text": "曇り"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,480",
+				"to": "00:00:42,600"
+			},
+			"offsets": {
+				"from": 40480,
+				"to": 42600
+			},
+			"text": "梅雨"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,600",
+				"to": "00:00:44,380"
+			},
+			"offsets": {
+				"from": 42600,
+				"to": 44380
+			},
+			"text": "梅雨"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,380",
+				"to": "00:00:47,040"
+			},
+			"offsets": {
+				"from": 44380,
+				"to": 47040
+			},
+			"text": "台风"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,040",
+				"to": "00:00:49,020"
+			},
+			"offsets": {
+				"from": 47040,
+				"to": 49020
+			},
+			"text": "台風"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,020",
+				"to": "00:00:51,800"
+			},
+			"offsets": {
+				"from": 49020,
+				"to": 51800
+			},
+			"text": "洪水"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,800",
+				"to": "00:00:53,740"
+			},
+			"offsets": {
+				"from": 51800,
+				"to": 53740
+			},
+			"text": "洪水"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,740",
+				"to": "00:00:56,640"
+			},
+			"offsets": {
+				"from": 53740,
+				"to": 56640
+			},
+			"text": "高气压"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,640",
+				"to": "00:00:58,080"
+			},
+			"offsets": {
+				"from": 56640,
+				"to": 58080
+			},
+			"text": "高气圧"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,080",
+				"to": "00:01:01,580"
+			},
+			"offsets": {
+				"from": 58080,
+				"to": 61580
+			},
+			"text": "低气压"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,580",
+				"to": "00:01:02,580"
+			},
+			"offsets": {
+				"from": 61580,
+				"to": 62580
+			},
+			"text": "低气压"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,580",
+				"to": "00:01:03,680"
+			},
+			"offsets": {
+				"from": 62580,
+				"to": 63680
+			},
+			"text": "低气压"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,680",
+				"to": "00:01:06,620"
+			},
+			"offsets": {
+				"from": 63680,
+				"to": 66620
+			},
+			"text": "沙尘暴"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,620",
+				"to": "00:01:08,820"
+			},
+			"offsets": {
+				"from": 66620,
+				"to": 68820
+			},
+			"text": "砂嵐"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,820",
+				"to": "00:01:11,460"
+			},
+			"offsets": {
+				"from": 68820,
+				"to": 71460
+			},
+			"text": "雾霾"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,460",
+				"to": "00:01:13,520"
+			},
+			"offsets": {
+				"from": 71460,
+				"to": 73520
+			},
+			"text": "スモグ"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,520",
+				"to": "00:01:16,060"
+			},
+			"offsets": {
+				"from": 73520,
+				"to": 76060
+			},
+			"text": "地震"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,060",
+				"to": "00:01:17,960"
+			},
+			"offsets": {
+				"from": 76060,
+				"to": 77960
+			},
+			"text": "地震"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,960",
+				"to": "00:01:20,580"
+			},
+			"offsets": {
+				"from": 77960,
+				"to": 80580
+			},
+			"text": "海啸"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,580",
+				"to": "00:01:22,260"
+			},
+			"offsets": {
+				"from": 80580,
+				"to": 82260
+			},
+			"text": "津波"
+		}
+	]
+}

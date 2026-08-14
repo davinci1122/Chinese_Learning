@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/pastamac/Desktop/Chinese_Learning/.models/ggml-large-v3-turbo.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,120"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2120
+			},
+			"text": "テレビ、マスコミ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,120",
+				"to": "00:00:04,080"
+			},
+			"offsets": {
+				"from": 2120,
+				"to": 4080
+			},
+			"text": "新闻"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,080",
+				"to": "00:00:06,120"
+			},
+			"offsets": {
+				"from": 4080,
+				"to": 6120
+			},
+			"text": "ニュース"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,120",
+				"to": "00:00:08,660"
+			},
+			"offsets": {
+				"from": 6120,
+				"to": 8660
+			},
+			"text": "報紙"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:10,680"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 10680
+			},
+			"text": "新聞"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,680",
+				"to": "00:00:13,420"
+			},
+			"offsets": {
+				"from": 10680,
+				"to": 13420
+			},
+			"text": "雜誌"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,420",
+				"to": "00:00:15,320"
+			},
+			"offsets": {
+				"from": 13420,
+				"to": 15320
+			},
+			"text": "雜誌"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,320",
+				"to": "00:00:18,020"
+			},
+			"offsets": {
+				"from": 15320,
+				"to": 18020
+			},
+			"text": "信息"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,020",
+				"to": "00:00:20,100"
+			},
+			"offsets": {
+				"from": 18020,
+				"to": 20100
+			},
+			"text": "情報"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,100",
+				"to": "00:00:22,720"
+			},
+			"offsets": {
+				"from": 20100,
+				"to": 22720
+			},
+			"text": "广告"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,720",
+				"to": "00:00:24,720"
+			},
+			"offsets": {
+				"from": 22720,
+				"to": 24720
+			},
+			"text": "広告"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,720",
+				"to": "00:00:27,300"
+			},
+			"offsets": {
+				"from": 24720,
+				"to": 27300
+			},
+			"text": "節目"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,300",
+				"to": "00:00:29,240"
+			},
+			"offsets": {
+				"from": 27300,
+				"to": 29240
+			},
+			"text": "番組"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,240",
+				"to": "00:00:32,200"
+			},
+			"offsets": {
+				"from": 29240,
+				"to": 32200
+			},
+			"text": "收音機"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,200",
+				"to": "00:00:34,080"
+			},
+			"offsets": {
+				"from": 32200,
+				"to": 34080
+			},
+			"text": "ラジオ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,080",
+				"to": "00:00:36,700"
+			},
+			"offsets": {
+				"from": 34080,
+				"to": 36700
+			},
+			"text": "广播"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,700",
+				"to": "00:00:39,380"
+			},
+			"offsets": {
+				"from": 36700,
+				"to": 39380
+			},
+			"text": "ラジオ放送"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,380",
+				"to": "00:00:42,420"
+			},
+			"offsets": {
+				"from": 39380,
+				"to": 42420
+			},
+			"text": "電視節目"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,420",
+				"to": "00:00:44,760"
+			},
+			"offsets": {
+				"from": 42420,
+				"to": 44760
+			},
+			"text": "テレビ番組"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,760",
+				"to": "00:00:47,560"
+			},
+			"offsets": {
+				"from": 44760,
+				"to": 47560
+			},
+			"text": "視頻"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,560",
+				"to": "00:00:49,440"
+			},
+			"offsets": {
+				"from": 47560,
+				"to": 49440
+			},
+			"text": "動画"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,440",
+				"to": "00:00:52,340"
+			},
+			"offsets": {
+				"from": 49440,
+				"to": 52340
+			},
+			"text": "主持人"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,340",
+				"to": "00:00:54,280"
+			},
+			"offsets": {
+				"from": 52340,
+				"to": 54280
+			},
+			"text": "キャスター"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,280",
+				"to": "00:00:56,860"
+			},
+			"offsets": {
+				"from": 54280,
+				"to": 56860
+			},
+			"text": "嘉賓"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,860",
+				"to": "00:00:58,480"
+			},
+			"offsets": {
+				"from": 56860,
+				"to": 58480
+			},
+			"text": "ゲスト"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,480",
+				"to": "00:01:01,360"
+			},
+			"offsets": {
+				"from": 58480,
+				"to": 61360
+			},
+			"text": "观众"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,360",
+				"to": "00:01:03,440"
+			},
+			"offsets": {
+				"from": 61360,
+				"to": 63440
+			},
+			"text": "観客"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,440",
+				"to": "00:01:06,160"
+			},
+			"offsets": {
+				"from": 63440,
+				"to": 66160
+			},
+			"text": "听众"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,160",
+				"to": "00:01:08,260"
+			},
+			"offsets": {
+				"from": 66160,
+				"to": 68260
+			},
+			"text": "聴取者"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,260",
+				"to": "00:01:10,880"
+			},
+			"offsets": {
+				"from": 68260,
+				"to": 70880
+			},
+			"text": "天線"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,880",
+				"to": "00:01:12,820"
+			},
+			"offsets": {
+				"from": 70880,
+				"to": 72820
+			},
+			"text": "アンテナ"
+		}
+	]
+}
