@@ -56,6 +56,7 @@ export function WordCard({
           <div className="wcard__exhanzi">{word.example.hanzi}</div>
           <div className="wcard__expinyin">{word.example.pinyin}</div>
           <div className="wcard__exkana">{word.example.katakana}</div>
+          {word.example.jp && <div className="wcard__exjp">{word.example.jp}</div>}
           {word.exampleClip && (
             <button className="pbtn pbtn--ex" onClick={() => play(word.exampleClip, 1)}>
               ▶ 例文

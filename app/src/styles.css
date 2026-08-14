@@ -219,6 +219,12 @@ button {
   color: var(--muted);
   margin-top: 3px;
 }
+.wcard__exjp {
+  font-size: 14px;
+  color: var(--text);
+  margin-top: 7px;
+  line-height: 1.5;
+}
 .pbtn--ex {
   margin-top: 12px;
   width: 100%;

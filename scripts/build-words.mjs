@@ -19,6 +19,7 @@ const TR = join(ROOT, 'scripts', 'transcripts');
 const CLIPS = join(ROOT, 'app', 'public', 'clips');
 const SECTIONS = join(ROOT, 'app', 'public', 'sections.json');
 const CORRECTIONS = join(ROOT, 'scripts', 'corrections.json');
+const TRANSLATIONS = join(ROOT, 'scripts', 'translations'); // *.json of { id: 例文の日本語訳 }
 const OUT = join(ROOT, 'app', 'public', 'words.json');
 
 const t2s = OpenCC.Converter({ from: 't', to: 'cn' });
@@ -108,6 +109,15 @@ function cut(srcMp3, ms0, ms1, out, padHead = 0.05, padTail = 0.15) {
   );
 }
 
+// whisper hallucinations that show up on trailing silence/music
+const HALLUC = ['点赞', '订阅', '打赏', '明镜', '转发', '栏目', '点点', '视频', '感谢观看'];
+function isGarbledExample(hz, ex) {
+  if (HALLUC.some((h) => ex.includes(h))) return true;
+  if (ex.length > 13) return true; // beginner examples are short; long = merged run-on
+  if (![...hz].some((c) => ex.includes(c))) return true; // example must contain the word
+  return false;
+}
+
 // ---- modes ----
 const [mode, ...rest] = process.argv.slice(2);
 
@@ -122,6 +132,12 @@ if (mode === 'inspect') {
   const sections = JSON.parse(readFileSync(SECTIONS, 'utf8')).sections;
   const meta = new Map(sections.map((s) => [s.id, s]));
   const corrections = existsSync(CORRECTIONS) ? JSON.parse(readFileSync(CORRECTIONS, 'utf8')) : {};
+  const exjp = {};
+  if (existsSync(TRANSLATIONS)) {
+    for (const f of readdirSync(TRANSLATIONS).filter((f) => f.endsWith('.json'))) {
+      Object.assign(exjp, JSON.parse(readFileSync(join(TRANSLATIONS, f), 'utf8')));
+    }
+  }
   let ids = rest;
   if (rest[0] === 'all') {
     ids = readdirSync(TR).filter((f) => f.endsWith('.json')).map((f) => f.replace('.json', '')).sort();
@@ -143,11 +159,19 @@ if (mode === 'inspect') {
     for (const e of entries) {
       n++;
       const wid = `${id}-${String(n).padStart(2, '0')}`;
-      const w = buildEntry(e, corrections[wid]);
-      // drop section-title fragments (no Japanese meaning) and garbage headwords
-      if (!w.hanzi || w.hanzi.length > 6 || !w.meaning) continue;
-      // entries without an example come from fast word-lists where whisper can
-      // merge a sentence into the headword; a long "headword" there is garbage.
+      const corr = corrections[wid];
+      const w = buildEntry(e, corr);
+      if (corr?.drop) continue; // manually dropped bad entry
+      // drop titles (no meaning) and garbled headwords (merged sentence / leaked kana)
+      if (!w.hanzi || !w.meaning) continue;
+      if (w.hanzi.length > 4 || /[぀-ゟ゠-ヿ]/.test(w.hanzi)) continue;
+      if (corr?.noExample) { w.example = null; w.exTs = null; } // legit word, junk example
+      // hide garbled example sentences but keep the word + meaning
+      if (w.example && !corr?.example && isGarbledExample(w.hanzi, w.example.hanzi)) {
+        w.example = null;
+        w.exTs = null;
+      }
+      // no-example entries from fast noun lists: a >3 char "headword" is usually garbage
       if (!w.example && w.hanzi.length > 3) continue;
       const dkey = `${m.group}|${m.subgroup}|${w.hanzi}`;
       if (seen.has(dkey)) continue; // dedup (noun overview vs sub-tracks)
@@ -170,7 +194,12 @@ if (mode === 'inspect') {
         katakana: w.katakana,
         meaning: w.meaning,
         example: w.example
-          ? { hanzi: w.example.hanzi, pinyin: w.example.pinyin, katakana: w.example.katakana }
+          ? {
+              hanzi: w.example.hanzi,
+              pinyin: w.example.pinyin,
+              katakana: w.example.katakana,
+              jp: exjp[wid] ?? null,
+            }
           : null,
         wordClip: '/' + wordClip,
         exampleClip: exClip ? '/' + exClip : null,

@@ -2,6 +2,7 @@ export interface Example {
   hanzi: string;
   pinyin: string;
   katakana: string;
+  jp: string | null;
 }
 
 export interface Word {

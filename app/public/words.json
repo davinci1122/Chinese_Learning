@@ -1,6 +1,6 @@
 {
   "book": "新ゼロからスタート中国語単語 BASIC 1000",
-  "count": 517,
+  "count": 489,
   "words": [
     {
       "id": "003-01",
@@ -15,7 +15,8 @@
       "example": {
         "hanzi": "我喜欢看电影",
         "pinyin": "wǒ xǐ huan kàn diàn yǐng",
-        "katakana": "ウォシーフアンカンディエンイン"
+        "katakana": "ウォシーフアンカンディエンイン",
+        "jp": "私は映画を見るのが好きです。"
       },
       "wordClip": "/clips/003-01-w.mp3",
       "exampleClip": "/clips/003-01-e.mp3"
@@ -33,7 +34,8 @@
       "example": {
         "hanzi": "你看见了吗?",
         "pinyin": "nǐ kàn jiàn le ma ?",
-        "katakana": "ニーカンジエンレーマ"
+        "katakana": "ニーカンジエンレーマ",
+        "jp": "見えましたか？"
       },
       "wordClip": "/clips/003-02-w.mp3",
       "exampleClip": "/clips/003-02-e.mp3"
@@ -51,7 +53,8 @@
       "example": {
         "hanzi": "昨天我看到小李了",
         "pinyin": "zuó tiān wǒ kàn dào xiǎo lǐ le",
-        "katakana": "ズオティエンウォカンダオシアオリーレー"
+        "katakana": "ズオティエンウォカンダオシアオリーレー",
+        "jp": "昨日、李さんを見かけました。"
       },
       "wordClip": "/clips/003-03-w.mp3",
       "exampleClip": "/clips/003-03-e.mp3"
@@ -69,7 +72,8 @@
       "example": {
         "hanzi": "我们十年没见了",
         "pinyin": "wǒ men shí nián méi jiàn le",
-        "katakana": "ウォメンシーニエンメイジエンレー"
+        "katakana": "ウォメンシーニエンメイジエンレー",
+        "jp": "私たちは10年会っていません。"
       },
       "wordClip": "/clips/003-04-w.mp3",
       "exampleClip": "/clips/003-04-e.mp3"
@@ -87,7 +91,8 @@
       "example": {
         "hanzi": "好久没见到他了",
         "pinyin": "hǎo jiǔ méi jiàn dào tā le",
-        "katakana": "ハオジウメイジエンダオタレー"
+        "katakana": "ハオジウメイジエンダオタレー",
+        "jp": "長い間、彼に会っていません。"
       },
       "wordClip": "/clips/003-05-w.mp3",
       "exampleClip": "/clips/003-05-e.mp3"
@@ -105,7 +110,8 @@
       "example": {
         "hanzi": "我们在哪见面?",
         "pinyin": "wǒ men zài nǎ jiàn miàn ?",
-        "katakana": "ウォメンザイナジエンミエン"
+        "katakana": "ウォメンザイナジエンミエン",
+        "jp": "私たちはどこで会いますか？"
       },
       "wordClip": "/clips/003-06-w.mp3",
       "exampleClip": "/clips/003-06-e.mp3"
@@ -123,7 +129,8 @@
       "example": {
         "hanzi": "他紧盯著对方",
         "pinyin": "tā jǐn dīng zhù duì fāng",
-        "katakana": "タジンディンジュードゥエイファン"
+        "katakana": "タジンディンジュードゥエイファン",
+        "jp": "彼は相手をじっと見つめている。"
       },
       "wordClip": "/clips/003-07-w.mp3",
       "exampleClip": "/clips/003-07-e.mp3"
@@ -141,7 +148,8 @@
       "example": {
         "hanzi": "你为什么瞪我?",
         "pinyin": "nǐ wèi shén me dèng wǒ ?",
-        "katakana": "ニーウェイシェンメーデンウォ"
+        "katakana": "ニーウェイシェンメーデンウォ",
+        "jp": "どうして私をにらむの？"
       },
       "wordClip": "/clips/003-08-w.mp3",
       "exampleClip": "/clips/003-08-e.mp3"
@@ -159,7 +167,8 @@
       "example": {
         "hanzi": "你在听什么呢?",
         "pinyin": "nǐ zài tīng shén me ne ?",
-        "katakana": "ニーザイティンシェンメーネー"
+        "katakana": "ニーザイティンシェンメーネー",
+        "jp": "何を聞いているの？"
       },
       "wordClip": "/clips/003-09-w.mp3",
       "exampleClip": "/clips/003-09-e.mp3"
@@ -177,7 +186,8 @@
       "example": {
         "hanzi": "我听见他的脚步声了",
         "pinyin": "wǒ tīng jiàn tā de jiǎo bù shēng le",
-        "katakana": "ウォティンジエンタデージアオブーシェンレー"
+        "katakana": "ウォティンジエンタデージアオブーシェンレー",
+        "jp": "彼の足音が聞こえた。"
       },
       "wordClip": "/clips/003-10-w.mp3",
       "exampleClip": "/clips/003-10-e.mp3"
@@ -195,7 +205,8 @@
       "example": {
         "hanzi": "我听到了有关他的事",
         "pinyin": "wǒ tīng dào le yǒu guān tā de shì",
-        "katakana": "ウォティンダオレーヨウグアンタデーシー"
+        "katakana": "ウォティンダオレーヨウグアンタデーシー",
+        "jp": "彼に関することを耳にした。"
       },
       "wordClip": "/clips/003-11-w.mp3",
       "exampleClip": "/clips/003-11-e.mp3"
@@ -213,7 +224,8 @@
       "example": {
         "hanzi": "这件事、我听说了",
         "pinyin": "zhè jiàn shì 、 wǒ tīng shuō le",
-        "katakana": "ジェージエンシーウォティンシュオレー"
+        "katakana": "ジェージエンシーウォティンシュオレー",
+        "jp": "このこと、聞きました。"
       },
       "wordClip": "/clips/003-12-w.mp3",
       "exampleClip": "/clips/003-12-e.mp3"
@@ -231,7 +243,8 @@
       "example": {
         "hanzi": "我问他了",
         "pinyin": "wǒ wèn tā le",
-        "katakana": "ウォウェンタレー"
+        "katakana": "ウォウェンタレー",
+        "jp": "彼に聞きました。"
       },
       "wordClip": "/clips/003-13-w.mp3",
       "exampleClip": "/clips/003-13-e.mp3"
@@ -249,7 +262,8 @@
       "example": {
         "hanzi": "他没有直接回答我",
         "pinyin": "tā méi yǒu zhí jiē huí dá wǒ",
-        "katakana": "タメイヨウジージエフエイダウォ"
+        "katakana": "タメイヨウジージエフエイダウォ",
+        "jp": "彼は私に直接答えなかった。"
       },
       "wordClip": "/clips/003-14-w.mp3",
       "exampleClip": "/clips/003-14-e.mp3"
@@ -267,7 +281,8 @@
       "example": {
         "hanzi": "听了我的话他点了点头",
         "pinyin": "tīng le wǒ de huà tā diǎn le diǎn tóu",
-        "katakana": "ティンレーウォデーフアタディエンレーディエントウ"
+        "katakana": "ティンレーウォデーフアタディエンレーディエントウ",
+        "jp": "私の話を聞いて、彼はうなずいた。"
       },
       "wordClip": "/clips/003-15-w.mp3",
       "exampleClip": "/clips/003-15-e.mp3"
@@ -285,7 +300,8 @@
       "example": {
         "hanzi": "他一直摇头就是不同意",
         "pinyin": "tā yì zhí yáo tóu jiù shì bù tóng yì",
-        "katakana": "タイージーヤオトウジウシーブートンイー"
+        "katakana": "タイージーヤオトウジウシーブートンイー",
+        "jp": "彼はずっと首を振って、どうしても同意しない。"
       },
       "wordClip": "/clips/003-16-w.mp3",
       "exampleClip": "/clips/003-16-e.mp3"
@@ -303,7 +319,8 @@
       "example": {
         "hanzi": "我回头向他招招手",
         "pinyin": "wǒ huí tóu xiàng tā zhāo zhāo shǒu",
-        "katakana": "ウォフエイトウシアンタジャオジャオショウ"
+        "katakana": "ウォフエイトウシアンタジャオジャオショウ",
+        "jp": "私は振り返って彼に手を振った。"
       },
       "wordClip": "/clips/003-17-w.mp3",
       "exampleClip": "/clips/003-17-e.mp3"
@@ -321,7 +338,8 @@
       "example": {
         "hanzi": "别哀声叹气的",
         "pinyin": "bié āi shēng tàn qì de",
-        "katakana": "ビエアイシェンタンチーデー"
+        "katakana": "ビエアイシェンタンチーデー",
+        "jp": "ため息ばかりつかないで。"
       },
       "wordClip": "/clips/003-18-w.mp3",
       "exampleClip": "/clips/003-18-e.mp3"
@@ -339,7 +357,8 @@
       "example": {
         "hanzi": "喘口气再接著干",
         "pinyin": "chuǎn kǒu qì zài jiē zhù gān",
-        "katakana": "チュアンコウチーザイジエジューガン"
+        "katakana": "チュアンコウチーザイジエジューガン",
+        "jp": "一息ついて、また続けてやろう。"
       },
       "wordClip": "/clips/003-19-w.mp3",
       "exampleClip": "/clips/003-19-e.mp3"
@@ -357,7 +376,8 @@
       "example": {
         "hanzi": "别吵架有话好好说",
         "pinyin": "bié chǎo jià yǒu huà hǎo hǎo shuō",
-        "katakana": "ビエチャオジアヨウフアハオハオシュオ"
+        "katakana": "ビエチャオジアヨウフアハオハオシュオ",
+        "jp": "けんかしないで、言いたいことはちゃんと話して。"
       },
       "wordClip": "/clips/003-20-w.mp3",
       "exampleClip": "/clips/003-20-e.mp3"
@@ -375,7 +395,8 @@
       "example": {
         "hanzi": "他们姐妹从来不打架",
         "pinyin": "tā men jiě mèi cóng lái bù dǎ jià",
-        "katakana": "タメンジエメイツォンライブーダジア"
+        "katakana": "タメンジエメイツォンライブーダジア",
+        "jp": "あの姉妹は決してけんかしない。"
       },
       "wordClip": "/clips/003-21-w.mp3",
       "exampleClip": "/clips/003-21-e.mp3"
@@ -393,7 +414,8 @@
       "example": {
         "hanzi": "我会说一点汉语",
         "pinyin": "wǒ huì shuō yì diǎn hàn yǔ",
-        "katakana": "ウォフエイシュオイーディエンハンユー"
+        "katakana": "ウォフエイシュオイーディエンハンユー",
+        "jp": "私は少し中国語が話せます。"
       },
       "wordClip": "/clips/003-22-w.mp3",
       "exampleClip": "/clips/003-22-e.mp3"
@@ -411,7 +433,8 @@
       "example": {
         "hanzi": "你在跟谁说话呢",
         "pinyin": "nǐ zài gēn shuí shuō huà ne",
-        "katakana": "ニーザイゲンシュエイシュオフアネー"
+        "katakana": "ニーザイゲンシュエイシュオフアネー",
+        "jp": "誰と話しているの？"
       },
       "wordClip": "/clips/003-23-w.mp3",
       "exampleClip": "/clips/003-23-e.mp3"
@@ -429,7 +452,8 @@
       "example": {
         "hanzi": "你们聊什么呢",
         "pinyin": "nǐ men liáo shén me ne",
-        "katakana": "ニーメンリアオシェンメーネー"
+        "katakana": "ニーメンリアオシェンメーネー",
+        "jp": "何をおしゃべりしているの？"
       },
       "wordClip": "/clips/003-24-w.mp3",
       "exampleClip": "/clips/003-24-e.mp3"
@@ -444,13 +468,9 @@
       "pinyin": "liáo tiān",
       "katakana": "リアオティエン",
       "meaning": "世間話をする、おしゃべりをする",
-      "example": {
-        "hanzi": "他们边喝茶",
-        "pinyin": "tā men biān hē chá",
-        "katakana": "タメンビエンヘーチャ"
-      },
+      "example": null,
       "wordClip": "/clips/003-25-w.mp3",
-      "exampleClip": "/clips/003-25-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "003-26",
@@ -465,24 +485,6 @@
       "example": null,
       "wordClip": "/clips/003-26-w.mp3",
       "exampleClip": null
-    },
-    {
-      "id": "004-01",
-      "section": "004",
-      "group": "動詞",
-      "subgroup": null,
-      "source": "2 手・腕の動作",
-      "hanzi": "我拿著雨伞呢",
-      "pinyin": "wǒ ná zhù yǔ sǎn ne",
-      "katakana": "ウォナジューユーサンネー",
-      "meaning": "取 取 取 手に入れる",
-      "example": {
-        "hanzi": "到洗衣店取衣服",
-        "pinyin": "dào xǐ yī diàn qǔ yī fu",
-        "katakana": "ダオシーイーディエンチューイーフー"
-      },
-      "wordClip": "/clips/004-01-w.mp3",
-      "exampleClip": "/clips/004-01-e.mp3"
     },
     {
       "id": "004-03",
@@ -511,7 +513,8 @@
       "example": {
         "hanzi": "有问题请举手",
         "pinyin": "yǒu wèn tí qǐng jǔ shǒu",
-        "katakana": "ヨウウェンティーチンジューショウ"
+        "katakana": "ヨウウェンティーチンジューショウ",
+        "jp": "質問があれば手を挙げてください。"
       },
       "wordClip": "/clips/004-06-w.mp3",
       "exampleClip": "/clips/004-06-e.mp3"
@@ -529,7 +532,8 @@
       "example": {
         "hanzi": "门一推就开了",
         "pinyin": "mén yì tuī jiù kāi le",
-        "katakana": "メンイートゥエイジウカイレー"
+        "katakana": "メンイートゥエイジウカイレー",
+        "jp": "ドアは押すとすぐ開いた。"
       },
       "wordClip": "/clips/004-07-w.mp3",
       "exampleClip": "/clips/004-07-e.mp3"
@@ -547,7 +551,8 @@
       "example": {
         "hanzi": "把箱子拉过来",
         "pinyin": "bǎ xiāng zǐ lā guò lái",
-        "katakana": "バシアンズーラグオライ"
+        "katakana": "バシアンズーラグオライ",
+        "jp": "箱を引っ張ってきて。"
       },
       "wordClip": "/clips/004-08-w.mp3",
       "exampleClip": "/clips/004-08-e.mp3"
@@ -562,13 +567,9 @@
       "pinyin": "bǎi",
       "katakana": "バイ",
       "meaning": "並べる 配置する",
-      "example": {
-        "hanzi": "教室的桌椅摆好了切先切菜吧削削了皮再吃他把头发剪得很短",
-        "pinyin": "jiào shì de zhuō yǐ bǎi hǎo le qiè xiān qiè cài ba xiāo xiāo le pí zài chī tā bǎ tóu fa jiǎn dé hěn duǎn",
-        "katakana": "ジアオシーデージュオイーバイハオレーチエシエンチエツァイバシアオシアオレーピーザイチータバトウファジエンデーヘンドゥアン"
-      },
+      "example": null,
       "wordClip": "/clips/004-09-w.mp3",
-      "exampleClip": "/clips/004-09-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "005-01",
@@ -583,7 +584,8 @@
       "example": {
         "hanzi": "他来了多长时间了",
         "pinyin": "tā lái le duō cháng shí jiān le",
-        "katakana": "タライレードゥオチャンシージエンレー"
+        "katakana": "タライレードゥオチャンシージエンレー",
+        "jp": "彼は来てどのくらい経ちますか？"
       },
       "wordClip": "/clips/005-01-w.mp3",
       "exampleClip": "/clips/005-01-e.mp3"
@@ -601,7 +603,8 @@
       "example": {
         "hanzi": "请你过来一下",
         "pinyin": "qǐng nǐ guò lái yí xià",
-        "katakana": "チンニーグオライイーシア"
+        "katakana": "チンニーグオライイーシア",
+        "jp": "ちょっとこちらに来てください。"
       },
       "wordClip": "/clips/005-02-w.mp3",
       "exampleClip": "/clips/005-02-e.mp3"
@@ -619,7 +622,8 @@
       "example": {
         "hanzi": "我去你公司吧",
         "pinyin": "wǒ qù nǐ gōng sī ba",
-        "katakana": "ウォチューニーゴンスーバ"
+        "katakana": "ウォチューニーゴンスーバ",
+        "jp": "私があなたの会社へ行きますね。"
       },
       "wordClip": "/clips/005-03-w.mp3",
       "exampleClip": "/clips/005-03-e.mp3"
@@ -637,7 +641,8 @@
       "example": {
         "hanzi": "我马上就走",
         "pinyin": "wǒ mǎ shàng jiù zǒu",
-        "katakana": "ウォマシャンジウゾウ"
+        "katakana": "ウォマシャンジウゾウ",
+        "jp": "私はすぐに行きます。"
       },
       "wordClip": "/clips/005-04-w.mp3",
       "exampleClip": "/clips/005-04-e.mp3"
@@ -655,7 +660,8 @@
       "example": {
         "hanzi": "他跑得满身大汗",
         "pinyin": "tā pǎo dé mǎn shēn dà hàn",
-        "katakana": "タパオデーマンシェンダハン"
+        "katakana": "タパオデーマンシェンダハン",
+        "jp": "彼は汗だくになるまで走った。"
       },
       "wordClip": "/clips/005-05-w.mp3",
       "exampleClip": "/clips/005-05-e.mp3"
@@ -673,7 +679,8 @@
       "example": {
         "hanzi": "他高兴地跳了起来",
         "pinyin": "tā gāo xìng dì tiào le qǐ lái",
-        "katakana": "タガオシンディーティアオレーチーライ"
+        "katakana": "タガオシンディーティアオレーチーライ",
+        "jp": "彼は喜んで飛び上がった。"
       },
       "wordClip": "/clips/005-06-w.mp3",
       "exampleClip": "/clips/005-06-e.mp3"
@@ -691,7 +698,8 @@
       "example": {
         "hanzi": "站在那儿的是谁",
         "pinyin": "zhàn zài nà ér de shì shuí",
-        "katakana": "ジャンザイナアルデーシーシュエイ"
+        "katakana": "ジャンザイナアルデーシーシュエイ",
+        "jp": "あそこに立っているのは誰ですか？"
       },
       "wordClip": "/clips/005-07-w.mp3",
       "exampleClip": "/clips/005-07-e.mp3"
@@ -709,7 +717,8 @@
       "example": {
         "hanzi": "他坐在沙发上",
         "pinyin": "tā zuò zài shā fā shàng",
-        "katakana": "タズオザイシャファシャン"
+        "katakana": "タズオザイシャファシャン",
+        "jp": "彼はソファに座っている。"
       },
       "wordClip": "/clips/005-08-w.mp3",
       "exampleClip": "/clips/005-08-e.mp3"
@@ -725,9 +734,10 @@
       "katakana": "ダオ",
       "meaning": "着く 到着する",
       "example": {
-        "hanzi": "他已经到家了回来返回来",
-        "pinyin": "tā yǐ jīng dào jiā le huí lái fǎn huí lái",
-        "katakana": "タイージンダオジアレーフエイライファンフエイライ"
+        "hanzi": "他已经到家了",
+        "pinyin": "tā yǐ jīng dào jiā le",
+        "katakana": "タイージンダオジアレー",
+        "jp": "彼はもう家に着いた。"
       },
       "wordClip": "/clips/005-09-w.mp3",
       "exampleClip": "/clips/005-09-e.mp3"
@@ -745,7 +755,8 @@
       "example": {
         "hanzi": "妈妈下班回来了",
         "pinyin": "mā ma xià bān huí lái le",
-        "katakana": "ママシアバンフエイライレー"
+        "katakana": "ママシアバンフエイライレー",
+        "jp": "母が仕事から帰ってきた。"
       },
       "wordClip": "/clips/005-10-w.mp3",
       "exampleClip": "/clips/005-10-e.mp3"
@@ -761,9 +772,10 @@
       "katakana": "フエイチュー",
       "meaning": "帰って行く",
       "example": {
-        "hanzi": "他早就回去了回家",
-        "pinyin": "tā zǎo jiù huí qù le huí jiā",
-        "katakana": "タザオジウフエイチューレーフエイジア"
+        "hanzi": "他早就回去了",
+        "pinyin": "tā zǎo jiù huí qù le",
+        "katakana": "タザオジウフエイチューレー",
+        "jp": "彼はとっくに帰った。"
       },
       "wordClip": "/clips/005-11-w.mp3",
       "exampleClip": "/clips/005-11-e.mp3"
@@ -778,31 +790,9 @@
       "pinyin": "guī zhái",
       "katakana": "グエイジャイ",
       "meaning": "する 家に帰宝",
-      "example": {
-        "hanzi": "下了班",
-        "pinyin": "xià le bān",
-        "katakana": "シアレーバン"
-      },
+      "example": null,
       "wordClip": "/clips/005-12-w.mp3",
-      "exampleClip": "/clips/005-12-e.mp3"
-    },
-    {
-      "id": "005-14",
-      "section": "005",
-      "group": "動詞",
-      "subgroup": null,
-      "source": "3 足の動作・移動",
-      "hanzi": "请你出来一下",
-      "pinyin": "qǐng nǐ chū lái yí xià",
-      "katakana": "チンニーチューライイーシア",
-      "meaning": "出て行く",
-      "example": {
-        "hanzi": "他有事出去了",
-        "pinyin": "tā yǒu shì chū qù le",
-        "katakana": "タヨウシーチューチューレー"
-      },
-      "wordClip": "/clips/005-14-w.mp3",
-      "exampleClip": "/clips/005-14-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "005-15",
@@ -817,7 +807,8 @@
       "example": {
         "hanzi": "你先进去吧",
         "pinyin": "nǐ xiān jìn qù ba",
-        "katakana": "ニーシエンジンチューバ"
+        "katakana": "ニーシエンジンチューバ",
+        "jp": "先に入ってください。"
       },
       "wordClip": "/clips/005-15-w.mp3",
       "exampleClip": "/clips/005-15-e.mp3"
@@ -835,7 +826,8 @@
       "example": {
         "hanzi": "今天一天没出门",
         "pinyin": "jīn tiān yi tiān méi chū mén",
-        "katakana": "ジンティエンイーティエンメイチューメン"
+        "katakana": "ジンティエンイーティエンメイチューメン",
+        "jp": "今日は一日中出かけなかった。"
       },
       "wordClip": "/clips/005-16-w.mp3",
       "exampleClip": "/clips/005-16-e.mp3"
@@ -853,7 +845,8 @@
       "example": {
         "hanzi": "我们出去逛逛吧",
         "pinyin": "wǒ men chū qù guàng guàng ba",
-        "katakana": "ウォメンチューチューグアングアンバ"
+        "katakana": "ウォメンチューチューグアングアンバ",
+        "jp": "ちょっと出かけてぶらぶらしよう。"
       },
       "wordClip": "/clips/005-17-w.mp3",
       "exampleClip": "/clips/005-17-e.mp3"
@@ -871,7 +864,8 @@
       "example": {
         "hanzi": "紧赶慢赶终于赶上了",
         "pinyin": "jǐn gǎn màn gǎn zhōng yú gǎn shàng le",
-        "katakana": "ジンガンマンガンジョンユーガンシャンレー"
+        "katakana": "ジンガンマンガンジョンユーガンシャンレー",
+        "jp": "大急ぎで、なんとか間に合った。"
       },
       "wordClip": "/clips/005-18-w.mp3",
       "exampleClip": "/clips/005-18-e.mp3"
@@ -886,13 +880,9 @@
       "pinyin": "tíng",
       "katakana": "ティン",
       "meaning": "停止する、止まる",
-      "example": {
-        "hanzi": "把车停在这离开离开离开家乡已经很久了",
-        "pinyin": "bǎ chē tíng zài zhè lí kāi lí kāi lí kāi jiā xiāng yǐ jīng hěn jiǔ le",
-        "katakana": "バチェーティンザイジェーリーカイリーカイリーカイジアシアンイージンヘンジウレー"
-      },
+      "example": null,
       "wordClip": "/clips/005-19-w.mp3",
-      "exampleClip": "/clips/005-19-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "005-20",
@@ -904,13 +894,9 @@
       "pinyin": "jí hé",
       "katakana": "ジーヘー",
       "meaning": "集合する",
-      "example": {
-        "hanzi": "集合明天六点集合散步傍晚在公园散步旅游",
-        "pinyin": "jí hé míng tiān liù diǎn jí hé sàn bù bàng wǎn zài gōng yuán sàn bù lǚ yóu",
-        "katakana": "ジーヘーミンティエンリウディエンジーヘーサンブーバンワンザイゴンユエンサンブーリューヨウ"
-      },
+      "example": null,
       "wordClip": "/clips/005-20-w.mp3",
-      "exampleClip": "/clips/005-20-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "005-21",
@@ -925,7 +911,8 @@
       "example": {
         "hanzi": "他们全家去国外旅游",
         "pinyin": "tā men quán jiā qù guó wài lǚ yóu",
-        "katakana": "タメンチュエンジアチューグオワイリューヨウ"
+        "katakana": "タメンチュエンジアチューグオワイリューヨウ",
+        "jp": "彼らは家族みんなで海外旅行に行く。"
       },
       "wordClip": "/clips/005-21-w.mp3",
       "exampleClip": "/clips/005-21-e.mp3"
@@ -940,13 +927,9 @@
       "pinyin": "shàng chē",
       "katakana": "シャンチェー",
       "meaning": "乗車する",
-      "example": {
-        "hanzi": "在王府井上车下车请问在哪儿下车",
-        "pinyin": "zài wáng fǔ jǐng shàng chē xià chē qǐng wèn zài nǎ ér xià chē",
-        "katakana": "ザイワンフージンシャンチェーシアチェーチンウェンザイナアルシアチェー"
-      },
+      "example": null,
       "wordClip": "/clips/005-22-w.mp3",
-      "exampleClip": "/clips/005-22-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "005-23",
@@ -959,9 +942,10 @@
       "katakana": "ズオチェー",
       "meaning": "車に乗る、電車に乗る",
       "example": {
-        "hanzi": "坐车一下子就到了骑车",
-        "pinyin": "zuò chē yí xià zǐ jiù dào le qí chē",
-        "katakana": "ズオチェーイーシアズージウダオレーチーチェー"
+        "hanzi": "坐车一下子就到了",
+        "pinyin": "zuò chē yí xià zǐ jiù dào le",
+        "katakana": "ズオチェーイーシアズージウダオレー",
+        "jp": "車に乗ればすぐ着く。"
       },
       "wordClip": "/clips/005-23-w.mp3",
       "exampleClip": "/clips/005-23-e.mp3"
@@ -972,14 +956,15 @@
       "group": "動詞",
       "subgroup": null,
       "source": "3 足の動作・移動",
-      "hanzi": "自天车",
-      "pinyin": "zì tiān chē",
-      "katakana": "ズーティエンチェー",
+      "hanzi": "自行车",
+      "pinyin": "zì xíng chē",
+      "katakana": "ズーシンチェー",
       "meaning": "自天車に乗る",
       "example": {
         "hanzi": "他每天骑车上班",
         "pinyin": "tā měi tiān qí chē shàng bān",
-        "katakana": "タメイティエンチーチェーシャンバン"
+        "katakana": "タメイティエンチーチェーシャンバン",
+        "jp": "彼は毎日自転車で通勤する。"
       },
       "wordClip": "/clips/005-24-w.mp3",
       "exampleClip": "/clips/005-24-e.mp3"
@@ -997,7 +982,8 @@
       "example": {
         "hanzi": "明天一大早出发",
         "pinyin": "míng tiān yí dà zǎo chū fā",
-        "katakana": "ミンティエンイーダザオチューファ"
+        "katakana": "ミンティエンイーダザオチューファ",
+        "jp": "明日、朝早く出発する。"
       },
       "wordClip": "/clips/005-25-w.mp3",
       "exampleClip": "/clips/005-25-e.mp3"
@@ -1015,7 +1001,8 @@
       "example": {
         "hanzi": "顺利到达北京",
         "pinyin": "shùn lì dào dá běi jīng",
-        "katakana": "シュンリーダオダベイジン"
+        "katakana": "シュンリーダオダベイジン",
+        "jp": "無事に北京に到着した。"
       },
       "wordClip": "/clips/005-26-w.mp3",
       "exampleClip": "/clips/005-26-e.mp3"
@@ -1033,7 +1020,8 @@
       "example": {
         "hanzi": "别哭了",
         "pinyin": "bié kū le",
-        "katakana": "ビエクーレー"
+        "katakana": "ビエクーレー",
+        "jp": "泣かないで。"
       },
       "wordClip": "/clips/006-02-w.mp3",
       "exampleClip": "/clips/006-02-e.mp3"
@@ -1048,13 +1036,9 @@
       "pinyin": "xiào",
       "katakana": "シアオ",
       "meaning": "笑う",
-      "example": {
-        "hanzi": "他对我笑了笑微笑他微笑了一下",
-        "pinyin": "tā duì wǒ xiào le xiào wēi xiào tā wēi xiào le yí xià",
-        "katakana": "タドゥエイウォシアオレーシアオウェイシアオタウェイシアオレーイーシア"
-      },
+      "example": null,
       "wordClip": "/clips/006-03-w.mp3",
-      "exampleClip": "/clips/006-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "006-04",
@@ -1069,7 +1053,8 @@
       "example": {
         "hanzi": "我把这件事忘了",
         "pinyin": "wǒ bǎ zhè jiàn shì wàng le",
-        "katakana": "ウォバジェージエンシーワンレー"
+        "katakana": "ウォバジェージエンシーワンレー",
+        "jp": "私はこのことを忘れてしまった。"
       },
       "wordClip": "/clips/006-04-w.mp3",
       "exampleClip": "/clips/006-04-e.mp3"
@@ -1085,9 +1070,10 @@
       "katakana": "ジージュー",
       "meaning": "覚える",
       "example": {
-        "hanzi": "记住放心吧我记住了",
-        "pinyin": "jì zhù fàng xīn ba wǒ jì zhù le",
-        "katakana": "ジージューファンシンバウォジージューレー"
+        "hanzi": "放心吧，我记住了",
+        "pinyin": "fàng xīn ba ， wǒ jì zhù le",
+        "katakana": "ファンシンバウォジージューレー",
+        "jp": "大丈夫、覚えました。"
       },
       "wordClip": "/clips/006-05-w.mp3",
       "exampleClip": "/clips/006-05-e.mp3"
@@ -1105,7 +1091,8 @@
       "example": {
         "hanzi": "你觉得怎么样",
         "pinyin": "nǐ jué de zěn me yàng",
-        "katakana": "ニージュエデーゼンメーヤン"
+        "katakana": "ニージュエデーゼンメーヤン",
+        "jp": "どう思いますか？"
       },
       "wordClip": "/clips/006-06-w.mp3",
       "exampleClip": "/clips/006-06-e.mp3"
@@ -1123,7 +1110,8 @@
       "example": {
         "hanzi": "你喜欢踢足球吗",
         "pinyin": "nǐ xǐ huan tī zú qiú ma",
-        "katakana": "ニーシーフアンティーズーチウマ"
+        "katakana": "ニーシーフアンティーズーチウマ",
+        "jp": "サッカーは好きですか？"
       },
       "wordClip": "/clips/006-07-w.mp3",
       "exampleClip": "/clips/006-07-e.mp3"
@@ -1141,7 +1129,8 @@
       "example": {
         "hanzi": "别担心没事的",
         "pinyin": "bié dān xīn méi shì de",
-        "katakana": "ビエダンシンメイシーデー"
+        "katakana": "ビエダンシンメイシーデー",
+        "jp": "心配しないで、大丈夫だから。"
       },
       "wordClip": "/clips/006-08-w.mp3",
       "exampleClip": "/clips/006-08-e.mp3"
@@ -1156,13 +1145,9 @@
       "pinyin": "fàng xīn",
       "katakana": "ファンシン",
       "meaning": "安心する",
-      "example": {
-        "hanzi": "我有点儿",
-        "pinyin": "wǒ yǒu diǎn er",
-        "katakana": "ウォヨウディエンアル"
-      },
+      "example": null,
       "wordClip": "/clips/006-09-w.mp3",
-      "exampleClip": "/clips/006-09-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "006-10",
@@ -1174,13 +1159,9 @@
       "pinyin": "gǎn dòng",
       "katakana": "ガンドン",
       "meaning": "感动する",
-      "example": {
-        "hanzi": "他的话感谢感谢你的帮助着急焦心配别着急还有时间同意大家同意我的建议吗",
-        "pinyin": "tā de huà gǎn xiè gǎn xiè nǐ de bāng zhù zháo jí jiāo xīn pèi bié zháo jí hái yǒu shí jiān tóng yì dà jiā tóng yì wǒ de jiàn yì ma",
-        "katakana": "タデーフアガンシエガンシエニーデーバンジュージャオジージアオシンペイビエジャオジーハイヨウシージエントンイーダジアトンイーウォデージエンイーマ"
-      },
+      "example": null,
       "wordClip": "/clips/006-10-w.mp3",
-      "exampleClip": "/clips/006-10-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "006-11",
@@ -1195,7 +1176,8 @@
       "example": {
         "hanzi": "他反对这种做法",
         "pinyin": "tā fǎn duì zhè zhǒng zuò fǎ",
-        "katakana": "タファンドゥエイジェージョンズオファ"
+        "katakana": "タファンドゥエイジェージョンズオファ",
+        "jp": "彼はこのやり方に反対している。"
       },
       "wordClip": "/clips/006-11-w.mp3",
       "exampleClip": "/clips/006-11-e.mp3"
@@ -1213,7 +1195,8 @@
       "example": {
         "hanzi": "他拒绝了我的邀请",
         "pinyin": "tā jù jué le wǒ de yāo qǐng",
-        "katakana": "タジュージュエレーウォデーヤオチン"
+        "katakana": "タジュージュエレーウォデーヤオチン",
+        "jp": "彼は私の誘いを断った。"
       },
       "wordClip": "/clips/006-12-w.mp3",
       "exampleClip": "/clips/006-12-e.mp3"
@@ -1231,7 +1214,8 @@
       "example": {
         "hanzi": "他的意思我明白了",
         "pinyin": "tā de yì sī wǒ míng bái le",
-        "katakana": "タデーイースーウォミンバイレー"
+        "katakana": "タデーイースーウォミンバイレー",
+        "jp": "彼の言いたいことが分かった。"
       },
       "wordClip": "/clips/006-13-w.mp3",
       "exampleClip": "/clips/006-13-e.mp3"
@@ -1247,9 +1231,10 @@
       "katakana": "ジーダオ",
       "meaning": "知っている",
       "example": {
-        "hanzi": "他来的是、我知道",
-        "pinyin": "tā lái de shì 、 wǒ zhī dào",
-        "katakana": "タライデーシーウォジーダオ"
+        "hanzi": "他来的事我知道",
+        "pinyin": "tā lái de shì wǒ zhī dào",
+        "katakana": "タライデーシーウォジーダオ",
+        "jp": "彼が来ることは知っている。"
       },
       "wordClip": "/clips/006-14-w.mp3",
       "exampleClip": "/clips/006-14-e.mp3"
@@ -1267,7 +1252,8 @@
       "example": {
         "hanzi": "希望他早日恢复健康",
         "pinyin": "xī wàng tā zǎo rì huī fù jiàn kāng",
-        "katakana": "シーワンタザオリーフエイフージエンカン"
+        "katakana": "シーワンタザオリーフエイフージエンカン",
+        "jp": "彼が早く元気になるよう願っています。"
       },
       "wordClip": "/clips/006-15-w.mp3",
       "exampleClip": "/clips/006-15-e.mp3"
@@ -1285,7 +1271,8 @@
       "example": {
         "hanzi": "他一直在上海生活",
         "pinyin": "tā yì zhí zài shàng hǎi shēng huó",
-        "katakana": "タイージーザイシャンハイシェンフオ"
+        "katakana": "タイージーザイシャンハイシェンフオ",
+        "jp": "彼はずっと上海で暮らしている。"
       },
       "wordClip": "/clips/007-02-w.mp3",
       "exampleClip": "/clips/007-02-e.mp3"
@@ -1303,7 +1290,8 @@
       "example": {
         "hanzi": "你做什么工作?",
         "pinyin": "nǐ zuò shén me gōng zuò ?",
-        "katakana": "ニーズオシェンメーゴンズオ"
+        "katakana": "ニーズオシェンメーゴンズオ",
+        "jp": "どんな仕事をしていますか？"
       },
       "wordClip": "/clips/007-03-w.mp3",
       "exampleClip": "/clips/007-03-e.mp3"
@@ -1321,7 +1309,8 @@
       "example": {
         "hanzi": "他很会做饭",
         "pinyin": "tā hěn huì zuò fàn",
-        "katakana": "タヘンフエイズオファン"
+        "katakana": "タヘンフエイズオファン",
+        "jp": "彼は料理がとても上手だ。"
       },
       "wordClip": "/clips/007-04-w.mp3",
       "exampleClip": "/clips/007-04-e.mp3"
@@ -1339,7 +1328,8 @@
       "example": {
         "hanzi": "每天早起做家务",
         "pinyin": "měi tiān zǎo qǐ zuò jiā wù",
-        "katakana": "メイティエンザオチーズオジアウー"
+        "katakana": "メイティエンザオチーズオジアウー",
+        "jp": "毎日早起きして家事をする。"
       },
       "wordClip": "/clips/007-05-w.mp3",
       "exampleClip": "/clips/007-05-e.mp3"
@@ -1357,7 +1347,8 @@
       "example": {
         "hanzi": "你干什么呢?",
         "pinyin": "nǐ gàn shén me ne ?",
-        "katakana": "ニーガンシェンメーネー"
+        "katakana": "ニーガンシェンメーネー",
+        "jp": "何をしているの？"
       },
       "wordClip": "/clips/007-06-w.mp3",
       "exampleClip": "/clips/007-06-e.mp3"
@@ -1375,7 +1366,8 @@
       "example": {
         "hanzi": "他的邮件收到了",
         "pinyin": "tā de yóu jiàn shōu dào le",
-        "katakana": "タデーヨウジエンショウダオレー"
+        "katakana": "タデーヨウジエンショウダオレー",
+        "jp": "彼のメールを受け取った。"
       },
       "wordClip": "/clips/007-07-w.mp3",
       "exampleClip": "/clips/007-07-e.mp3"
@@ -1393,7 +1385,8 @@
       "example": {
         "hanzi": "今天、接到了回信",
         "pinyin": "jīn tiān 、 jiē dào le huí xìn",
-        "katakana": "ジンティエンジエダオレーフエイシン"
+        "katakana": "ジンティエンジエダオレーフエイシン",
+        "jp": "今日、返信を受け取った。"
       },
       "wordClip": "/clips/007-08-w.mp3",
       "exampleClip": "/clips/007-08-e.mp3"
@@ -1411,7 +1404,8 @@
       "example": {
         "hanzi": "你在找什么呢?",
         "pinyin": "nǐ zài zhǎo shén me ne ?",
-        "katakana": "ニーザイジャオシェンメーネー"
+        "katakana": "ニーザイジャオシェンメーネー",
+        "jp": "何を探しているの？"
       },
       "wordClip": "/clips/007-09-w.mp3",
       "exampleClip": "/clips/007-09-e.mp3"
@@ -1429,7 +1423,8 @@
       "example": {
         "hanzi": "你找到了吗?",
         "pinyin": "nǐ zhǎo dào le ma ?",
-        "katakana": "ニージャオダオレーマ"
+        "katakana": "ニージャオダオレーマ",
+        "jp": "見つかりましたか？"
       },
       "wordClip": "/clips/007-10-w.mp3",
       "exampleClip": "/clips/007-10-e.mp3"
@@ -1447,7 +1442,8 @@
       "example": {
         "hanzi": "全部干完、要一个月",
         "pinyin": "quán bù gān wán 、 yào yí gè yuè",
-        "katakana": "チュエンブーガンワンヤオイーゲーユエ"
+        "katakana": "チュエンブーガンワンヤオイーゲーユエ",
+        "jp": "全部やり終えるには1か月かかる。"
       },
       "wordClip": "/clips/007-11-w.mp3",
       "exampleClip": "/clips/007-11-e.mp3"
@@ -1465,7 +1461,8 @@
       "example": {
         "hanzi": "半夜醒了一次",
         "pinyin": "bàn yè xǐng le yí cì",
-        "katakana": "バンイエシンレーイーツー"
+        "katakana": "バンイエシンレーイーツー",
+        "jp": "夜中に一度目が覚めた。"
       },
       "wordClip": "/clips/007-12-w.mp3",
       "exampleClip": "/clips/007-12-e.mp3"
@@ -1483,7 +1480,8 @@
       "example": {
         "hanzi": "明天我得早起",
         "pinyin": "míng tiān wǒ dé zǎo qǐ",
-        "katakana": "ミンティエンウォデーザオチー"
+        "katakana": "ミンティエンウォデーザオチー",
+        "jp": "明日は早起きしなければならない。"
       },
       "wordClip": "/clips/007-13-w.mp3",
       "exampleClip": "/clips/007-13-e.mp3"
@@ -1498,13 +1496,9 @@
       "pinyin": "qǐ chuáng",
       "katakana": "チーチュアン",
       "meaning": "起床する",
-      "example": {
-        "hanzi": "我早就起床了睡这几天都睡得很晚睡觉你每天几点睡觉?洗用洗衣机洗衣服",
-        "pinyin": "wǒ zǎo jiù qǐ chuáng le shuì zhè jǐ tiān dōu shuì dé hěn wǎn shuì jiào nǐ měi tiān jǐ diǎn shuì jiào ? xǐ yòng xǐ yī jī xǐ yī fu",
-        "katakana": "ウォザオジウチーチュアンレーシュエイジェージーティエンドウシュエイデーヘンワンシュエイジアオニーメイティエンジーディエンシュエイジアオシーヨンシーイージーシーイーフー"
-      },
+      "example": null,
       "wordClip": "/clips/007-14-w.mp3",
-      "exampleClip": "/clips/007-14-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "007-15",
@@ -1519,7 +1513,8 @@
       "example": {
         "hanzi": "起床后先洗脸",
         "pinyin": "qǐ chuáng hòu xiān xǐ liǎn",
-        "katakana": "チーチュアンホウシエンシーリエン"
+        "katakana": "チーチュアンホウシエンシーリエン",
+        "jp": "起きたらまず顔を洗う。"
       },
       "wordClip": "/clips/007-15-w.mp3",
       "exampleClip": "/clips/007-15-e.mp3"
@@ -1537,7 +1532,8 @@
       "example": {
         "hanzi": "他给孩子洗澡",
         "pinyin": "tā gěi hái zi xǐ zǎo",
-        "katakana": "タゲイハイズーシーザオ"
+        "katakana": "タゲイハイズーシーザオ",
+        "jp": "彼は子どもをお風呂に入れる。"
       },
       "wordClip": "/clips/007-16-w.mp3",
       "exampleClip": "/clips/007-16-e.mp3"
@@ -1555,7 +1551,8 @@
       "example": {
         "hanzi": "饭后一定要刷牙",
         "pinyin": "fàn hòu yí dìng yào shuā yá",
-        "katakana": "ファンホウイーディンヤオシュアヤ"
+        "katakana": "ファンホウイーディンヤオシュアヤ",
+        "jp": "食後は必ず歯を磨く。"
       },
       "wordClip": "/clips/007-17-w.mp3",
       "exampleClip": "/clips/007-17-e.mp3"
@@ -1573,7 +1570,8 @@
       "example": {
         "hanzi": "用药漱口",
         "pinyin": "yòng yào shù kǒu",
-        "katakana": "ヨンヤオシューコウ"
+        "katakana": "ヨンヤオシューコウ",
+        "jp": "薬でうがいをする。"
       },
       "wordClip": "/clips/007-18-w.mp3",
       "exampleClip": "/clips/007-18-e.mp3"
@@ -1588,13 +1586,9 @@
       "pinyin": "huà zhuāng",
       "katakana": "フアジュアン",
       "meaning": "化粧をする",
-      "example": {
-        "hanzi": "他正在化妆打扮他打扮得很时髦买我买了一台电脑买东西先去超市买东西",
-        "pinyin": "tā zhèng zài huà zhuāng dǎ bàn tā dǎ bàn dé hěn shí máo mǎi wǒ mǎi le yì tái diàn nǎo mǎi dōng xī xiān qù chāo shì mǎi dōng xī",
-        "katakana": "タジェンザイフアジュアンダバンタダバンデーヘンシーマオマイウォマイレーイータイディエンナオマイドンシーシエンチューチャオシーマイドンシー"
-      },
+      "example": null,
       "wordClip": "/clips/007-19-w.mp3",
-      "exampleClip": "/clips/007-19-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "007-20",
@@ -1609,7 +1603,8 @@
       "example": {
         "hanzi": "孩子们在院子里玩",
         "pinyin": "hái zi men zài yuàn zi lǐ wán",
-        "katakana": "ハイズーメンザイユエンズーリーワン"
+        "katakana": "ハイズーメンザイユエンズーリーワン",
+        "jp": "子どもたちが庭で遊んでいる。"
       },
       "wordClip": "/clips/007-20-w.mp3",
       "exampleClip": "/clips/007-20-e.mp3"
@@ -1641,7 +1636,8 @@
       "example": {
         "hanzi": "请不要使用闪光灯",
         "pinyin": "qǐng bú yào shǐ yòng shǎn guāng dēng",
-        "katakana": "チンブーヤオシーヨンシャングアンデン"
+        "katakana": "チンブーヤオシーヨンシャングアンデン",
+        "jp": "フラッシュを使わないでください。"
       },
       "wordClip": "/clips/007-22-w.mp3",
       "exampleClip": "/clips/007-22-e.mp3"
@@ -1659,7 +1655,8 @@
       "example": {
         "hanzi": "去图书馆还书",
         "pinyin": "qù tú shū guǎn hái shū",
-        "katakana": "チュートゥーシューグアンハイシュー"
+        "katakana": "チュートゥーシューグアンハイシュー",
+        "jp": "図書館へ本を返しに行く。"
       },
       "wordClip": "/clips/007-23-w.mp3",
       "exampleClip": "/clips/007-23-e.mp3"
@@ -1677,7 +1674,8 @@
       "example": {
         "hanzi": "已经还给图书馆了",
         "pinyin": "yǐ jīng hái gěi tú shū guǎn le",
-        "katakana": "イージンハイゲイトゥーシューグアンレー"
+        "katakana": "イージンハイゲイトゥーシューグアンレー",
+        "jp": "もう図書館に返しました。"
       },
       "wordClip": "/clips/007-24-w.mp3",
       "exampleClip": "/clips/007-24-e.mp3"
@@ -1695,7 +1693,8 @@
       "example": {
         "hanzi": "我借了一万日元",
         "pinyin": "wǒ jiè le yí wàn rì yuán",
-        "katakana": "ウォジエレーイーワンリーユエン"
+        "katakana": "ウォジエレーイーワンリーユエン",
+        "jp": "私は1万円借りた。"
       },
       "wordClip": "/clips/007-25-w.mp3",
       "exampleClip": "/clips/007-25-e.mp3"
@@ -1713,7 +1712,8 @@
       "example": {
         "hanzi": "他借给我一万日元",
         "pinyin": "tā jiè gěi wǒ yí wàn rì yuán",
-        "katakana": "タジエゲイウォイーワンリーユエン"
+        "katakana": "タジエゲイウォイーワンリーユエン",
+        "jp": "彼は私に1万円貸してくれた。"
       },
       "wordClip": "/clips/007-26-w.mp3",
       "exampleClip": "/clips/007-26-e.mp3"
@@ -1728,13 +1728,9 @@
       "pinyin": "xiū xi",
       "katakana": "シウシー",
       "meaning": "休憩する、休む",
-      "example": {
-        "hanzi": "先休息一会儿吧打承打扫扫除把房间打扫了一下收拾",
-        "pinyin": "xiān xiū xi yí huì er ba dǎ chéng dǎ sǎo sǎo chú bǎ fáng jiān dǎ sǎo le yí xià shōu shí",
-        "katakana": "シエンシウシーイーフエイアルバダチェンダサオサオチューバファンジエンダサオレーイーシアショウシー"
-      },
+      "example": null,
       "wordClip": "/clips/007-27-w.mp3",
-      "exampleClip": "/clips/007-27-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "007-28",
@@ -1746,13 +1742,9 @@
       "pinyin": "piàn fù",
       "katakana": "ピエンフー",
       "meaning": "を借りる",
-      "example": {
-        "hanzi": "行李收拾好了吗",
-        "pinyin": "xíng li shōu shí hǎo le ma",
-        "katakana": "シンリーショウシーハオレーマ"
-      },
+      "example": null,
       "wordClip": "/clips/007-28-w.mp3",
-      "exampleClip": "/clips/007-28-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "007-29",
@@ -1767,7 +1759,8 @@
       "example": {
         "hanzi": "今天把资料整理了",
         "pinyin": "jīn tiān bǎ zī liào zhěng lǐ le",
-        "katakana": "ジンティエンバズーリアオジェンリーレー"
+        "katakana": "ジンティエンバズーリアオジェンリーレー",
+        "jp": "今日、資料を整理した。"
       },
       "wordClip": "/clips/007-29-w.mp3",
       "exampleClip": "/clips/007-29-e.mp3"
@@ -1785,7 +1778,8 @@
       "example": {
         "hanzi": "我们打算搬家",
         "pinyin": "wǒ men dǎ suàn bān jiā",
-        "katakana": "ウォメンダスアンバンジア"
+        "katakana": "ウォメンダスアンバンジア",
+        "jp": "私たちは引っ越すつもりだ。"
       },
       "wordClip": "/clips/007-30-w.mp3",
       "exampleClip": "/clips/007-30-e.mp3"
@@ -1803,7 +1797,8 @@
       "example": {
         "hanzi": "票已经预定好了",
         "pinyin": "piào yǐ jīng yù dìng hǎo le",
-        "katakana": "ピアオイージンユーディンハオレー"
+        "katakana": "ピアオイージンユーディンハオレー",
+        "jp": "チケットはもう予約してある。"
       },
       "wordClip": "/clips/007-31-w.mp3",
       "exampleClip": "/clips/007-31-e.mp3"
@@ -1821,7 +1816,8 @@
       "example": {
         "hanzi": "可以刷卡吗",
         "pinyin": "kě yǐ shuā kǎ ma",
-        "katakana": "ケーイーシュアカマ"
+        "katakana": "ケーイーシュアカマ",
+        "jp": "カードで払えますか？"
       },
       "wordClip": "/clips/007-32-w.mp3",
       "exampleClip": "/clips/007-32-e.mp3"
@@ -1839,7 +1835,8 @@
       "example": {
         "hanzi": "穿了一件厚毛衣",
         "pinyin": "chuān le yí jiàn hòu máo yī",
-        "katakana": "チュアンレーイージエンホウマオイー"
+        "katakana": "チュアンレーイージエンホウマオイー",
+        "jp": "厚いセーターを着た。"
       },
       "wordClip": "/clips/008-02-w.mp3",
       "exampleClip": "/clips/008-02-e.mp3"
@@ -1857,7 +1854,8 @@
       "example": {
         "hanzi": "把大衣脱了吧",
         "pinyin": "bǎ dà yī tuō le ba",
-        "katakana": "バダイートゥオレーバ"
+        "katakana": "バダイートゥオレーバ",
+        "jp": "コートを脱いだら。"
       },
       "wordClip": "/clips/008-03-w.mp3",
       "exampleClip": "/clips/008-03-e.mp3"
@@ -1875,7 +1873,8 @@
       "example": {
         "hanzi": "上小学时就戴眼镜了",
         "pinyin": "shàng xiǎo xué shí jiù dài yǎn jìng le",
-        "katakana": "シャンシアオシュエシージウダイイエンジンレー"
+        "katakana": "シャンシアオシュエシージウダイイエンジンレー",
+        "jp": "小学生の時から眼鏡をかけている。"
       },
       "wordClip": "/clips/008-04-w.mp3",
       "exampleClip": "/clips/008-04-e.mp3"
@@ -1893,7 +1892,8 @@
       "example": {
         "hanzi": "我想吃饺子",
         "pinyin": "wǒ xiǎng chī jiǎo zǐ",
-        "katakana": "ウォシアンチージアオズー"
+        "katakana": "ウォシアンチージアオズー",
+        "jp": "餃子が食べたい。"
       },
       "wordClip": "/clips/008-05-w.mp3",
       "exampleClip": "/clips/008-05-e.mp3"
@@ -1911,7 +1911,8 @@
       "example": {
         "hanzi": "吃饭了吗",
         "pinyin": "chī fàn le ma",
-        "katakana": "チーファンレーマ"
+        "katakana": "チーファンレーマ",
+        "jp": "ご飯食べた？"
       },
       "wordClip": "/clips/008-06-w.mp3",
       "exampleClip": "/clips/008-06-e.mp3"
@@ -1926,13 +1927,9 @@
       "pinyin": "cháng",
       "katakana": "チャン",
       "meaning": "味見する",
-      "example": {
-        "hanzi": "你尝尝咸蛋如何喝饮你想喝什么",
-        "pinyin": "nǐ cháng cháng xián dàn rú hé hē yǐn nǐ xiǎng hē shén me",
-        "katakana": "ニーチャンチャンシエンダンルーヘーヘーインニーシアンヘーシェンメー"
-      },
+      "example": null,
       "wordClip": "/clips/008-07-w.mp3",
-      "exampleClip": "/clips/008-07-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "008-08",
@@ -1947,7 +1944,8 @@
       "example": {
         "hanzi": "一定要减肥",
         "pinyin": "yí dìng yào jiǎn féi",
-        "katakana": "イーディンヤオジエンフェイ"
+        "katakana": "イーディンヤオジエンフェイ",
+        "jp": "絶対にダイエットしなきゃ。"
       },
       "wordClip": "/clips/008-08-w.mp3",
       "exampleClip": "/clips/008-08-e.mp3"
@@ -1962,13 +1960,9 @@
       "pinyin": "zhù",
       "katakana": "ジュー",
       "meaning": "住む、泊まる",
-      "example": {
-        "hanzi": "你住了几年了?住在你住在哪儿?",
-        "pinyin": "nǐ zhù le jǐ nián le ? zhù zài nǐ zhù zài nǎ ér ?",
-        "katakana": "ニージューレージーニエンレージューザイニージューザイナアル"
-      },
+      "example": null,
       "wordClip": "/clips/008-09-w.mp3",
-      "exampleClip": "/clips/008-09-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "009-02",
@@ -1983,7 +1977,8 @@
       "example": {
         "hanzi": "我姓李、你呢?",
         "pinyin": "wǒ xìng lǐ 、 nǐ ne ?",
-        "katakana": "ウォシンリーニーネー"
+        "katakana": "ウォシンリーニーネー",
+        "jp": "私は李といいます。あなたは？"
       },
       "wordClip": "/clips/009-02-w.mp3",
       "exampleClip": "/clips/009-02-e.mp3"
@@ -2001,7 +1996,8 @@
       "example": {
         "hanzi": "他叫什么名字?",
         "pinyin": "tā jiào shén me míng zì ?",
-        "katakana": "タジアオシェンメーミンズー"
+        "katakana": "タジアオシェンメーミンズー",
+        "jp": "彼の名前は何といいますか？"
       },
       "wordClip": "/clips/009-03-w.mp3",
       "exampleClip": "/clips/009-03-e.mp3"
@@ -2019,7 +2015,8 @@
       "example": {
         "hanzi": "我在车站等你",
         "pinyin": "wǒ zài chē zhàn děng nǐ",
-        "katakana": "ウォザイチェージャンデンニー"
+        "katakana": "ウォザイチェージャンデンニー",
+        "jp": "私は駅であなたを待っています。"
       },
       "wordClip": "/clips/009-04-w.mp3",
       "exampleClip": "/clips/009-04-e.mp3"
@@ -2037,7 +2034,8 @@
       "example": {
         "hanzi": "参加朋友的婚礼",
         "pinyin": "cān jiā péng yǒu de hūn lǐ",
-        "katakana": "ツァンジアペンヨウデーフンリー"
+        "katakana": "ツァンジアペンヨウデーフンリー",
+        "jp": "友人の結婚式に出席する。"
       },
       "wordClip": "/clips/009-05-w.mp3",
       "exampleClip": "/clips/009-05-e.mp3"
@@ -2055,7 +2053,8 @@
       "example": {
         "hanzi": "我认识他",
         "pinyin": "wǒ rèn shi tā",
-        "katakana": "ウォレンシータ"
+        "katakana": "ウォレンシータ",
+        "jp": "私は彼を知っています。"
       },
       "wordClip": "/clips/009-06-w.mp3",
       "exampleClip": "/clips/009-06-e.mp3"
@@ -2073,7 +2072,8 @@
       "example": {
         "hanzi": "今天碰见了老同学",
         "pinyin": "jīn tiān pèng jiàn le lǎo tóng xué",
-        "katakana": "ジンティエンペンジエンレーラオトンシュエ"
+        "katakana": "ジンティエンペンジエンレーラオトンシュエ",
+        "jp": "今日、昔の同級生に偶然会った。"
       },
       "wordClip": "/clips/009-07-w.mp3",
       "exampleClip": "/clips/009-07-e.mp3"
@@ -2091,7 +2091,8 @@
       "example": {
         "hanzi": "我来给你介绍一下",
         "pinyin": "wǒ lái gěi nǐ jiè shào yí xià",
-        "katakana": "ウォライゲイニージエシャオイーシア"
+        "katakana": "ウォライゲイニージエシャオイーシア",
+        "jp": "私が紹介しましょう。"
       },
       "wordClip": "/clips/009-08-w.mp3",
       "exampleClip": "/clips/009-08-e.mp3"
@@ -2109,7 +2110,8 @@
       "example": {
         "hanzi": "今天我请客",
         "pinyin": "jīn tiān wǒ qǐng kè",
-        "katakana": "ジンティエンウォチンケー"
+        "katakana": "ジンティエンウォチンケー",
+        "jp": "今日は私がおごります。"
       },
       "wordClip": "/clips/009-09-w.mp3",
       "exampleClip": "/clips/009-09-e.mp3"
@@ -2127,7 +2129,8 @@
       "example": {
         "hanzi": "我送他生日礼物",
         "pinyin": "wǒ sòng tā shēng rì lǐ wù",
-        "katakana": "ウォソンタシェンリーリーウー"
+        "katakana": "ウォソンタシェンリーリーウー",
+        "jp": "私は彼に誕生日プレゼントを贈る。"
       },
       "wordClip": "/clips/009-10-w.mp3",
       "exampleClip": "/clips/009-10-e.mp3"
@@ -2143,9 +2146,10 @@
       "katakana": "ソンゲイ",
       "meaning": "に送る",
       "example": {
-        "hanzi": "送礼物春节时大家互相送礼",
-        "pinyin": "sòng lǐ wù chūn jié shí dà jiā hù xiāng sòng lǐ",
-        "katakana": "ソンリーウーチュンジエシーダジアフーシアンソンリー"
+        "hanzi": "春节时大家互相送礼",
+        "pinyin": "chūn jié shí dà jiā hù xiāng sòng lǐ",
+        "katakana": "チュンジエシーダジアフーシアンソンリー",
+        "jp": "旧正月にはみんなで贈り物をし合う。"
       },
       "wordClip": "/clips/009-11-w.mp3",
       "exampleClip": "/clips/009-11-e.mp3"
@@ -2160,13 +2164,9 @@
       "pinyin": "bāng zhù",
       "katakana": "バンジュー",
       "meaning": "面倒を見る",
-      "example": {
-        "hanzi": "请大家关照一下",
-        "pinyin": "qǐng dà jiā guān zhào yí xià",
-        "katakana": "チンダジアグアンジャオイーシア"
-      },
+      "example": null,
       "wordClip": "/clips/009-12-w.mp3",
-      "exampleClip": "/clips/009-12-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "009-13",
@@ -2181,7 +2181,8 @@
       "example": {
         "hanzi": "我随时欢迎你",
         "pinyin": "wǒ suí shí huān yíng nǐ",
-        "katakana": "ウォスエイシーフアンインニー"
+        "katakana": "ウォスエイシーフアンインニー",
+        "jp": "いつでも歓迎します。"
       },
       "wordClip": "/clips/009-13-w.mp3",
       "exampleClip": "/clips/009-13-e.mp3"
@@ -2197,9 +2198,10 @@
       "katakana": "カンワン",
       "meaning": "尋ねる、会いに行く",
       "example": {
-        "hanzi": "来他经常来看望我",
-        "pinyin": "lái tā jīng cháng lái kàn wàng wǒ",
-        "katakana": "ライタジンチャンライカンワンウォ"
+        "hanzi": "他经常来看望我",
+        "pinyin": "tā jīng cháng lái kàn wàng wǒ",
+        "katakana": "タジンチャンライカンワンウォ",
+        "jp": "彼はよく私を訪ねて来る。"
       },
       "wordClip": "/clips/009-14-w.mp3",
       "exampleClip": "/clips/009-14-e.mp3"
@@ -2217,7 +2219,8 @@
       "example": {
         "hanzi": "一个单词、抄写三遍",
         "pinyin": "yí gè dān cí 、 chāo xiě sān biàn",
-        "katakana": "イーゲーダンツーチャオシエサンビエン"
+        "katakana": "イーゲーダンツーチャオシエサンビエン",
+        "jp": "単語を一つ、3回書き写す。"
       },
       "wordClip": "/clips/010-02-w.mp3",
       "exampleClip": "/clips/010-02-e.mp3"
@@ -2235,7 +2238,8 @@
       "example": {
         "hanzi": "这个字、怎么念",
         "pinyin": "zhè ge zì 、 zěn me niàn",
-        "katakana": "ジェーゲーズーゼンメーニエン"
+        "katakana": "ジェーゲーズーゼンメーニエン",
+        "jp": "この字はどう読みますか？"
       },
       "wordClip": "/clips/010-03-w.mp3",
       "exampleClip": "/clips/010-03-e.mp3"
@@ -2253,7 +2257,8 @@
       "example": {
         "hanzi": "我在大学、学过汉语",
         "pinyin": "wǒ zài dà xué 、 xué guò hàn yǔ",
-        "katakana": "ウォザイダシュエシュエグオハンユー"
+        "katakana": "ウォザイダシュエシュエグオハンユー",
+        "jp": "私は大学で中国語を学んだことがある。"
       },
       "wordClip": "/clips/010-04-w.mp3",
       "exampleClip": "/clips/010-04-e.mp3"
@@ -2271,7 +2276,8 @@
       "example": {
         "hanzi": "学习外国的先进技术",
         "pinyin": "xué xí wài guó de xiān jìn jì shù",
-        "katakana": "シュエシーワイグオデーシエンジンジーシュー"
+        "katakana": "シュエシーワイグオデーシエンジンジーシュー",
+        "jp": "外国の進んだ技術を学ぶ。"
       },
       "wordClip": "/clips/010-05-w.mp3",
       "exampleClip": "/clips/010-05-e.mp3"
@@ -2289,7 +2295,8 @@
       "example": {
         "hanzi": "你教我好吗",
         "pinyin": "nǐ jiào wǒ hǎo ma",
-        "katakana": "ニージアオウォハオマ"
+        "katakana": "ニージアオウォハオマ",
+        "jp": "私に教えてくれませんか？"
       },
       "wordClip": "/clips/010-06-w.mp3",
       "exampleClip": "/clips/010-06-e.mp3"
@@ -2307,7 +2314,8 @@
       "example": {
         "hanzi": "你几点上学",
         "pinyin": "nǐ jǐ diǎn shàng xué",
-        "katakana": "ニージーディエンシャンシュエ"
+        "katakana": "ニージーディエンシャンシュエ",
+        "jp": "何時に学校へ行きますか？"
       },
       "wordClip": "/clips/010-07-w.mp3",
       "exampleClip": "/clips/010-07-e.mp3"
@@ -2325,7 +2333,8 @@
       "example": {
         "hanzi": "学生们下学回家了",
         "pinyin": "xué shēng men xià xué huí jiā le",
-        "katakana": "シュエシェンメンシアシュエフエイジアレー"
+        "katakana": "シュエシェンメンシアシュエフエイジアレー",
+        "jp": "生徒たちは下校して家に帰った。"
       },
       "wordClip": "/clips/010-08-w.mp3",
       "exampleClip": "/clips/010-08-e.mp3"
@@ -2343,7 +2352,8 @@
       "example": {
         "hanzi": "他去美国留学了",
         "pinyin": "tā qù měi guó liú xué le",
-        "katakana": "タチューメイグオリウシュエレー"
+        "katakana": "タチューメイグオリウシュエレー",
+        "jp": "彼はアメリカへ留学した。"
       },
       "wordClip": "/clips/010-09-w.mp3",
       "exampleClip": "/clips/010-09-e.mp3"
@@ -2361,7 +2371,8 @@
       "example": {
         "hanzi": "公司派我去进修",
         "pinyin": "gōng sī pài wǒ qù jìn xiū",
-        "katakana": "ゴンスーパイウォチュージンシウ"
+        "katakana": "ゴンスーパイウォチュージンシウ",
+        "jp": "会社が私を研修に行かせた。"
       },
       "wordClip": "/clips/010-10-w.mp3",
       "exampleClip": "/clips/010-10-e.mp3"
@@ -2379,7 +2390,8 @@
       "example": {
         "hanzi": "下星期考试",
         "pinyin": "xià xīng qī kǎo shì",
-        "katakana": "シアシンチーカオシー"
+        "katakana": "シアシンチーカオシー",
+        "jp": "来週試験がある。"
       },
       "wordClip": "/clips/010-11-w.mp3",
       "exampleClip": "/clips/010-11-e.mp3"
@@ -2397,7 +2409,8 @@
       "example": {
         "hanzi": "他在银行工作",
         "pinyin": "tā zài yín háng gōng zuò",
-        "katakana": "タザイインハンゴンズオ"
+        "katakana": "タザイインハンゴンズオ",
+        "jp": "彼は銀行で働いている。"
       },
       "wordClip": "/clips/010-12-w.mp3",
       "exampleClip": "/clips/010-12-e.mp3"
@@ -2415,7 +2428,8 @@
       "example": {
         "hanzi": "明天开会讨论吧",
         "pinyin": "míng tiān kāi huì tǎo lùn ba",
-        "katakana": "ミンティエンカイフエイタオルンバ"
+        "katakana": "ミンティエンカイフエイタオルンバ",
+        "jp": "明日、会議で話し合いましょう。"
       },
       "wordClip": "/clips/010-13-w.mp3",
       "exampleClip": "/clips/010-13-e.mp3"
@@ -2433,7 +2447,8 @@
       "example": {
         "hanzi": "大家一起商量解决",
         "pinyin": "dà jiā yì qǐ shāng liáng jiě jué",
-        "katakana": "ダジアイーチーシャンリアンジエジュエ"
+        "katakana": "ダジアイーチーシャンリアンジエジュエ",
+        "jp": "みんなで相談して解決する。"
       },
       "wordClip": "/clips/010-14-w.mp3",
       "exampleClip": "/clips/010-14-e.mp3"
@@ -2451,7 +2466,8 @@
       "example": {
         "hanzi": "他负责销售",
         "pinyin": "tā fù zé xiāo shòu",
-        "katakana": "タフーゼーシアオショウ"
+        "katakana": "タフーゼーシアオショウ",
+        "jp": "彼は販売を担当している。"
       },
       "wordClip": "/clips/010-15-w.mp3",
       "exampleClip": "/clips/010-15-e.mp3"
@@ -2469,7 +2485,8 @@
       "example": {
         "hanzi": "他经常去日本出差",
         "pinyin": "tā jīng cháng qù rì běn chū chāi",
-        "katakana": "タジンチャンチューリーベンチューチャイ"
+        "katakana": "タジンチャンチューリーベンチューチャイ",
+        "jp": "彼はよく日本へ出張する。"
       },
       "wordClip": "/clips/010-16-w.mp3",
       "exampleClip": "/clips/010-16-e.mp3"
@@ -2487,7 +2504,8 @@
       "example": {
         "hanzi": "我坐地铁上班",
         "pinyin": "wǒ zuò dì tiě shàng bān",
-        "katakana": "ウォズオディーティエシャンバン"
+        "katakana": "ウォズオディーティエシャンバン",
+        "jp": "私は地下鉄で通勤する。"
       },
       "wordClip": "/clips/010-17-w.mp3",
       "exampleClip": "/clips/010-17-e.mp3"
@@ -2505,7 +2523,8 @@
       "example": {
         "hanzi": "每天六点下班",
         "pinyin": "měi tiān liù diǎn xià bān",
-        "katakana": "メイティエンリウディエンシアバン"
+        "katakana": "メイティエンリウディエンシアバン",
+        "jp": "毎日6時に退勤する。"
       },
       "wordClip": "/clips/010-18-w.mp3",
       "exampleClip": "/clips/010-18-e.mp3"
@@ -2523,7 +2542,8 @@
       "example": {
         "hanzi": "偶尔会加班",
         "pinyin": "ǒu ěr huì jiā bān",
-        "katakana": "オウアルフエイジアバン"
+        "katakana": "オウアルフエイジアバン",
+        "jp": "たまに残業する。"
       },
       "wordClip": "/clips/010-19-w.mp3",
       "exampleClip": "/clips/010-19-e.mp3"
@@ -2541,7 +2561,8 @@
       "example": {
         "hanzi": "我们来参观新工厂",
         "pinyin": "wǒ men lái cān guān xīn gōng chǎng",
-        "katakana": "ウォメンライツァングアンシンゴンチャン"
+        "katakana": "ウォメンライツァングアンシンゴンチャン",
+        "jp": "私たちは新しい工場を見学に来た。"
       },
       "wordClip": "/clips/010-20-w.mp3",
       "exampleClip": "/clips/010-20-e.mp3"
@@ -2557,9 +2578,10 @@
       "katakana": "チーダオ",
       "meaning": "遅刻する、遅れる",
       "example": {
-        "hanzi": "今天迟到了一刻中",
+        "hanzi": "今天迟到了一刻钟",
         "pinyin": "jīn tiān chí dào le yí kè zhōng",
-        "katakana": "ジンティエンチーダオレーイーケージョン"
+        "katakana": "ジンティエンチーダオレーイーケージョン",
+        "jp": "今日は15分遅刻した。"
       },
       "wordClip": "/clips/010-21-w.mp3",
       "exampleClip": "/clips/010-21-e.mp3"
@@ -2577,7 +2599,8 @@
       "example": {
         "hanzi": "有事的话可以请假",
         "pinyin": "yǒu shì de huà kě yǐ qǐng jià",
-        "katakana": "ヨウシーデーフアケーイーチンジア"
+        "katakana": "ヨウシーデーフアケーイーチンジア",
+        "jp": "用事があれば休みを取ってもいい。"
       },
       "wordClip": "/clips/010-22-w.mp3",
       "exampleClip": "/clips/010-22-e.mp3"
@@ -2592,13 +2615,9 @@
       "pinyin": "fàng jià",
       "katakana": "ファンジア",
       "meaning": "休みになる",
-      "example": {
-        "hanzi": "下星期开始放假请不吝点赞订阅转发打赏支持明镜与点点栏目",
-        "pinyin": "xià xīng qī kāi shǐ fàng jià qǐng bú lìn diǎn zàn dìng yuè zhuǎn fā dǎ shǎng zhī chí míng jìng yǔ diǎn diǎn lán mù",
-        "katakana": "シアシンチーカイシーファンジアチンブーリンディエンザンディンユエジュアンファダシャンジーチーミンジンユーディエンディエンランムー"
-      },
+      "example": null,
       "wordClip": "/clips/010-23-w.mp3",
-      "exampleClip": "/clips/010-23-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "011-02",
@@ -2613,7 +2632,8 @@
       "example": {
         "hanzi": "四川发生了大地震",
         "pinyin": "sì chuān fā shēng le dà dì zhèn",
-        "katakana": "スーチュアンファシェンレーダディージェン"
+        "katakana": "スーチュアンファシェンレーダディージェン",
+        "jp": "四川で大地震が起きた。"
       },
       "wordClip": "/clips/011-02-w.mp3",
       "exampleClip": "/clips/011-02-e.mp3"
@@ -2631,7 +2651,8 @@
       "example": {
         "hanzi": "一个月都没下雨了",
         "pinyin": "yí gè yuè dōu méi xià yǔ le",
-        "katakana": "イーゲーユエドウメイシアユーレー"
+        "katakana": "イーゲーユエドウメイシアユーレー",
+        "jp": "1か月も雨が降っていない。"
       },
       "wordClip": "/clips/011-03-w.mp3",
       "exampleClip": "/clips/011-03-e.mp3"
@@ -2649,7 +2670,8 @@
       "example": {
         "hanzi": "快要下雪了",
         "pinyin": "kuài yào xià xuě le",
-        "katakana": "クアイヤオシアシュエレー"
+        "katakana": "クアイヤオシアシュエレー",
+        "jp": "もうすぐ雪が降りそうだ。"
       },
       "wordClip": "/clips/011-04-w.mp3",
       "exampleClip": "/clips/011-04-e.mp3"
@@ -2667,7 +2689,8 @@
       "example": {
         "hanzi": "今天不刮风",
         "pinyin": "jīn tiān bù guā fēng",
-        "katakana": "ジンティエンブーグアフェン"
+        "katakana": "ジンティエンブーグアフェン",
+        "jp": "今日は風が吹かない。"
       },
       "wordClip": "/clips/011-05-w.mp3",
       "exampleClip": "/clips/011-05-e.mp3"
@@ -2685,7 +2708,8 @@
       "example": {
         "hanzi": "雷了快进屋吧",
         "pinyin": "léi le kuài jìn wū ba",
-        "katakana": "レイレークアイジンウーバ"
+        "katakana": "レイレークアイジンウーバ",
+        "jp": "雷が鳴った、早く部屋に入ろう。"
       },
       "wordClip": "/clips/011-06-w.mp3",
       "exampleClip": "/clips/011-06-e.mp3"
@@ -2703,7 +2727,8 @@
       "example": {
         "hanzi": "今天下冰雹了",
         "pinyin": "jīn tiān xià bīng báo le",
-        "katakana": "ジンティエンシアビンバオレー"
+        "katakana": "ジンティエンシアビンバオレー",
+        "jp": "今日はひょうが降った。"
       },
       "wordClip": "/clips/011-07-w.mp3",
       "exampleClip": "/clips/011-07-e.mp3"
@@ -2721,7 +2746,8 @@
       "example": {
         "hanzi": "你是不是生病了",
         "pinyin": "nǐ shì bu shì shēng bìng le",
-        "katakana": "ニーシーブーシーシェンビンレー"
+        "katakana": "ニーシーブーシーシェンビンレー",
+        "jp": "病気になったんじゃない？"
       },
       "wordClip": "/clips/012-02-w.mp3",
       "exampleClip": "/clips/012-02-e.mp3"
@@ -2753,7 +2779,8 @@
       "example": {
         "hanzi": "得住院治疗",
         "pinyin": "dé zhù yuàn zhì liáo",
-        "katakana": "デージューユエンジーリアオ"
+        "katakana": "デージューユエンジーリアオ",
+        "jp": "入院して治療しなければならない。"
       },
       "wordClip": "/clips/012-05-w.mp3",
       "exampleClip": "/clips/012-05-e.mp3"
@@ -2771,7 +2798,8 @@
       "example": {
         "hanzi": "我一大早就去挂号",
         "pinyin": "wǒ yí dà zǎo jiù qù guà hào",
-        "katakana": "ウォイーダザオジウチューグアハオ"
+        "katakana": "ウォイーダザオジウチューグアハオ",
+        "jp": "私は朝早く受付（診察の予約）に行った。"
       },
       "wordClip": "/clips/012-06-w.mp3",
       "exampleClip": "/clips/012-06-e.mp3"
@@ -2789,7 +2817,8 @@
       "example": {
         "hanzi": "他经常感冒",
         "pinyin": "tā jīng cháng gǎn mào",
-        "katakana": "タジンチャンガンマオ"
+        "katakana": "タジンチャンガンマオ",
+        "jp": "彼はよく風邪をひく。"
       },
       "wordClip": "/clips/012-07-w.mp3",
       "exampleClip": "/clips/012-07-e.mp3"
@@ -2807,7 +2836,8 @@
       "example": {
         "hanzi": "我好像发烧了",
         "pinyin": "wǒ hǎo xiàng fā shāo le",
-        "katakana": "ウォハオシアンファシャオレー"
+        "katakana": "ウォハオシアンファシャオレー",
+        "jp": "私は熱があるみたいだ。"
       },
       "wordClip": "/clips/012-08-w.mp3",
       "exampleClip": "/clips/012-08-e.mp3"
@@ -2825,7 +2855,8 @@
       "example": {
         "hanzi": "咳嗽得很厉害",
         "pinyin": "ké sou dé hěn lì hài",
-        "katakana": "ケーソウデーヘンリーハイ"
+        "katakana": "ケーソウデーヘンリーハイ",
+        "jp": "咳がひどい。"
       },
       "wordClip": "/clips/012-09-w.mp3",
       "exampleClip": "/clips/012-09-e.mp3"
@@ -2836,14 +2867,15 @@
       "group": "動詞",
       "subgroup": null,
       "source": "10 病気・治療",
-      "hanzi": "流鼻液",
-      "pinyin": "liú bí yè",
-      "katakana": "リウビーイエ",
+      "hanzi": "流鼻涕",
+      "pinyin": "liú bí tì",
+      "katakana": "リウビーティー",
       "meaning": "鼻水が出る",
       "example": {
-        "hanzi": "这个季节经常流鼻液",
-        "pinyin": "zhè ge jì jié jīng cháng liú bí yè",
-        "katakana": "ジェーゲージージエジンチャンリウビーイエ"
+        "hanzi": "这个季节经常流鼻涕",
+        "pinyin": "zhè ge jì jié jīng cháng liú bí tì",
+        "katakana": "ジェーゲージージエジンチャンリウビーティー",
+        "jp": "この季節はよく鼻水が出る。"
       },
       "wordClip": "/clips/012-10-w.mp3",
       "exampleClip": "/clips/012-10-e.mp3"
@@ -2861,7 +2893,8 @@
       "example": {
         "hanzi": "一定要按时吃药",
         "pinyin": "yí dìng yào àn shí chī yào",
-        "katakana": "イーディンヤオアンシーチーヤオ"
+        "katakana": "イーディンヤオアンシーチーヤオ",
+        "jp": "必ず時間どおりに薬を飲む。"
       },
       "wordClip": "/clips/012-11-w.mp3",
       "exampleClip": "/clips/012-11-e.mp3"
@@ -2879,7 +2912,8 @@
       "example": {
         "hanzi": "大夫要打针吗",
         "pinyin": "dài fu yào dǎ zhēn ma",
-        "katakana": "ダイフーヤオダジェンマ"
+        "katakana": "ダイフーヤオダジェンマ",
+        "jp": "先生、注射をしますか？"
       },
       "wordClip": "/clips/012-12-w.mp3",
       "exampleClip": "/clips/012-12-e.mp3"
@@ -2897,7 +2931,8 @@
       "example": {
         "hanzi": "每天在医院打点滴",
         "pinyin": "měi tiān zài yī yuàn dǎ diǎn dī",
-        "katakana": "メイティエンザイイーユエンダディエンディー"
+        "katakana": "メイティエンザイイーユエンダディエンディー",
+        "jp": "毎日病院で点滴を受ける。"
       },
       "wordClip": "/clips/012-13-w.mp3",
       "exampleClip": "/clips/012-13-e.mp3"
@@ -2915,7 +2950,8 @@
       "example": {
         "hanzi": "医生说不用动手术",
         "pinyin": "yī shēng shuō bú yòng dòng shǒu shù",
-        "katakana": "イーシェンシュオブーヨンドンショウシュー"
+        "katakana": "イーシェンシュオブーヨンドンショウシュー",
+        "jp": "医者は手術は必要ないと言った。"
       },
       "wordClip": "/clips/012-14-w.mp3",
       "exampleClip": "/clips/012-14-e.mp3"
@@ -2933,7 +2969,8 @@
       "example": {
         "hanzi": "医生说必须住院",
         "pinyin": "yī shēng shuō bì xū zhù yuàn",
-        "katakana": "イーシェンシュオビーシュージューユエン"
+        "katakana": "イーシェンシュオビーシュージューユエン",
+        "jp": "医者は入院しなければならないと言った。"
       },
       "wordClip": "/clips/012-15-w.mp3",
       "exampleClip": "/clips/012-15-e.mp3"
@@ -2951,7 +2988,8 @@
       "example": {
         "hanzi": "过几天就可以出院了",
         "pinyin": "guò jǐ tiān jiù kě yǐ chū yuàn le",
-        "katakana": "グオジーティエンジウケーイーチューユエンレー"
+        "katakana": "グオジーティエンジウケーイーチューユエンレー",
+        "jp": "数日すれば退院できる。"
       },
       "wordClip": "/clips/012-16-w.mp3",
       "exampleClip": "/clips/012-16-e.mp3"
@@ -2969,7 +3007,8 @@
       "example": {
         "hanzi": "这个庭院很大",
         "pinyin": "zhè ge tíng yuàn hěn dà",
-        "katakana": "ジェーゲーティンユエンヘンダ"
+        "katakana": "ジェーゲーティンユエンヘンダ",
+        "jp": "この庭はとても広い。"
       },
       "wordClip": "/clips/014-01-w.mp3",
       "exampleClip": "/clips/014-01-e.mp3"
@@ -2987,7 +3026,8 @@
       "example": {
         "hanzi": "衣服有点小",
         "pinyin": "yī fu yǒu diǎn xiǎo",
-        "katakana": "イーフーヨウディエンシアオ"
+        "katakana": "イーフーヨウディエンシアオ",
+        "jp": "服が少し小さい。"
       },
       "wordClip": "/clips/014-02-w.mp3",
       "exampleClip": "/clips/014-02-e.mp3"
@@ -3005,7 +3045,8 @@
       "example": {
         "hanzi": "来的人越来越多",
         "pinyin": "lái de rén yuè lái yuè duō",
-        "katakana": "ライデーレンユエライユエドゥオ"
+        "katakana": "ライデーレンユエライユエドゥオ",
+        "jp": "来る人がますます増えている。"
       },
       "wordClip": "/clips/014-03-w.mp3",
       "exampleClip": "/clips/014-03-e.mp3"
@@ -3023,7 +3064,8 @@
       "example": {
         "hanzi": "种类很少",
         "pinyin": "zhǒng lèi hěn shǎo",
-        "katakana": "ジョンレイヘンシャオ"
+        "katakana": "ジョンレイヘンシャオ",
+        "jp": "種類が少ない。"
       },
       "wordClip": "/clips/014-04-w.mp3",
       "exampleClip": "/clips/014-04-e.mp3"
@@ -3038,13 +3080,9 @@
       "pinyin": "cháng",
       "katakana": "チャン",
       "meaning": "長い",
-      "example": {
-        "hanzi": "她的头发很长短这条裙子太短了轻这台电脑电脑非常轻重我的行李不太重高这座楼真高低这里的地势很低粗太粗腹这棵树又粗又高细细一根又细又长的线请不吝点赞订阅转发打赏支持明镜与点点栏目",
-        "pinyin": "tā de tóu fa hěn cháng duǎn zhè tiáo qún zǐ tài duǎn le qīng zhè tái diàn nǎo diàn nǎo fēi cháng qīng zhòng wǒ de xíng li bú tài zhòng gāo zhè zuò lóu zhēn gāo dī zhè lǐ de dì shì hěn dī cū tài cū fù zhè kē shù yòu cū yòu gāo xì xì yì gēn yòu xì yòu cháng de xiàn qǐng bú lìn diǎn zàn dìng yuè zhuǎn fā dǎ shǎng zhī chí míng jìng yǔ diǎn diǎn lán mù",
-        "katakana": "タデートウファヘンチャンドゥアンジェーティアオチュンズータイドゥアンレーチンジェータイディエンナオディエンナオフェイチャンチンジョンウォデーシンリーブータイジョンガオジェーズオロウジェンガオディージェーリーデーディーシーヘンディーツータイツーフージェーケーシューヨウツーヨウガオシーシーイーゲンヨウシーヨウチャンデーシエンチンブーリンディエンザンディンユエジュアンファダシャンジーチーミンジンユーディエンディエンランムー"
-      },
+      "example": null,
       "wordClip": "/clips/014-05-w.mp3",
-      "exampleClip": "/clips/014-05-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "015-01",
@@ -3059,7 +3097,8 @@
       "example": {
         "hanzi": "这个电脑很好",
         "pinyin": "zhè ge diàn nǎo hěn hǎo",
-        "katakana": "ジェーゲーディエンナオヘンハオ"
+        "katakana": "ジェーゲーディエンナオヘンハオ",
+        "jp": "このパソコンはとてもいい。"
       },
       "wordClip": "/clips/015-01-w.mp3",
       "exampleClip": "/clips/015-01-e.mp3"
@@ -3077,7 +3116,8 @@
       "example": {
         "hanzi": "服务态度非常坏",
         "pinyin": "fú wù tài dù fēi cháng huài",
-        "katakana": "フーウータイドゥーフェイチャンフアイ"
+        "katakana": "フーウータイドゥーフェイチャンフアイ",
+        "jp": "接客態度がとても悪い。"
       },
       "wordClip": "/clips/015-02-w.mp3",
       "exampleClip": "/clips/015-02-e.mp3"
@@ -3095,7 +3135,8 @@
       "example": {
         "hanzi": "这儿的东西特别贵",
         "pinyin": "zhè ér de dōng xī tè bié guì",
-        "katakana": "ジェーアルデードンシーテービエグエイ"
+        "katakana": "ジェーアルデードンシーテービエグエイ",
+        "jp": "ここの物はとりわけ高い。"
       },
       "wordClip": "/clips/015-03-w.mp3",
       "exampleClip": "/clips/015-03-e.mp3"
@@ -3113,7 +3154,8 @@
       "example": {
         "hanzi": "所有的商品都很便宜",
         "pinyin": "suǒ yǒu de shāng pǐn dōu hěn pián yi",
-        "katakana": "スオヨウデーシャンピンドウヘンピエンイー"
+        "katakana": "スオヨウデーシャンピンドウヘンピエンイー",
+        "jp": "すべての商品がとても安い。"
       },
       "wordClip": "/clips/015-04-w.mp3",
       "exampleClip": "/clips/015-04-e.mp3"
@@ -3131,7 +3173,8 @@
       "example": {
         "hanzi": "这本小说很有意思",
         "pinyin": "zhè běn xiǎo shuō hěn yǒu yì sī",
-        "katakana": "ジェーベンシアオシュオヘンヨウイースー"
+        "katakana": "ジェーベンシアオシュオヘンヨウイースー",
+        "jp": "この小説はとても面白い。"
       },
       "wordClip": "/clips/015-05-w.mp3",
       "exampleClip": "/clips/015-05-e.mp3"
@@ -3149,7 +3192,8 @@
       "example": {
         "hanzi": "这个游戏好玩吗",
         "pinyin": "zhè ge yóu xì hǎo wán ma",
-        "katakana": "ジェーゲーヨウシーハオワンマ"
+        "katakana": "ジェーゲーヨウシーハオワンマ",
+        "jp": "このゲームは面白い？"
       },
       "wordClip": "/clips/015-06-w.mp3",
       "exampleClip": "/clips/015-06-e.mp3"
@@ -3167,7 +3211,8 @@
       "example": {
         "hanzi": "我每天起得很早",
         "pinyin": "wǒ měi tiān qǐ dé hěn zǎo",
-        "katakana": "ウォメイティエンチーデーヘンザオ"
+        "katakana": "ウォメイティエンチーデーヘンザオ",
+        "jp": "私は毎日とても早く起きる。"
       },
       "wordClip": "/clips/015-07-w.mp3",
       "exampleClip": "/clips/015-07-e.mp3"
@@ -3182,13 +3227,9 @@
       "pinyin": "wǎn",
       "katakana": "ワン",
       "meaning": "時間が遅い",
-      "example": {
-        "hanzi": "今天回来的很晚干干干燥衣服已经干了湿激烈湿烈全身都淋湿了简单简単操作方法很简单",
-        "pinyin": "jīn tiān huí lái de hěn wǎn gān gān gān zào yī fu yǐ jīng gān le shī jī liè shī liè quán shēn dōu lín shī le jiǎn dān jiǎn dān cāo zuò fāng fǎ hěn jiǎn dān",
-        "katakana": "ジンティエンフエイライデーヘンワンガンガンガンザオイーフーイージンガンレーシージーリエシーリエチュエンシェンドウリンシーレージエンダンジエンダンツァオズオファンファヘンジエンダン"
-      },
+      "example": null,
       "wordClip": "/clips/015-08-w.mp3",
-      "exampleClip": "/clips/015-08-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "015-09",
@@ -3203,7 +3244,8 @@
       "example": {
         "hanzi": "情况极为复杂",
         "pinyin": "qíng kuàng jí wéi fù zá",
-        "katakana": "チンクアンジーウェイフーザ"
+        "katakana": "チンクアンジーウェイフーザ",
+        "jp": "状況は極めて複雑だ。"
       },
       "wordClip": "/clips/015-09-w.mp3",
       "exampleClip": "/clips/015-09-e.mp3"
@@ -3221,7 +3263,8 @@
       "example": {
         "hanzi": "你觉得汉语难吗?",
         "pinyin": "nǐ jué de hàn yǔ nán ma ?",
-        "katakana": "ニージュエデーハンユーナンマ"
+        "katakana": "ニージュエデーハンユーナンマ",
+        "jp": "中国語は難しいと思いますか？"
       },
       "wordClip": "/clips/015-10-w.mp3",
       "exampleClip": "/clips/015-10-e.mp3"
@@ -3239,7 +3282,8 @@
       "example": {
         "hanzi": "汉语的语法比较容易",
         "pinyin": "hàn yǔ de yǔ fǎ bǐ jiào róng yì",
-        "katakana": "ハンユーデーユーファビージアオロンイー"
+        "katakana": "ハンユーデーユーファビージアオロンイー",
+        "jp": "中国語の文法は比較的やさしい。"
       },
       "wordClip": "/clips/015-11-w.mp3",
       "exampleClip": "/clips/015-11-e.mp3"
@@ -3257,7 +3301,8 @@
       "example": {
         "hanzi": "你说得很对",
         "pinyin": "nǐ shuō dé hěn duì",
-        "katakana": "ニーシュオデーヘンドゥエイ"
+        "katakana": "ニーシュオデーヘンドゥエイ",
+        "jp": "あなたの言うとおりです。"
       },
       "wordClip": "/clips/015-12-w.mp3",
       "exampleClip": "/clips/015-12-e.mp3"
@@ -3275,7 +3320,8 @@
       "example": {
         "hanzi": "处理办法非常正确",
         "pinyin": "chǔ lǐ bàn fǎ fēi cháng zhèng què",
-        "katakana": "チューリーバンファフェイチャンジェンチュエ"
+        "katakana": "チューリーバンファフェイチャンジェンチュエ",
+        "jp": "対処の仕方はとても正しい。"
       },
       "wordClip": "/clips/015-13-w.mp3",
       "exampleClip": "/clips/015-13-e.mp3"
@@ -3293,7 +3339,8 @@
       "example": {
         "hanzi": "这是错误的结论",
         "pinyin": "zhè shì cuò wù de jié lùn",
-        "katakana": "ジェーシーツオウーデージエルン"
+        "katakana": "ジェーシーツオウーデージエルン",
+        "jp": "これは誤った結論だ。"
       },
       "wordClip": "/clips/015-14-w.mp3",
       "exampleClip": "/clips/015-14-e.mp3"
@@ -3311,7 +3358,8 @@
       "example": {
         "hanzi": "他办事非常快",
         "pinyin": "tā bàn shì fēi cháng kuài",
-        "katakana": "タバンシーフェイチャンクアイ"
+        "katakana": "タバンシーフェイチャンクアイ",
+        "jp": "彼は仕事がとても速い。"
       },
       "wordClip": "/clips/015-15-w.mp3",
       "exampleClip": "/clips/015-15-e.mp3"
@@ -3329,7 +3377,8 @@
       "example": {
         "hanzi": "慢一点走",
         "pinyin": "màn yì diǎn zǒu",
-        "katakana": "マンイーディエンゾウ"
+        "katakana": "マンイーディエンゾウ",
+        "jp": "少しゆっくり歩いて。"
       },
       "wordClip": "/clips/015-16-w.mp3",
       "exampleClip": "/clips/015-16-e.mp3"
@@ -3347,7 +3396,8 @@
       "example": {
         "hanzi": "日本的街道非常干净",
         "pinyin": "rì běn de jiē dào fēi cháng gān jìng",
-        "katakana": "リーベンデージエダオフェイチャンガンジン"
+        "katakana": "リーベンデージエダオフェイチャンガンジン",
+        "jp": "日本の街はとてもきれいだ。"
       },
       "wordClip": "/clips/015-17-w.mp3",
       "exampleClip": "/clips/015-17-e.mp3"
@@ -3365,7 +3415,8 @@
       "example": {
         "hanzi": "春节的庙会太热闹了",
         "pinyin": "chūn jié de miào huì tài rè nào le",
-        "katakana": "チュンジエデーミアオフエイタイレーナオレー"
+        "katakana": "チュンジエデーミアオフエイタイレーナオレー",
+        "jp": "旧正月の縁日はとてもにぎやかだ。"
       },
       "wordClip": "/clips/015-18-w.mp3",
       "exampleClip": "/clips/015-18-e.mp3"
@@ -3383,7 +3434,8 @@
       "example": {
         "hanzi": "他的英语非常流利",
         "pinyin": "tā de yīng yǔ fēi cháng liú lì",
-        "katakana": "タデーインユーフェイチャンリウリー"
+        "katakana": "タデーインユーフェイチャンリウリー",
+        "jp": "彼の英語はとても流暢だ。"
       },
       "wordClip": "/clips/015-19-w.mp3",
       "exampleClip": "/clips/015-19-e.mp3"
@@ -3401,7 +3453,8 @@
       "example": {
         "hanzi": "今天的比赛太精彩了",
         "pinyin": "jīn tiān de bǐ sài tài jīng cǎi le",
-        "katakana": "ジンティエンデービーサイタイジンツァイレー"
+        "katakana": "ジンティエンデービーサイタイジンツァイレー",
+        "jp": "今日の試合は本当に見事だった。"
       },
       "wordClip": "/clips/015-20-w.mp3",
       "exampleClip": "/clips/015-20-e.mp3"
@@ -3419,7 +3472,8 @@
       "example": {
         "hanzi": "你是不是瘦了",
         "pinyin": "nǐ shì bu shì shòu le",
-        "katakana": "ニーシーブーシーショウレー"
+        "katakana": "ニーシーブーシーショウレー",
+        "jp": "やせたんじゃない？"
       },
       "wordClip": "/clips/016-01-w.mp3",
       "exampleClip": "/clips/016-01-e.mp3"
@@ -3437,7 +3491,8 @@
       "example": {
         "hanzi": "他很胖",
         "pinyin": "tā hěn pàng",
-        "katakana": "タヘンパン"
+        "katakana": "タヘンパン",
+        "jp": "彼は太っている。"
       },
       "wordClip": "/clips/016-02-w.mp3",
       "exampleClip": "/clips/016-02-e.mp3"
@@ -3455,7 +3510,8 @@
       "example": {
         "hanzi": "他个子很高",
         "pinyin": "tā gè zi hěn gāo",
-        "katakana": "タゲーズーヘンガオ"
+        "katakana": "タゲーズーヘンガオ",
+        "jp": "彼は背が高い。"
       },
       "wordClip": "/clips/016-03-w.mp3",
       "exampleClip": "/clips/016-03-e.mp3"
@@ -3470,13 +3526,9 @@
       "pinyin": "ǎi",
       "katakana": "アイ",
       "meaning": "身長が低い",
-      "example": {
-        "hanzi": "他不高不矮、正合适忙这几天都很忙饿我快饿死了",
-        "pinyin": "tā bù gāo bù ǎi 、 zhèng hé shì máng zhè jǐ tiān dōu hěn máng è wǒ kuài è sǐ le",
-        "katakana": "タブーガオブーアイジェンヘーシーマンジェージーティエンドウヘンマンエーウォクアイエースーレー"
-      },
+      "example": null,
       "wordClip": "/clips/016-04-w.mp3",
-      "exampleClip": "/clips/016-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "016-05",
@@ -3491,7 +3543,8 @@
       "example": {
         "hanzi": "渴了、请随便喝",
         "pinyin": "kě le 、 qǐng suí biàn hē",
-        "katakana": "ケーレーチンスエイビエンヘー"
+        "katakana": "ケーレーチンスエイビエンヘー",
+        "jp": "のどが渇いたら、遠慮なく飲んでください。"
       },
       "wordClip": "/clips/016-05-w.mp3",
       "exampleClip": "/clips/016-05-e.mp3"
@@ -3509,7 +3562,8 @@
       "example": {
         "hanzi": "你一点都没老",
         "pinyin": "nǐ yì diǎn dōu méi lǎo",
-        "katakana": "ニーイーディエンドウメイラオ"
+        "katakana": "ニーイーディエンドウメイラオ",
+        "jp": "あなたは少しも老けていない。"
       },
       "wordClip": "/clips/016-06-w.mp3",
       "exampleClip": "/clips/016-06-e.mp3"
@@ -3527,7 +3581,8 @@
       "example": {
         "hanzi": "他看上去、很年轻",
         "pinyin": "tā kàn shàng qù 、 hěn nián qīng",
-        "katakana": "タカンシャンチューヘンニエンチン"
+        "katakana": "タカンシャンチューヘンニエンチン",
+        "jp": "彼は見た目がとても若い。"
       },
       "wordClip": "/clips/016-07-w.mp3",
       "exampleClip": "/clips/016-07-e.mp3"
@@ -3545,7 +3600,8 @@
       "example": {
         "hanzi": "这个样子很好看",
         "pinyin": "zhè ge yàng zi hěn hǎo kàn",
-        "katakana": "ジェーゲーヤンズーヘンハオカン"
+        "katakana": "ジェーゲーヤンズーヘンハオカン",
+        "jp": "このデザインはとてもきれいだ。"
       },
       "wordClip": "/clips/016-08-w.mp3",
       "exampleClip": "/clips/016-08-e.mp3"
@@ -3563,7 +3619,8 @@
       "example": {
         "hanzi": "他这身打扮真难看",
         "pinyin": "tā zhè shēn dǎ bàn zhēn nán kàn",
-        "katakana": "タジェーシェンダバンジェンナンカン"
+        "katakana": "タジェーシェンダバンジェンナンカン",
+        "jp": "彼のこの格好は本当にみっともない。"
       },
       "wordClip": "/clips/016-09-w.mp3",
       "exampleClip": "/clips/016-09-e.mp3"
@@ -3581,7 +3638,8 @@
       "example": {
         "hanzi": "他长得很漂亮",
         "pinyin": "tā cháng dé hěn piào liang",
-        "katakana": "タチャンデーヘンピアオリアン"
+        "katakana": "タチャンデーヘンピアオリアン",
+        "jp": "彼女はとても美しい。"
       },
       "wordClip": "/clips/016-10-w.mp3",
       "exampleClip": "/clips/016-10-e.mp3"
@@ -3599,7 +3657,8 @@
       "example": {
         "hanzi": "熊猫真可爱",
         "pinyin": "xióng māo zhēn kě ài",
-        "katakana": "シオンマオジェンケーアイ"
+        "katakana": "シオンマオジェンケーアイ",
+        "jp": "パンダは本当にかわいい。"
       },
       "wordClip": "/clips/016-11-w.mp3",
       "exampleClip": "/clips/016-11-e.mp3"
@@ -3617,7 +3676,8 @@
       "example": {
         "hanzi": "他一直都这么苗条",
         "pinyin": "tā yì zhí dōu zhè me miáo tiáo",
-        "katakana": "タイージードウジェーメーミアオティアオ"
+        "katakana": "タイージードウジェーメーミアオティアオ",
+        "jp": "彼女はずっとこんなにスリムだ。"
       },
       "wordClip": "/clips/016-12-w.mp3",
       "exampleClip": "/clips/016-12-e.mp3"
@@ -3635,7 +3695,8 @@
       "example": {
         "hanzi": "长得很丑",
         "pinyin": "cháng dé hěn chǒu",
-        "katakana": "チャンデーヘンチョウ"
+        "katakana": "チャンデーヘンチョウ",
+        "jp": "見た目がとても醜い。"
       },
       "wordClip": "/clips/016-13-w.mp3",
       "exampleClip": "/clips/016-13-e.mp3"
@@ -3653,7 +3714,8 @@
       "example": {
         "hanzi": "他聪明能干",
         "pinyin": "tā cōng ming néng gàn",
-        "katakana": "タツォンミンネンガン"
+        "katakana": "タツォンミンネンガン",
+        "jp": "彼は賢くて有能だ。"
       },
       "wordClip": "/clips/017-01-w.mp3",
       "exampleClip": "/clips/017-01-e.mp3"
@@ -3671,7 +3733,8 @@
       "example": {
         "hanzi": "他脑筋很笨",
         "pinyin": "tā nǎo jīn hěn bèn",
-        "katakana": "タナオジンヘンベン"
+        "katakana": "タナオジンヘンベン",
+        "jp": "彼は頭が鈍い。"
       },
       "wordClip": "/clips/017-02-w.mp3",
       "exampleClip": "/clips/017-02-e.mp3"
@@ -3689,7 +3752,8 @@
       "example": {
         "hanzi": "工作态度非常认真",
         "pinyin": "gōng zuò tài dù fēi cháng rèn zhēn",
-        "katakana": "ゴンズオタイドゥーフェイチャンレンジェン"
+        "katakana": "ゴンズオタイドゥーフェイチャンレンジェン",
+        "jp": "仕事の態度がとてもまじめだ。"
       },
       "wordClip": "/clips/017-03-w.mp3",
       "exampleClip": "/clips/017-03-e.mp3"
@@ -3707,7 +3771,8 @@
       "example": {
         "hanzi": "他学习非常努力",
         "pinyin": "tā xué xí fēi cháng nǔ lì",
-        "katakana": "タシュエシーフェイチャンヌーリー"
+        "katakana": "タシュエシーフェイチャンヌーリー",
+        "jp": "彼はとても一生懸命勉強する。"
       },
       "wordClip": "/clips/017-04-w.mp3",
       "exampleClip": "/clips/017-04-e.mp3"
@@ -3725,7 +3790,8 @@
       "example": {
         "hanzi": "他是一个老实人",
         "pinyin": "tā shì yí gè lǎo shí rén",
-        "katakana": "タシーイーゲーラオシーレン"
+        "katakana": "タシーイーゲーラオシーレン",
+        "jp": "彼は正直な人だ。"
       },
       "wordClip": "/clips/017-05-w.mp3",
       "exampleClip": "/clips/017-05-e.mp3"
@@ -3743,7 +3809,8 @@
       "example": {
         "hanzi": "你太谦虚了",
         "pinyin": "nǐ tài qiān xū le",
-        "katakana": "ニータイチエンシューレー"
+        "katakana": "ニータイチエンシューレー",
+        "jp": "あなたは謙虚すぎます。"
       },
       "wordClip": "/clips/017-06-w.mp3",
       "exampleClip": "/clips/017-06-e.mp3"
@@ -3761,7 +3828,8 @@
       "example": {
         "hanzi": "他比任何人都勤快",
         "pinyin": "tā bǐ rèn hé rén dōu qín kuài",
-        "katakana": "タビーレンヘーレンドウチンクアイ"
+        "katakana": "タビーレンヘーレンドウチンクアイ",
+        "jp": "彼は誰よりもよく働く。"
       },
       "wordClip": "/clips/017-07-w.mp3",
       "exampleClip": "/clips/017-07-e.mp3"
@@ -3779,7 +3847,8 @@
       "example": {
         "hanzi": "这个人很懒",
         "pinyin": "zhè ge rén hěn lǎn",
-        "katakana": "ジェーゲーレンヘンラン"
+        "katakana": "ジェーゲーレンヘンラン",
+        "jp": "この人はとても怠け者だ。"
       },
       "wordClip": "/clips/017-08-w.mp3",
       "exampleClip": "/clips/017-08-e.mp3"
@@ -3797,7 +3866,8 @@
       "example": {
         "hanzi": "我今天太高兴了",
         "pinyin": "wǒ jīn tiān tài gāo xìng le",
-        "katakana": "ウォジンティエンタイガオシンレー"
+        "katakana": "ウォジンティエンタイガオシンレー",
+        "jp": "私は今日とてもうれしい。"
       },
       "wordClip": "/clips/018-01-w.mp3",
       "exampleClip": "/clips/018-01-e.mp3"
@@ -3815,7 +3885,8 @@
       "example": {
         "hanzi": "祝你旅途愉快",
         "pinyin": "zhù nǐ lǚ tú yú kuài",
-        "katakana": "ジューニーリュートゥーユークアイ"
+        "katakana": "ジューニーリュートゥーユークアイ",
+        "jp": "楽しいご旅行を。"
       },
       "wordClip": "/clips/018-02-w.mp3",
       "exampleClip": "/clips/018-02-e.mp3"
@@ -3833,7 +3904,8 @@
       "example": {
         "hanzi": "祝你新年快乐",
         "pinyin": "zhù nǐ xīn nián kuài lè",
-        "katakana": "ジューニーシンニエンクアイレー"
+        "katakana": "ジューニーシンニエンクアイレー",
+        "jp": "新年おめでとうございます。"
       },
       "wordClip": "/clips/018-03-w.mp3",
       "exampleClip": "/clips/018-03-e.mp3"
@@ -3851,7 +3923,8 @@
       "example": {
         "hanzi": "他们玩得很开心",
         "pinyin": "tā men wán dé hěn kāi xīn",
-        "katakana": "タメンワンデーヘンカイシン"
+        "katakana": "タメンワンデーヘンカイシン",
+        "jp": "彼らはとても楽しく遊んだ。"
       },
       "wordClip": "/clips/018-04-w.mp3",
       "exampleClip": "/clips/018-04-e.mp3"
@@ -3869,7 +3942,8 @@
       "example": {
         "hanzi": "老两口生活得很幸福",
         "pinyin": "lǎo liǎng kǒu shēng huó dé hěn xìng fú",
-        "katakana": "ラオリアンコウシェンフオデーヘンシンフー"
+        "katakana": "ラオリアンコウシェンフオデーヘンシンフー",
+        "jp": "老夫婦は幸せに暮らしている。"
       },
       "wordClip": "/clips/018-05-w.mp3",
       "exampleClip": "/clips/018-05-e.mp3"
@@ -3884,13 +3958,9 @@
       "pinyin": "nán guò",
       "katakana": "ナングオ",
       "meaning": "苦しい、悲しい",
-      "example": {
-        "hanzi": "这件事让我很难过冷静寂静他人很寂寞",
-        "pinyin": "zhè jiàn shì ràng wǒ hěn nán guò lěng jìng jì jìng tā rén hěn jì mò",
-        "katakana": "ジェージエンシーランウォヘンナングオレンジンジージンタレンヘンジーモ"
-      },
+      "example": null,
       "wordClip": "/clips/018-06-w.mp3",
-      "exampleClip": "/clips/018-06-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "018-07",
@@ -3905,7 +3975,8 @@
       "example": {
         "hanzi": "他很激动",
         "pinyin": "tā hěn jī dòng",
-        "katakana": "タヘンジードン"
+        "katakana": "タヘンジードン",
+        "jp": "彼はとても興奮している。"
       },
       "wordClip": "/clips/018-07-w.mp3",
       "exampleClip": "/clips/018-07-e.mp3"
@@ -3920,13 +3991,9 @@
       "pinyin": "bào qiàn",
       "katakana": "バオチエン",
       "meaning": "申し訳ない、すまなく思う",
-      "example": {
-        "hanzi": "我来晚了、非常抱歉请不吝点赞订阅转发打赏支持明镜与点点栏目",
-        "pinyin": "wǒ lái wǎn le 、 fēi cháng bào qiàn qǐng bú lìn diǎn zàn dìng yuè zhuǎn fā dǎ shǎng zhī chí míng jìng yǔ diǎn diǎn lán mù",
-        "katakana": "ウォライワンレーフェイチャンバオチエンチンブーリンディエンザンディンユエジュアンファダシャンジーチーミンジンユーディエンディエンランムー"
-      },
+      "example": null,
       "wordClip": "/clips/018-08-w.mp3",
-      "exampleClip": "/clips/018-08-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "019-02",
@@ -3938,13 +4005,9 @@
       "pinyin": "tián",
       "katakana": "ティエン",
       "meaning": "甘い",
-      "example": {
-        "hanzi": "这个蛋糕太甜了苦这个药苦不苦啊",
-        "pinyin": "zhè ge dàn gāo tài tián le kǔ zhè ge yào kǔ bu kǔ a",
-        "katakana": "ジェーゲーダンガオタイティエンレークージェーゲーヤオクーブークーア"
-      },
+      "example": null,
       "wordClip": "/clips/019-02-w.mp3",
-      "exampleClip": "/clips/019-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "019-03",
@@ -3959,7 +4022,8 @@
       "example": {
         "hanzi": "四川菜特别辣",
         "pinyin": "sì chuān cài tè bié là",
-        "katakana": "スーチュアンツァイテービエラ"
+        "katakana": "スーチュアンツァイテービエラ",
+        "jp": "四川料理はとりわけ辛い。"
       },
       "wordClip": "/clips/019-03-w.mp3",
       "exampleClip": "/clips/019-03-e.mp3"
@@ -3977,7 +4041,8 @@
       "example": {
         "hanzi": "咸一点不要紧",
         "pinyin": "xián yì diǎn bú yào jǐn",
-        "katakana": "シエンイーディエンブーヤオジン"
+        "katakana": "シエンイーディエンブーヤオジン",
+        "jp": "少し塩辛くても構わない。"
       },
       "wordClip": "/clips/019-04-w.mp3",
       "exampleClip": "/clips/019-04-e.mp3"
@@ -3995,7 +4060,8 @@
       "example": {
         "hanzi": "趁热吃吧",
         "pinyin": "chèn rè chī ba",
-        "katakana": "チェンレーチーバ"
+        "katakana": "チェンレーチーバ",
+        "jp": "熱いうちに食べて。"
       },
       "wordClip": "/clips/019-05-w.mp3",
       "exampleClip": "/clips/019-05-e.mp3"
@@ -4013,7 +4079,8 @@
       "example": {
         "hanzi": "饭都凉了",
         "pinyin": "fàn dōu liáng le",
-        "katakana": "ファンドウリアンレー"
+        "katakana": "ファンドウリアンレー",
+        "jp": "ご飯がすっかり冷めてしまった。"
       },
       "wordClip": "/clips/019-06-w.mp3",
       "exampleClip": "/clips/019-06-e.mp3"
@@ -4031,7 +4098,8 @@
       "example": {
         "hanzi": "刚做好还有点烫",
         "pinyin": "gāng zuò hǎo hái yǒu diǎn tàng",
-        "katakana": "ガンズオハオハイヨウディエンタン"
+        "katakana": "ガンズオハオハイヨウディエンタン",
+        "jp": "作りたてでまだ少し熱い。"
       },
       "wordClip": "/clips/019-07-w.mp3",
       "exampleClip": "/clips/019-07-e.mp3"
@@ -4049,7 +4117,8 @@
       "example": {
         "hanzi": "今天的饺子真好吃",
         "pinyin": "jīn tiān de jiǎo zǐ zhēn hǎo chī",
-        "katakana": "ジンティエンデージアオズージェンハオチー"
+        "katakana": "ジンティエンデージアオズージェンハオチー",
+        "jp": "今日の餃子は本当においしい。"
       },
       "wordClip": "/clips/019-08-w.mp3",
       "exampleClip": "/clips/019-08-e.mp3"
@@ -4064,13 +4133,9 @@
       "pinyin": "hǎo hē",
       "katakana": "ハオヘー",
       "meaning": "飲み物が美味しい、这家的咖啡很美味しい",
-      "example": {
-        "hanzi": "难吃",
-        "pinyin": "nán chī",
-        "katakana": "ナンチー"
-      },
+      "example": null,
       "wordClip": "/clips/019-09-w.mp3",
-      "exampleClip": "/clips/019-09-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "019-10",
@@ -4078,14 +4143,15 @@
       "group": "形容詞",
       "subgroup": null,
       "source": "6 食を形容する",
-      "hanzi": "吃",
-      "pinyin": "chī",
-      "katakana": "チー",
+      "hanzi": "难吃",
+      "pinyin": "nán chī",
+      "katakana": "ナンチー",
       "meaning": "食べ物が美味しい",
       "example": {
         "hanzi": "今天的菜很难吃",
         "pinyin": "jīn tiān de cài hěn nán chī",
-        "katakana": "ジンティエンデーツァイヘンナンチー"
+        "katakana": "ジンティエンデーツァイヘンナンチー",
+        "jp": "今日の料理はまずい。"
       },
       "wordClip": "/clips/019-10-w.mp3",
       "exampleClip": "/clips/019-10-e.mp3"
@@ -4103,7 +4169,8 @@
       "example": {
         "hanzi": "这个中药真难喝",
         "pinyin": "zhè ge zhōng yào zhēn nán hē",
-        "katakana": "ジェーゲージョンヤオジェンナンヘー"
+        "katakana": "ジェーゲージョンヤオジェンナンヘー",
+        "jp": "この漢方薬は本当に飲みにくい。"
       },
       "wordClip": "/clips/019-11-w.mp3",
       "exampleClip": "/clips/019-11-e.mp3"
@@ -4118,13 +4185,9 @@
       "pinyin": "xīn xiān",
       "katakana": "シンシエン",
       "meaning": "新鲜である",
-      "example": {
-        "hanzi": "蔬菜又新鲜又便宜明镜需要您的支持欢迎订阅明镜",
-        "pinyin": "shū cài yòu xīn xiān yòu pián yi míng jìng xū yào nín de zhī chí huān yíng dìng yuè míng jìng",
-        "katakana": "シューツァイヨウシンシエンヨウピエンイーミンジンシューヤオニンデージーチーフアンインディンユエミンジン"
-      },
+      "example": null,
       "wordClip": "/clips/019-12-w.mp3",
-      "exampleClip": "/clips/019-12-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "020-01",
@@ -4139,7 +4202,8 @@
       "example": {
         "hanzi": "天气越来越冷了",
         "pinyin": "tiān qì yuè lái yuè lěng le",
-        "katakana": "ティエンチーユエライユエレンレー"
+        "katakana": "ティエンチーユエライユエレンレー",
+        "jp": "だんだん寒くなってきた。"
       },
       "wordClip": "/clips/020-01-w.mp3",
       "exampleClip": "/clips/020-01-e.mp3"
@@ -4157,7 +4221,8 @@
       "example": {
         "hanzi": "好容易凉快一点了",
         "pinyin": "hǎo róng yì liáng kuai yì diǎn le",
-        "katakana": "ハオロンイーリアンクアイイーディエンレー"
+        "katakana": "ハオロンイーリアンクアイイーディエンレー",
+        "jp": "やっと少し涼しくなった。"
       },
       "wordClip": "/clips/020-03-w.mp3",
       "exampleClip": "/clips/020-03-e.mp3"
@@ -4175,7 +4240,8 @@
       "example": {
         "hanzi": "出太阳时很暖和",
         "pinyin": "chū tài yáng shí hěn nuǎn huo",
-        "katakana": "チュータイヤンシーヘンヌアンフオ"
+        "katakana": "チュータイヤンシーヘンヌアンフオ",
+        "jp": "日が出ると暖かい。"
       },
       "wordClip": "/clips/020-04-w.mp3",
       "exampleClip": "/clips/020-04-e.mp3"
@@ -4193,7 +4259,8 @@
       "example": {
         "hanzi": "梅雨季节非常闷热",
         "pinyin": "méi yǔ jì jié fēi cháng mēn rè",
-        "katakana": "メイユージージエフェイチャンメンレー"
+        "katakana": "メイユージージエフェイチャンメンレー",
+        "jp": "梅雨の時期はとても蒸し暑い。"
       },
       "wordClip": "/clips/020-05-w.mp3",
       "exampleClip": "/clips/020-05-e.mp3"
@@ -4211,7 +4278,8 @@
       "example": {
         "hanzi": "北方的气候比较干燥",
         "pinyin": "běi fāng de qì hòu bǐ jiào gān zào",
-        "katakana": "ベイファンデーチーホウビージアオガンザオ"
+        "katakana": "ベイファンデーチーホウビージアオガンザオ",
+        "jp": "北方の気候は比較的乾燥している。"
       },
       "wordClip": "/clips/020-06-w.mp3",
       "exampleClip": "/clips/020-06-e.mp3"
@@ -4227,9 +4295,10 @@
       "katakana": "チャオシー",
       "meaning": "じめじめしている、湿っぽい",
       "example": {
-        "hanzi": "雨缶亭地上很潮湿",
-        "pinyin": "yǔ fǒu tíng dì shàng hěn cháo shī",
-        "katakana": "ユーフォウティンディーシャンヘンチャオシー"
+        "hanzi": "地上很潮湿",
+        "pinyin": "dì shàng hěn cháo shī",
+        "katakana": "ディーシャンヘンチャオシー",
+        "jp": "地面がじめじめしている。"
       },
       "wordClip": "/clips/020-07-w.mp3",
       "exampleClip": "/clips/020-07-e.mp3"
@@ -4244,13 +4313,9 @@
       "pinyin": "jìn",
       "katakana": "ジン",
       "meaning": "近い",
-      "example": {
-        "hanzi": "从这儿到车站很近远远坐地铁去不太远",
-        "pinyin": "cóng zhè ér dào chē zhàn hěn jìn yuǎn yuǎn zuò dì tiě qù bú tài yuǎn",
-        "katakana": "ツォンジェーアルダオチェージャンヘンジンユエンユエンズオディーティエチューブータイユエン"
-      },
+      "example": null,
       "wordClip": "/clips/021-01-w.mp3",
-      "exampleClip": "/clips/021-01-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "021-02",
@@ -4265,7 +4330,8 @@
       "example": {
         "hanzi": "交通非常方便",
         "pinyin": "jiāo tōng fēi cháng fāng biàn",
-        "katakana": "ジアオトンフェイチャンファンビエン"
+        "katakana": "ジアオトンフェイチャンファンビエン",
+        "jp": "交通がとても便利だ。"
       },
       "wordClip": "/clips/021-02-w.mp3",
       "exampleClip": "/clips/021-02-e.mp3"
@@ -4280,13 +4346,9 @@
       "pinyin": "hǎo tīng",
       "katakana": "ハオティン",
       "meaning": "音が美しい",
-      "example": {
-        "hanzi": "他的歌声很好听突然他来得很突然",
-        "pinyin": "tā de gē shēng hěn hǎo tīng tū rán tā lái de hěn tū rán",
-        "katakana": "タデーゲーシェンヘンハオティントゥーランタライデーヘントゥーラン"
-      },
+      "example": null,
       "wordClip": "/clips/021-03-w.mp3",
-      "exampleClip": "/clips/021-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "021-04",
@@ -4301,7 +4363,8 @@
       "example": {
         "hanzi": "我头有点疼",
         "pinyin": "wǒ tóu yǒu diǎn téng",
-        "katakana": "ウォトウヨウディエンテン"
+        "katakana": "ウォトウヨウディエンテン",
+        "jp": "少し頭が痛い。"
       },
       "wordClip": "/clips/021-04-w.mp3",
       "exampleClip": "/clips/021-04-e.mp3"
@@ -4319,7 +4382,8 @@
       "example": {
         "hanzi": "忙了一天累死了",
         "pinyin": "máng le yì tiān lèi sǐ le",
-        "katakana": "マンレーイーティエンレイスーレー"
+        "katakana": "マンレーイーティエンレイスーレー",
+        "jp": "一日中忙しくてくたくただ。"
       },
       "wordClip": "/clips/021-05-w.mp3",
       "exampleClip": "/clips/021-05-e.mp3"
@@ -4351,7 +4415,8 @@
       "example": {
         "hanzi": "电影马上就要开演了",
         "pinyin": "diàn yǐng mǎ shàng jiù yào kāi yǎn le",
-        "katakana": "ディエンインマシャンジウヤオカイイエンレー"
+        "katakana": "ディエンインマシャンジウヤオカイイエンレー",
+        "jp": "映画がもうすぐ始まる。"
       },
       "wordClip": "/clips/023-03-w.mp3",
       "exampleClip": "/clips/023-03-e.mp3"
@@ -4369,28 +4434,11 @@
       "example": {
         "hanzi": "他立刻赶到现场",
         "pinyin": "tā lì kè gǎn dào xiàn chǎng",
-        "katakana": "タリーケーガンダオシエンチャン"
+        "katakana": "タリーケーガンダオシエンチャン",
+        "jp": "彼はすぐに現場に駆けつけた。"
       },
       "wordClip": "/clips/023-04-w.mp3",
       "exampleClip": "/clips/023-04-e.mp3"
-    },
-    {
-      "id": "023-05",
-      "section": "023",
-      "group": "副詞",
-      "subgroup": null,
-      "source": "1 時間・頻度を表す",
-      "hanzi": "一会一会",
-      "pinyin": "yí huì yi huì",
-      "katakana": "イーフエイイーフエイ",
-      "meaning": "何々したり 何々したりする",
-      "example": {
-        "hanzi": "天气一会晴一会音",
-        "pinyin": "tiān qì yí huì qíng yí huì yīn",
-        "katakana": "ティエンチーイーフエイチンイーフエイイン"
-      },
-      "wordClip": "/clips/023-05-w.mp3",
-      "exampleClip": "/clips/023-05-e.mp3"
     },
     {
       "id": "023-06",
@@ -4405,7 +4453,8 @@
       "example": {
         "hanzi": "快要到春节了",
         "pinyin": "kuài yào dào chūn jié le",
-        "katakana": "クアイヤオダオチュンジエレー"
+        "katakana": "クアイヤオダオチュンジエレー",
+        "jp": "もうすぐ旧正月だ。"
       },
       "wordClip": "/clips/023-06-w.mp3",
       "exampleClip": "/clips/023-06-e.mp3"
@@ -4423,7 +4472,8 @@
       "example": {
         "hanzi": "他经常来这家餐厅",
         "pinyin": "tā jīng cháng lái zhè jiā cān tīng",
-        "katakana": "タジンチャンライジェージアツァンティン"
+        "katakana": "タジンチャンライジェージアツァンティン",
+        "jp": "彼はよくこのレストランに来る。"
       },
       "wordClip": "/clips/023-07-w.mp3",
       "exampleClip": "/clips/023-07-e.mp3"
@@ -4452,13 +4502,9 @@
       "pinyin": "yǐ jīng",
       "katakana": "イージン",
       "meaning": "すでに もはや もう",
-      "example": {
-        "hanzi": "放心我们买好了",
-        "pinyin": "fàng xīn wǒ men mǎi hǎo le",
-        "katakana": "ファンシンウォメンマイハオレー"
-      },
+      "example": null,
       "wordClip": "/clips/023-10-w.mp3",
-      "exampleClip": "/clips/023-10-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "023-11",
@@ -4473,7 +4519,8 @@
       "example": {
         "hanzi": "请随时来问我",
         "pinyin": "qǐng suí shí lái wèn wǒ",
-        "katakana": "チンスエイシーライウェンウォ"
+        "katakana": "チンスエイシーライウェンウォ",
+        "jp": "いつでも聞きに来てください。"
       },
       "wordClip": "/clips/023-11-w.mp3",
       "exampleClip": "/clips/023-11-e.mp3"
@@ -4491,7 +4538,8 @@
       "example": {
         "hanzi": "这件事你要永远记住",
         "pinyin": "zhè jiàn shì nǐ yào yǒng yuǎn jì zhù",
-        "katakana": "ジェージエンシーニーヤオヨンユエンジージュー"
+        "katakana": "ジェージエンシーニーヤオヨンユエンジージュー",
+        "jp": "このことをずっと覚えておいて。"
       },
       "wordClip": "/clips/023-12-w.mp3",
       "exampleClip": "/clips/023-12-e.mp3"
@@ -4509,7 +4557,8 @@
       "example": {
         "hanzi": "偶尔可以碰上他",
         "pinyin": "ǒu ěr kě yǐ pèng shàng tā",
-        "katakana": "オウアルケーイーペンシャンタ"
+        "katakana": "オウアルケーイーペンシャンタ",
+        "jp": "たまに彼に会うことがある。"
       },
       "wordClip": "/clips/023-13-w.mp3",
       "exampleClip": "/clips/023-13-e.mp3"
@@ -4527,7 +4576,8 @@
       "example": {
         "hanzi": "赶快走吧不然该晚了",
         "pinyin": "gǎn kuài zǒu ba bù rán gāi wǎn le",
-        "katakana": "ガンクアイゾウバブーランガイワンレー"
+        "katakana": "ガンクアイゾウバブーランガイワンレー",
+        "jp": "早く行こう、でないと遅れるよ。"
       },
       "wordClip": "/clips/023-14-w.mp3",
       "exampleClip": "/clips/023-14-e.mp3"
@@ -4545,7 +4595,8 @@
       "example": {
         "hanzi": "他先后来了三次",
         "pinyin": "tā xiān hòu lái le sān cì",
-        "katakana": "タシエンホウライレーサンツー"
+        "katakana": "タシエンホウライレーサンツー",
+        "jp": "彼は前後3回来た。"
       },
       "wordClip": "/clips/023-15-w.mp3",
       "exampleClip": "/clips/023-15-e.mp3"
@@ -4563,7 +4614,8 @@
       "example": {
         "hanzi": "这几天他很忙",
         "pinyin": "zhè jǐ tiān tā hěn máng",
-        "katakana": "ジェージーティエンタヘンマン"
+        "katakana": "ジェージーティエンタヘンマン",
+        "jp": "ここ数日、彼はとても忙しい。"
       },
       "wordClip": "/clips/024-01-w.mp3",
       "exampleClip": "/clips/024-01-e.mp3"
@@ -4581,7 +4633,8 @@
       "example": {
         "hanzi": "昨天的雨下得真大",
         "pinyin": "zuó tiān de yǔ xià dé zhēn dà",
-        "katakana": "ズオティエンデーユーシアデージェンダ"
+        "katakana": "ズオティエンデーユーシアデージェンダ",
+        "jp": "昨日の雨は本当に激しかった。"
       },
       "wordClip": "/clips/024-02-w.mp3",
       "exampleClip": "/clips/024-02-e.mp3"
@@ -4599,7 +4652,8 @@
       "example": {
         "hanzi": "这儿的空气挺新鲜的",
         "pinyin": "zhè ér de kōng qì tǐng xīn xiān de",
-        "katakana": "ジェーアルデーコンチーティンシンシエンデー"
+        "katakana": "ジェーアルデーコンチーティンシンシエンデー",
+        "jp": "ここの空気はなかなか新鮮だ。"
       },
       "wordClip": "/clips/024-03-w.mp3",
       "exampleClip": "/clips/024-03-e.mp3"
@@ -4615,9 +4669,10 @@
       "katakana": "タイ",
       "meaning": "すごく、あまりにもすぎる",
       "example": {
-        "hanzi": "这个电视剧太棒了非常",
-        "pinyin": "zhè ge diàn shì jù tài bàng le fēi cháng",
-        "katakana": "ジェーゲーディエンシージュータイバンレーフェイチャン"
+        "hanzi": "这个电视剧太棒了",
+        "pinyin": "zhè ge diàn shì jù tài bàng le",
+        "katakana": "ジェーゲーディエンシージュータイバンレー",
+        "jp": "このドラマは最高だ。"
       },
       "wordClip": "/clips/024-04-w.mp3",
       "exampleClip": "/clips/024-04-e.mp3"
@@ -4632,13 +4687,9 @@
       "pinyin": "dà biàn",
       "katakana": "ダビエン",
       "meaning": "非常にすごく",
-      "example": {
-        "hanzi": "日程非常紧张",
-        "pinyin": "rì chéng fēi cháng jǐn zhāng",
-        "katakana": "リーチェンフェイチャンジンジャン"
-      },
+      "example": null,
       "wordClip": "/clips/024-05-w.mp3",
-      "exampleClip": "/clips/024-05-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "024-06",
@@ -4653,7 +4704,8 @@
       "example": {
         "hanzi": "他今天来的特别早",
         "pinyin": "tā jīn tiān lái de tè bié zǎo",
-        "katakana": "タジンティエンライデーテービエザオ"
+        "katakana": "タジンティエンライデーテービエザオ",
+        "jp": "彼は今日とりわけ早く来た。"
       },
       "wordClip": "/clips/024-06-w.mp3",
       "exampleClip": "/clips/024-06-e.mp3"
@@ -4671,7 +4723,8 @@
       "example": {
         "hanzi": "我实在不知道",
         "pinyin": "wǒ shí zài bù zhī dào",
-        "katakana": "ウォシーザイブージーダオ"
+        "katakana": "ウォシーザイブージーダオ",
+        "jp": "私は本当に分からない。"
       },
       "wordClip": "/clips/024-07-w.mp3",
       "exampleClip": "/clips/024-07-e.mp3"
@@ -4689,7 +4742,8 @@
       "example": {
         "hanzi": "声音太小几乎听不见",
         "pinyin": "shēng yīn tài xiǎo jī hū tīng bú jiàn",
-        "katakana": "シェンインタイシアオジーフーティンブージエン"
+        "katakana": "シェンインタイシアオジーフーティンブージエン",
+        "jp": "音が小さすぎてほとんど聞こえない。"
       },
       "wordClip": "/clips/024-08-w.mp3",
       "exampleClip": "/clips/024-08-e.mp3"
@@ -4718,13 +4772,9 @@
       "pinyin": "shǎo shǎo",
       "katakana": "シャオシャオ",
       "meaning": "どうも",
-      "example": {
-        "hanzi": "这件事有点难办",
-        "pinyin": "zhè jiàn shì yǒu diǎn nán bàn",
-        "katakana": "ジェージエンシーヨウディエンナンバン"
-      },
+      "example": null,
       "wordClip": "/clips/024-10-w.mp3",
-      "exampleClip": "/clips/024-10-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "024-11",
@@ -4739,7 +4789,8 @@
       "example": {
         "hanzi": "看来我得亲自去",
         "pinyin": "kàn lái wǒ dé qīn zì qù",
-        "katakana": "カンライウォデーチンズーチュー"
+        "katakana": "カンライウォデーチンズーチュー",
+        "jp": "やはり私が自分で行かなければならないようだ。"
       },
       "wordClip": "/clips/024-11-w.mp3",
       "exampleClip": "/clips/024-11-e.mp3"
@@ -4768,13 +4819,9 @@
       "pinyin": "shí fēn",
       "katakana": "シーフェン",
       "meaning": "に",
-      "example": {
-        "hanzi": "请再好好想想",
-        "pinyin": "qǐng zài hǎo hǎo xiǎng xiǎng",
-        "katakana": "チンザイハオハオシアンシアン"
-      },
+      "example": null,
       "wordClip": "/clips/024-13-w.mp3",
-      "exampleClip": "/clips/024-13-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "025-01",
@@ -4789,7 +4836,8 @@
       "example": {
         "hanzi": "我也喜欢看足球比赛",
         "pinyin": "wǒ yě xǐ huan kàn zú qiú bǐ sài",
-        "katakana": "ウォイエシーフアンカンズーチウビーサイ"
+        "katakana": "ウォイエシーフアンカンズーチウビーサイ",
+        "jp": "私もサッカーの試合を見るのが好きだ。"
       },
       "wordClip": "/clips/025-01-w.mp3",
       "exampleClip": "/clips/025-01-e.mp3"
@@ -4807,7 +4855,8 @@
       "example": {
         "hanzi": "家里人都好吗",
         "pinyin": "jiā lǐ rén dōu hǎo ma",
-        "katakana": "ジアリーレンドウハオマ"
+        "katakana": "ジアリーレンドウハオマ",
+        "jp": "ご家族はみなさんお元気ですか？"
       },
       "wordClip": "/clips/025-02-w.mp3",
       "exampleClip": "/clips/025-02-e.mp3"
@@ -4825,7 +4874,8 @@
       "example": {
         "hanzi": "这件事连我都不知道",
         "pinyin": "zhè jiàn shì lián wǒ dōu bù zhī dào",
-        "katakana": "ジェージエンシーリエンウォドウブージーダオ"
+        "katakana": "ジェージエンシーリエンウォドウブージーダオ",
+        "jp": "このことは私さえ知らない。"
       },
       "wordClip": "/clips/025-03-w.mp3",
       "exampleClip": "/clips/025-03-e.mp3"
@@ -4843,7 +4893,8 @@
       "example": {
         "hanzi": "到现在他还没来",
         "pinyin": "dào xiàn zài tā hái méi lái",
-        "katakana": "ダオシエンザイタハイメイライ"
+        "katakana": "ダオシエンザイタハイメイライ",
+        "jp": "今になっても彼はまだ来ていない。"
       },
       "wordClip": "/clips/025-04-w.mp3",
       "exampleClip": "/clips/025-04-e.mp3"
@@ -4861,7 +4912,8 @@
       "example": {
         "hanzi": "今天路上又堵车了",
         "pinyin": "jīn tiān lù shang yòu dǔ chē le",
-        "katakana": "ジンティエンルーシャンヨウドゥーチェーレー"
+        "katakana": "ジンティエンルーシャンヨウドゥーチェーレー",
+        "jp": "今日も道が渋滞した。"
       },
       "wordClip": "/clips/025-05-w.mp3",
       "exampleClip": "/clips/025-05-e.mp3"
@@ -4879,7 +4931,8 @@
       "example": {
         "hanzi": "明天再接着做吧",
         "pinyin": "míng tiān zài jiē zhe zuò ba",
-        "katakana": "ミンティエンザイジエジェーズオバ"
+        "katakana": "ミンティエンザイジエジェーズオバ",
+        "jp": "明日また続けてやろう。"
       },
       "wordClip": "/clips/025-06-w.mp3",
       "exampleClip": "/clips/025-06-e.mp3"
@@ -4897,7 +4950,8 @@
       "example": {
         "hanzi": "我只告诉他一个人",
         "pinyin": "wǒ zhī gào sù tā yí gè rén",
-        "katakana": "ウォジーガオスータイーゲーレン"
+        "katakana": "ウォジーガオスータイーゲーレン",
+        "jp": "私は彼一人だけに伝える。"
       },
       "wordClip": "/clips/025-07-w.mp3",
       "exampleClip": "/clips/025-07-e.mp3"
@@ -4915,7 +4969,8 @@
       "example": {
         "hanzi": "我们一起打造会场",
         "pinyin": "wǒ men yì qǐ dǎ zào huì chǎng",
-        "katakana": "ウォメンイーチーダザオフエイチャン"
+        "katakana": "ウォメンイーチーダザオフエイチャン",
+        "jp": "私たちは一緒に会場を準備する。"
       },
       "wordClip": "/clips/026-01-w.mp3",
       "exampleClip": "/clips/026-01-e.mp3"
@@ -4933,7 +4988,8 @@
       "example": {
         "hanzi": "坐飞机大概四个小时",
         "pinyin": "zuò fēi jī dà gài sì gè xiǎo shí",
-        "katakana": "ズオフェイジーダガイスーゲーシアオシー"
+        "katakana": "ズオフェイジーダガイスーゲーシアオシー",
+        "jp": "飛行機でだいたい4時間だ。"
       },
       "wordClip": "/clips/026-02-w.mp3",
       "exampleClip": "/clips/026-02-e.mp3"
@@ -4951,7 +5007,8 @@
       "example": {
         "hanzi": "他恐怕不会同意",
         "pinyin": "tā kǒng pà bú huì tóng yì",
-        "katakana": "タコンパブーフエイトンイー"
+        "katakana": "タコンパブーフエイトンイー",
+        "jp": "彼はおそらく同意しないだろう。"
       },
       "wordClip": "/clips/026-03-w.mp3",
       "exampleClip": "/clips/026-03-e.mp3"
@@ -4969,7 +5026,8 @@
       "example": {
         "hanzi": "我也许去不了",
         "pinyin": "wǒ yě xǔ qù bù liǎo",
-        "katakana": "ウォイエシューチューブーリアオ"
+        "katakana": "ウォイエシューチューブーリアオ",
+        "jp": "私は行けないかもしれない。"
       },
       "wordClip": "/clips/026-04-w.mp3",
       "exampleClip": "/clips/026-04-e.mp3"
@@ -5003,24 +5061,6 @@
       "exampleClip": null
     },
     {
-      "id": "027-03",
-      "section": "027",
-      "group": "文法語",
-      "subgroup": null,
-      "source": "量詞",
-      "hanzi": "两瓶水",
-      "pinyin": "liǎng píng shuǐ",
-      "katakana": "リアンピンシュエイ",
-      "meaning": "尊敬する人、年配の人",
-      "example": {
-        "hanzi": "两位客人",
-        "pinyin": "liǎng wèi kè rén",
-        "katakana": "リアンウェイケーレン"
-      },
-      "wordClip": "/clips/027-03-w.mp3",
-      "exampleClip": "/clips/027-03-e.mp3"
-    },
-    {
       "id": "027-04",
       "section": "027",
       "group": "文法語",
@@ -5033,7 +5073,8 @@
       "example": {
         "hanzi": "四口人",
         "pinyin": "sì kǒu rén",
-        "katakana": "スーコウレン"
+        "katakana": "スーコウレン",
+        "jp": "4人家族。"
       },
       "wordClip": "/clips/027-04-w.mp3",
       "exampleClip": "/clips/027-04-e.mp3"
@@ -5063,9 +5104,10 @@
       "katakana": "ベン",
       "meaning": "本、雑誌などの書物",
       "example": {
-        "hanzi": "一本雑志",
+        "hanzi": "一本杂志",
         "pinyin": "yì běn zá zhì",
-        "katakana": "イーベンザジー"
+        "katakana": "イーベンザジー",
+        "jp": "雑誌1冊。"
       },
       "wordClip": "/clips/027-06-w.mp3",
       "exampleClip": "/clips/027-06-e.mp3"
@@ -5083,7 +5125,8 @@
       "example": {
         "hanzi": "三台电脑",
         "pinyin": "sān tái diàn nǎo",
-        "katakana": "サンタイディエンナオ"
+        "katakana": "サンタイディエンナオ",
+        "jp": "パソコン3台。"
       },
       "wordClip": "/clips/027-07-w.mp3",
       "exampleClip": "/clips/027-07-e.mp3"
@@ -5101,28 +5144,11 @@
       "example": {
         "hanzi": "一支笔",
         "pinyin": "yì zhī bǐ",
-        "katakana": "イージービー"
+        "katakana": "イージービー",
+        "jp": "ペン1本。"
       },
       "wordClip": "/clips/027-08-w.mp3",
       "exampleClip": "/clips/027-08-e.mp3"
-    },
-    {
-      "id": "027-09",
-      "section": "027",
-      "group": "文法語",
-      "subgroup": null,
-      "source": "量詞",
-      "hanzi": "章",
-      "pinyin": "zhāng",
-      "katakana": "ジャン",
-      "meaning": "紙、革、机など平らなもの",
-      "example": {
-        "hanzi": "两章票",
-        "pinyin": "liǎng zhāng piào",
-        "katakana": "リアンジャンピアオ"
-      },
-      "wordClip": "/clips/027-09-w.mp3",
-      "exampleClip": "/clips/027-09-e.mp3"
     },
     {
       "id": "027-10",
@@ -5135,9 +5161,10 @@
       "katakana": "ジエン",
       "meaning": "衣類の上着",
       "example": {
-        "hanzi": "用件一件毛衣",
-        "pinyin": "yòng jiàn yi jiàn máo yī",
-        "katakana": "ヨンジエンイージエンマオイー"
+        "hanzi": "一件毛衣",
+        "pinyin": "yí jiàn máo yī",
+        "katakana": "イージエンマオイー",
+        "jp": "セーター1着。"
       },
       "wordClip": "/clips/027-10-w.mp3",
       "exampleClip": "/clips/027-10-e.mp3"
@@ -5155,7 +5182,8 @@
       "example": {
         "hanzi": "两条裙子",
         "pinyin": "liǎng tiáo qún zǐ",
-        "katakana": "リアンティアオチュンズー"
+        "katakana": "リアンティアオチュンズー",
+        "jp": "スカート2着。"
       },
       "wordClip": "/clips/027-11-w.mp3",
       "exampleClip": "/clips/027-11-e.mp3"
@@ -5170,13 +5198,9 @@
       "pinyin": "gé",
       "katakana": "ゲー",
       "meaning": "傘、椅子、扇子など",
-      "example": {
-        "hanzi": "一把雨伞",
-        "pinyin": "yì bǎ yǔ sǎn",
-        "katakana": "イーバユーサン"
-      },
+      "example": null,
       "wordClip": "/clips/027-12-w.mp3",
-      "exampleClip": "/clips/027-12-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "027-13",
@@ -5184,14 +5208,15 @@
       "group": "文法語",
       "subgroup": null,
       "source": "量詞",
-      "hanzi": "一丸",
-      "pinyin": "yì wán",
-      "katakana": "イーワン",
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "katakana": "リアン",
       "meaning": "車などの乗り物",
       "example": {
         "hanzi": "一辆汽车",
         "pinyin": "yí liàng qì chē",
-        "katakana": "イーリアンチーチェー"
+        "katakana": "イーリアンチーチェー",
+        "jp": "車1台。"
       },
       "wordClip": "/clips/027-13-w.mp3",
       "exampleClip": "/clips/027-13-e.mp3"
@@ -5207,9 +5232,10 @@
       "katakana": "パン",
       "meaning": "皿に盛ったもの",
       "example": {
-        "hanzi": "一盘饺子碗",
-        "pinyin": "yì pán jiǎo zǐ wǎn",
-        "katakana": "イーパンジアオズーワン"
+        "hanzi": "一盘饺子",
+        "pinyin": "yì pán jiǎo zǐ",
+        "katakana": "イーパンジアオズー",
+        "jp": "餃子1皿。"
       },
       "wordClip": "/clips/027-14-w.mp3",
       "exampleClip": "/clips/027-14-e.mp3"
@@ -5220,14 +5246,15 @@
       "group": "文法語",
       "subgroup": null,
       "source": "量詞",
-      "hanzi": "茶碗",
-      "pinyin": "chá wǎn",
-      "katakana": "チャワン",
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "katakana": "ワン",
       "meaning": "に盛ったもの",
       "example": {
         "hanzi": "三碗米饭",
         "pinyin": "sān wǎn mǐ fàn",
-        "katakana": "サンワンミーファン"
+        "katakana": "サンワンミーファン",
+        "jp": "ご飯3杯。"
       },
       "wordClip": "/clips/027-15-w.mp3",
       "exampleClip": "/clips/027-15-e.mp3"
@@ -5245,7 +5272,8 @@
       "example": {
         "hanzi": "一家商店",
         "pinyin": "yì jiā shāng diàn",
-        "katakana": "イージアシャンディエン"
+        "katakana": "イージアシャンディエン",
+        "jp": "店1軒。"
       },
       "wordClip": "/clips/027-16-w.mp3",
       "exampleClip": "/clips/027-16-e.mp3"
@@ -5260,13 +5288,9 @@
       "pinyin": "kuài",
       "katakana": "クアイ",
       "meaning": "石鹸、時計、肉など塊のもの",
-      "example": {
-        "hanzi": "一块肉",
-        "pinyin": "yí kuài ròu",
-        "katakana": "イークアイロウ"
-      },
+      "example": null,
       "wordClip": "/clips/027-17-w.mp3",
-      "exampleClip": "/clips/027-17-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "027-18",
@@ -5278,31 +5302,9 @@
       "pinyin": "hé",
       "katakana": "ヘー",
       "meaning": "飴、お菓子、マッチなど、箱に入っているもの",
-      "example": {
-        "hanzi": "一盒点心",
-        "pinyin": "yì hé diǎn xīn",
-        "katakana": "イーヘーディエンシン"
-      },
+      "example": null,
       "wordClip": "/clips/027-18-w.mp3",
-      "exampleClip": "/clips/027-18-e.mp3"
-    },
-    {
-      "id": "027-19",
-      "section": "027",
-      "group": "文法語",
-      "subgroup": null,
-      "source": "量詞",
-      "hanzi": "炖",
-      "pinyin": "dùn",
-      "katakana": "ドゥン",
-      "meaning": "食事、叱責、慰めなどの回数",
-      "example": {
-        "hanzi": "三炖饭",
-        "pinyin": "sān dùn fàn",
-        "katakana": "サンドゥンファン"
-      },
-      "wordClip": "/clips/027-19-w.mp3",
-      "exampleClip": "/clips/027-19-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "027-20",
@@ -5315,9 +5317,10 @@
       "katakana": "ビエン",
       "meaning": "ある行動の最初から最後までの回数",
       "example": {
-        "hanzi": "一遍刻文",
+        "hanzi": "一遍课文",
         "pinyin": "yí biàn kè wén",
-        "katakana": "イービエンケーウェン"
+        "katakana": "イービエンケーウェン",
+        "jp": "課文を1回（読む）。"
       },
       "wordClip": "/clips/027-20-w.mp3",
       "exampleClip": "/clips/027-20-e.mp3"
@@ -5337,24 +5340,6 @@
       "exampleClip": null
     },
     {
-      "id": "027-22",
-      "section": "027",
-      "group": "文法語",
-      "subgroup": null,
-      "source": "量詞",
-      "hanzi": "两双鞋",
-      "pinyin": "liǎng shuāng xié",
-      "katakana": "リアンシュアンシエ",
-      "meaning": "一人前の食事",
-      "example": {
-        "hanzi": "两份饺子",
-        "pinyin": "liǎng fèn jiǎo zǐ",
-        "katakana": "リアンフェンジアオズー"
-      },
-      "wordClip": "/clips/027-22-w.mp3",
-      "exampleClip": "/clips/027-22-e.mp3"
-    },
-    {
       "id": "028-01",
       "section": "028",
       "group": "文法語",
@@ -5367,7 +5352,8 @@
       "example": {
         "hanzi": "这是谁买的",
         "pinyin": "zhè shì shuí mǎi de",
-        "katakana": "ジェーシーシュエイマイデー"
+        "katakana": "ジェーシーシュエイマイデー",
+        "jp": "これは誰が買ったの？"
       },
       "wordClip": "/clips/028-01-w.mp3",
       "exampleClip": "/clips/028-01-e.mp3"
@@ -5385,7 +5371,8 @@
       "example": {
         "hanzi": "你干什么呢",
         "pinyin": "nǐ gàn shén me ne",
-        "katakana": "ニーガンシェンメーネー"
+        "katakana": "ニーガンシェンメーネー",
+        "jp": "何をしているの？"
       },
       "wordClip": "/clips/028-02-w.mp3",
       "exampleClip": "/clips/028-02-e.mp3"
@@ -5403,7 +5390,8 @@
       "example": {
         "hanzi": "你在哪住",
         "pinyin": "nǐ zài nǎ zhù",
-        "katakana": "ニーザイナジュー"
+        "katakana": "ニーザイナジュー",
+        "jp": "どこに住んでいるの？"
       },
       "wordClip": "/clips/028-03-w.mp3",
       "exampleClip": "/clips/028-03-e.mp3"
@@ -5421,7 +5409,8 @@
       "example": {
         "hanzi": "哪个是你的",
         "pinyin": "nǎ gè shì nǐ de",
-        "katakana": "ナゲーシーニーデー"
+        "katakana": "ナゲーシーニーデー",
+        "jp": "どれがあなたの？"
       },
       "wordClip": "/clips/028-04-w.mp3",
       "exampleClip": "/clips/028-04-e.mp3"
@@ -5439,7 +5428,8 @@
       "example": {
         "hanzi": "你看、怎么办好呢",
         "pinyin": "nǐ kàn 、 zěn me bàn hǎo ne",
-        "katakana": "ニーカンゼンメーバンハオネー"
+        "katakana": "ニーカンゼンメーバンハオネー",
+        "jp": "ねえ、どうしたらいいだろう？"
       },
       "wordClip": "/clips/028-05-w.mp3",
       "exampleClip": "/clips/028-05-e.mp3"
@@ -5457,7 +5447,8 @@
       "example": {
         "hanzi": "这个怎么样",
         "pinyin": "zhè ge zěn me yàng",
-        "katakana": "ジェーゲーゼンメーヤン"
+        "katakana": "ジェーゲーゼンメーヤン",
+        "jp": "これはどう？"
       },
       "wordClip": "/clips/028-06-w.mp3",
       "exampleClip": "/clips/028-06-e.mp3"
@@ -5475,7 +5466,8 @@
       "example": {
         "hanzi": "你家有几口人",
         "pinyin": "nǐ jiā yǒu jǐ kǒu rén",
-        "katakana": "ニージアヨウジーコウレン"
+        "katakana": "ニージアヨウジーコウレン",
+        "jp": "ご家族は何人ですか？"
       },
       "wordClip": "/clips/028-07-w.mp3",
       "exampleClip": "/clips/028-07-e.mp3"
@@ -5493,7 +5485,8 @@
       "example": {
         "hanzi": "手机号码是多少",
         "pinyin": "shǒu jī hào mǎ shì duō shǎo",
-        "katakana": "ショウジーハオマシードゥオシャオ"
+        "katakana": "ショウジーハオマシードゥオシャオ",
+        "jp": "携帯番号は何番ですか？"
       },
       "wordClip": "/clips/028-08-w.mp3",
       "exampleClip": "/clips/028-08-e.mp3"
@@ -5511,7 +5504,8 @@
       "example": {
         "hanzi": "你今年多大了",
         "pinyin": "nǐ jīn nián duō dà le",
-        "katakana": "ニージンニエンドゥオダレー"
+        "katakana": "ニージンニエンドゥオダレー",
+        "jp": "今年おいくつですか？"
       },
       "wordClip": "/clips/028-09-w.mp3",
       "exampleClip": "/clips/028-09-e.mp3"
@@ -5529,7 +5523,8 @@
       "example": {
         "hanzi": "你什么时候回来",
         "pinyin": "nǐ shén me shí hòu huí lái",
-        "katakana": "ニーシェンメーシーホウフエイライ"
+        "katakana": "ニーシェンメーシーホウフエイライ",
+        "jp": "いつ帰ってくるの？"
       },
       "wordClip": "/clips/028-10-w.mp3",
       "exampleClip": "/clips/028-10-e.mp3"
@@ -5545,9 +5540,10 @@
       "katakana": "ドゥオチャンシージエン",
       "meaning": "どれくらいの",
       "example": {
-        "hanzi": "时间你工作你工作了多长时间",
-        "pinyin": "shí jiān nǐ gōng zuò nǐ gōng zuò le duō cháng shí jiān",
-        "katakana": "シージエンニーゴンズオニーゴンズオレードゥオチャンシージエン"
+        "hanzi": "你工作了多长时间",
+        "pinyin": "nǐ gōng zuò le duō cháng shí jiān",
+        "katakana": "ニーゴンズオレードゥオチャンシージエン",
+        "jp": "どのくらい働きましたか？"
       },
       "wordClip": "/clips/028-11-w.mp3",
       "exampleClip": "/clips/028-11-e.mp3"
@@ -5565,7 +5561,8 @@
       "example": {
         "hanzi": "你想买几个",
         "pinyin": "nǐ xiǎng mǎi jǐ gè",
-        "katakana": "ニーシアンマイジーゲー"
+        "katakana": "ニーシアンマイジーゲー",
+        "jp": "いくつ買いたいですか？"
       },
       "wordClip": "/clips/029-02-w.mp3",
       "exampleClip": "/clips/029-02-e.mp3"
@@ -5583,7 +5580,8 @@
       "example": {
         "hanzi": "他说他要去看看",
         "pinyin": "tā shuō tā yào qù kàn kàn",
-        "katakana": "タシュオタヤオチューカンカン"
+        "katakana": "タシュオタヤオチューカンカン",
+        "jp": "彼は見に行くと言っている。"
       },
       "wordClip": "/clips/029-03-w.mp3",
       "exampleClip": "/clips/029-03-e.mp3"
@@ -5601,7 +5599,8 @@
       "example": {
         "hanzi": "我得赶快告诉他",
         "pinyin": "wǒ dé gǎn kuài gào sù tā",
-        "katakana": "ウォデーガンクアイガオスータ"
+        "katakana": "ウォデーガンクアイガオスータ",
+        "jp": "私は急いで彼に知らせなければならない。"
       },
       "wordClip": "/clips/029-04-w.mp3",
       "exampleClip": "/clips/029-04-e.mp3"
@@ -5619,7 +5618,8 @@
       "example": {
         "hanzi": "你打算买吗",
         "pinyin": "nǐ dǎ suàn mǎi ma",
-        "katakana": "ニーダスアンマイマ"
+        "katakana": "ニーダスアンマイマ",
+        "jp": "買うつもりですか？"
       },
       "wordClip": "/clips/029-05-w.mp3",
       "exampleClip": "/clips/029-05-e.mp3"
@@ -5637,7 +5637,8 @@
       "example": {
         "hanzi": "我准备回老家过年",
         "pinyin": "wǒ zhǔn bèi huí lǎo jiā guò nián",
-        "katakana": "ウォジュンベイフエイラオジアグオニエン"
+        "katakana": "ウォジュンベイフエイラオジアグオニエン",
+        "jp": "私は実家で年越しをするつもりだ。"
       },
       "wordClip": "/clips/029-06-w.mp3",
       "exampleClip": "/clips/029-06-e.mp3"
@@ -5655,7 +5656,8 @@
       "example": {
         "hanzi": "你应该去尝试一下",
         "pinyin": "nǐ yīng gāi qù cháng shì yí xià",
-        "katakana": "ニーインガイチューチャンシーイーシア"
+        "katakana": "ニーインガイチューチャンシーイーシア",
+        "jp": "あなたは一度試してみるべきだ。"
       },
       "wordClip": "/clips/029-07-w.mp3",
       "exampleClip": "/clips/029-07-e.mp3"
@@ -5673,7 +5675,8 @@
       "example": {
         "hanzi": "我愿意跟他一起去",
         "pinyin": "wǒ yuàn yì gēn tā yì qǐ qù",
-        "katakana": "ウォユエンイーゲンタイーチーチュー"
+        "katakana": "ウォユエンイーゲンタイーチーチュー",
+        "jp": "私は彼と一緒に行きたい。"
       },
       "wordClip": "/clips/029-08-w.mp3",
       "exampleClip": "/clips/029-08-e.mp3"
@@ -5691,7 +5694,8 @@
       "example": {
         "hanzi": "你会说汉语吗",
         "pinyin": "nǐ huì shuō hàn yǔ ma",
-        "katakana": "ニーフエイシュオハンユーマ"
+        "katakana": "ニーフエイシュオハンユーマ",
+        "jp": "中国語を話せますか？"
       },
       "wordClip": "/clips/029-09-w.mp3",
       "exampleClip": "/clips/029-09-e.mp3"
@@ -5709,7 +5713,8 @@
       "example": {
         "hanzi": "你能吃几个",
         "pinyin": "nǐ néng chī jǐ gè",
-        "katakana": "ニーネンチージーゲー"
+        "katakana": "ニーネンチージーゲー",
+        "jp": "いくつ食べられますか？"
       },
       "wordClip": "/clips/029-10-w.mp3",
       "exampleClip": "/clips/029-10-e.mp3"
@@ -5725,9 +5730,10 @@
       "katakana": "ケーイー",
       "meaning": "してもいい",
       "example": {
-        "hanzi": "这里可以使用手机吗谢谢大家",
-        "pinyin": "zhè lǐ kě yǐ shǐ yòng shǒu jī ma xiè xiè dà jiā",
-        "katakana": "ジェーリーケーイーシーヨンショウジーマシエシエダジア"
+        "hanzi": "这里可以使用手机吗",
+        "pinyin": "zhè lǐ kě yǐ shǐ yòng shǒu jī ma",
+        "katakana": "ジェーリーケーイーシーヨンショウジーマ",
+        "jp": "ここで携帯を使ってもいいですか？"
       },
       "wordClip": "/clips/029-11-w.mp3",
       "exampleClip": "/clips/029-11-e.mp3"
@@ -5745,7 +5751,8 @@
       "example": {
         "hanzi": "咱们在哪集合",
         "pinyin": "zán men zài nǎ jí hé",
-        "katakana": "ザンメンザイナジーヘー"
+        "katakana": "ザンメンザイナジーヘー",
+        "jp": "私たちはどこで集合しますか？"
       },
       "wordClip": "/clips/030-02-w.mp3",
       "exampleClip": "/clips/030-02-e.mp3"
@@ -5763,7 +5770,8 @@
       "example": {
         "hanzi": "我对他笑了笑",
         "pinyin": "wǒ duì tā xiào le xiào",
-        "katakana": "ウォドゥエイタシアオレーシアオ"
+        "katakana": "ウォドゥエイタシアオレーシアオ",
+        "jp": "私は彼にちょっとほほえんだ。"
       },
       "wordClip": "/clips/030-03-w.mp3",
       "exampleClip": "/clips/030-03-e.mp3"
@@ -5781,7 +5789,8 @@
       "example": {
         "hanzi": "我跟家里人一起住",
         "pinyin": "wǒ gēn jiā lǐ rén yì qǐ zhù",
-        "katakana": "ウォゲンジアリーレンイーチージュー"
+        "katakana": "ウォゲンジアリーレンイーチージュー",
+        "jp": "私は家族と一緒に住んでいる。"
       },
       "wordClip": "/clips/030-04-w.mp3",
       "exampleClip": "/clips/030-04-e.mp3"
@@ -5799,7 +5808,8 @@
       "example": {
         "hanzi": "他给我打电话",
         "pinyin": "tā gěi wǒ dǎ diàn huà",
-        "katakana": "タゲイウォダディエンフア"
+        "katakana": "タゲイウォダディエンフア",
+        "jp": "彼は私に電話をかけてくる。"
       },
       "wordClip": "/clips/030-05-w.mp3",
       "exampleClip": "/clips/030-05-e.mp3"
@@ -5814,13 +5824,9 @@
       "pinyin": "lí",
       "katakana": "リー",
       "meaning": "何々は何々から何々だ",
-      "example": {
-        "hanzi": "超市离车站很近离春节还有一个月",
-        "pinyin": "chāo shì lí chē zhàn hěn jìn lí chūn jié hái yǒu yí gè yuè",
-        "katakana": "チャオシーリーチェージャンヘンジンリーチュンジエハイヨウイーゲーユエ"
-      },
+      "example": null,
       "wordClip": "/clips/030-06-w.mp3",
-      "exampleClip": "/clips/030-06-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "030-07",
@@ -5835,7 +5841,8 @@
       "example": {
         "hanzi": "你是从日本来的吗",
         "pinyin": "nǐ shì cóng rì běn lái de ma",
-        "katakana": "ニーシーツォンリーベンライデーマ"
+        "katakana": "ニーシーツォンリーベンライデーマ",
+        "jp": "あなたは日本から来たのですか？"
       },
       "wordClip": "/clips/030-07-w.mp3",
       "exampleClip": "/clips/030-07-e.mp3"
@@ -5851,9 +5858,10 @@
       "katakana": "ダオ",
       "meaning": "まで",
       "example": {
-        "hanzi": "到月底我都没时间从",
-        "pinyin": "dào yuè dǐ wǒ dōu méi shí jiān cóng",
-        "katakana": "ダオユエディーウォドウメイシージエンツォン"
+        "hanzi": "到月底我都没时间",
+        "pinyin": "dào yuè dǐ wǒ dōu méi shí jiān",
+        "katakana": "ダオユエディーウォドウメイシージエン",
+        "jp": "月末まで私はずっと時間がない。"
       },
       "wordClip": "/clips/030-08-w.mp3",
       "exampleClip": "/clips/030-08-e.mp3"
@@ -5869,9 +5877,10 @@
       "katakana": "ベイ",
       "meaning": "にされる、からされる",
       "example": {
-        "hanzi": "自行车被封刮倒了",
+        "hanzi": "自行车被风刮倒了",
         "pinyin": "zì xíng chē bèi fēng guā dǎo le",
-        "katakana": "ズーシンチェーベイフェングアダオレー"
+        "katakana": "ズーシンチェーベイフェングアダオレー",
+        "jp": "自転車が風で倒された。"
       },
       "wordClip": "/clips/030-10-w.mp3",
       "exampleClip": "/clips/030-10-e.mp3"
@@ -5889,7 +5898,8 @@
       "example": {
         "hanzi": "我比他大2岁",
         "pinyin": "wǒ bǐ tā dà 2 suì",
-        "katakana": "ウォビータダスエイ"
+        "katakana": "ウォビータダスエイ",
+        "jp": "私は彼より2歳年上だ。"
       },
       "wordClip": "/clips/030-11-w.mp3",
       "exampleClip": "/clips/030-11-e.mp3"
@@ -5904,13 +5914,9 @@
       "pinyin": "wèi le",
       "katakana": "ウェイレー",
       "meaning": "のため",
-      "example": {
-        "hanzi": "我这么说都是为了你除了除了他谁都不会说汉语",
-        "pinyin": "wǒ zhè me shuō dōu shì wèi le nǐ chú le chú le tā shuí dōu bú huì shuō hàn yǔ",
-        "katakana": "ウォジェーメーシュオドウシーウェイレーニーチューレーチューレータシュエイドウブーフエイシュオハンユー"
-      },
+      "example": null,
       "wordClip": "/clips/030-12-w.mp3",
-      "exampleClip": "/clips/030-12-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "030-13",
@@ -5925,7 +5931,8 @@
       "example": {
         "hanzi": "这是关于历史的书",
         "pinyin": "zhè shì guān yú lì shǐ de shū",
-        "katakana": "ジェーシーグアンユーリーシーデーシュー"
+        "katakana": "ジェーシーグアンユーリーシーデーシュー",
+        "jp": "これは歴史に関する本だ。"
       },
       "wordClip": "/clips/030-13-w.mp3",
       "exampleClip": "/clips/030-13-e.mp3"
@@ -5943,28 +5950,11 @@
       "example": {
         "hanzi": "他会说汉语不过发音不太准确",
         "pinyin": "tā huì shuō hàn yǔ bú guò fā yīn bú tài zhǔn què",
-        "katakana": "タフエイシュオハンユーブーグオファインブータイジュンチュエ"
+        "katakana": "タフエイシュオハンユーブーグオファインブータイジュンチュエ",
+        "jp": "彼は中国語を話せるが、発音はあまり正確でない。"
       },
       "wordClip": "/clips/031-02-w.mp3",
       "exampleClip": "/clips/031-02-e.mp3"
-    },
-    {
-      "id": "031-03",
-      "section": "031",
-      "group": "文法語",
-      "subgroup": null,
-      "source": "連詞",
-      "hanzi": "不但、而且",
-      "pinyin": "bú dàn 、 ér qiě",
-      "katakana": "ブーダンアルチエ",
-      "meaning": "何々だけでなく何々",
-      "example": {
-        "hanzi": "这家餐厅不但味道好而且价格也合理就是",
-        "pinyin": "zhè jiā cān tīng bú dàn wèi dào hǎo ér qiě jià gé yě hé lǐ jiù shì",
-        "katakana": "ジェージアツァンティンブーダンウェイダオハオアルチエジアゲーイエヘーリージウシー"
-      },
-      "wordClip": "/clips/031-03-w.mp3",
-      "exampleClip": "/clips/031-03-e.mp3"
     },
     {
       "id": "031-04",
@@ -5976,13 +5966,9 @@
       "pinyin": "yě",
       "katakana": "イエ",
       "meaning": "例如、でも、价に、でも",
-      "example": {
-        "hanzi": "就是明天下大雨我也一定去只要就",
-        "pinyin": "jiù shì míng tiān xià dà yǔ wǒ yě yí dìng qù zhǐ yào jiù",
-        "katakana": "ジウシーミンティエンシアダユーウォイエイーディンチュージーヤオジウ"
-      },
+      "example": null,
       "wordClip": "/clips/031-04-w.mp3",
-      "exampleClip": "/clips/031-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "031-05",
@@ -6008,13 +5994,9 @@
       "pinyin": "yú shì",
       "katakana": "ユーシー",
       "meaning": "そそこで、それで、そして",
-      "example": {
-        "hanzi": "他休息了几天于是感冒就好了如果",
-        "pinyin": "tā xiū xi le jǐ tiān yú shì gǎn mào jiù hǎo le rú guǒ",
-        "katakana": "タシウシーレージーティエンユーシーガンマオジウハオレールーグオ"
-      },
+      "example": null,
       "wordClip": "/clips/031-07-w.mp3",
-      "exampleClip": "/clips/031-07-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "031-08",
@@ -6026,13 +6008,9 @@
       "pinyin": "jiù",
       "katakana": "ジウ",
       "meaning": "もし、なら、もし、ならば",
-      "example": {
-        "hanzi": "如果你明天没时间咱们就改天吧既然",
-        "pinyin": "rú guǒ nǐ míng tiān méi shí jiān zán men jiù gǎi tiān ba jì rán",
-        "katakana": "ルーグオニーミンティエンメイシージエンザンメンジウガイティエンバジーラン"
-      },
+      "example": null,
       "wordClip": "/clips/031-08-w.mp3",
-      "exampleClip": "/clips/031-08-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "032-02",
@@ -6044,13 +6022,9 @@
       "pinyin": "chūn jié",
       "katakana": "チュンジエ",
       "meaning": "旧暦の新年、正月",
-      "example": {
-        "hanzi": "回老家过春节除夕大晦日除夕全家一起吃饺子",
-        "pinyin": "huí lǎo jiā guò chūn jié chú xī dà huì rì chú xī quán jiā yì qǐ chī jiǎo zǐ",
-        "katakana": "フエイラオジアグオチュンジエチューシーダフエイリーチューシーチュエンジアイーチーチージアオズー"
-      },
+      "example": null,
       "wordClip": "/clips/032-02-w.mp3",
-      "exampleClip": "/clips/032-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "033-02",
@@ -6062,13 +6036,9 @@
       "pinyin": "guò qù",
       "katakana": "グオチュー",
       "meaning": "さっき、先ほど",
-      "example": {
-        "hanzi": "现在、今",
-        "pinyin": "xiàn zài 、 jīn",
-        "katakana": "シエンザイジン"
-      },
+      "example": null,
       "wordClip": "/clips/033-02-w.mp3",
-      "exampleClip": "/clips/033-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "033-03",
@@ -6094,13 +6064,9 @@
       "pinyin": "mù qián",
       "katakana": "ムーチエン",
       "meaning": "目前、目の前",
-      "example": {
-        "hanzi": "将来、未来未来、将来以来最近最近、近顷最后古代现代世纪早上朝早朝夜上午午前中午昼正午下午午后夜里夜去年今年明年来年上个月先月这个月今月下个月来月每个月毎月昨天昨日今日明天毎天毎日上星期先周这星期今周下星期来周每星期毎周",
-        "pinyin": "jiāng lái 、 wèi lái wèi lái 、 jiāng lái yǐ lái zuì jìn zuì jìn 、 jìn qǐng zuì hòu gǔ dài xiàn dài shì jì zǎo shàng cháo zǎo cháo yè shàng wǔ wǔ qián zhōng wǔ zhòu zhèng wǔ xià wǔ wǔ hòu yè lǐ yè qù nián jīn nián míng nián lái nián shàng gè yuè xiān yuè zhè ge yuè jīn yuè xià gè yuè lái yuè měi gè yuè měi yuè zuó tiān zuó rì jīn rì míng tiān měi tiān měi rì shàng xīng qī xiān zhōu zhè xīng qī jīn zhōu xià xīng qī lái zhōu měi xīng qī měi zhōu",
-        "katakana": "ジアンライウェイライウェイライジアンライイーライズエイジンズエイジンジンチンズエイホウグーダイシエンダイシージーザオシャンチャオザオチャオイエシャンウーウーチエンジョンウージョウジェンウーシアウーウーホウイエリーイエチューニエンジンニエンミンニエンライニエンシャンゲーユエシエンユエジェーゲーユエジンユエシアゲーユエライユエメイゲーユエメイユエズオティエンズオリージンリーミンティエンメイティエンメイリーシャンシンチーシエンジョウジェーシンチージンジョウシアシンチーライジョウメイシンチーメイジョウ"
-      },
+      "example": null,
       "wordClip": "/clips/033-04-w.mp3",
-      "exampleClip": "/clips/033-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "034-02",
@@ -6112,13 +6078,9 @@
       "pinyin": "shǔ jià",
       "katakana": "シュージア",
       "meaning": "夏休み",
-      "example": {
-        "hanzi": "节假日祝祭日新年新年正月元旦国庆节",
-        "pinyin": "jié jià rì zhù jì rì xīn nián xīn nián zhēng yuè yuán dàn guó qìng jié",
-        "katakana": "ジエジアリージュージーリーシンニエンシンニエンジェンユエユエンダングオチンジエ"
-      },
+      "example": null,
       "wordClip": "/clips/034-02-w.mp3",
-      "exampleClip": "/clips/034-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "035-02",
@@ -6131,9 +6093,10 @@
       "katakana": "トゥーズー",
       "meaning": "ウサギ",
       "example": {
-        "hanzi": "乌龟和兔子赛跑马我数马的",
-        "pinyin": "wū guī hé tù zi sài pǎo mǎ wǒ shù mǎ de",
-        "katakana": "ウーグエイヘートゥーズーサイパオマウォシューマデー"
+        "hanzi": "乌龟和兔子赛跑",
+        "pinyin": "wū guī hé tù zi sài pǎo",
+        "katakana": "ウーグエイヘートゥーズーサイパオ",
+        "jp": "ウサギとカメが駆けっこをする。"
       },
       "wordClip": "/clips/035-02-w.mp3",
       "exampleClip": "/clips/035-02-e.mp3"
@@ -6148,31 +6111,9 @@
       "pinyin": "xióng māo",
       "katakana": "シオンマオ",
       "meaning": "パンダ",
-      "example": {
-        "hanzi": "熊猫非常可爱鱼牠喜欢养鱼樱花樱花盛开玫瑰花玫瑰花开得真好看天气预报天气予报早上听天气预报月亮月今晚的月亮特别圆晴天晴天时去公园散步雷震雨日月亮雷震雨今天有雷震雨",
-        "pinyin": "xióng māo fēi cháng kě ài yú tā xǐ huān yǎng yú yīng huā yīng huā shèng kāi méi guī huā méi guī huā kāi dé zhēn hǎo kàn tiān qì yù bào tiān qì yǔ bào zǎo shàng tīng tiān qì yù bào yuè liàng yuè jīn wǎn de yuè liàng tè bié yuán qíng tiān qíng tiān shí qù gōng yuán sàn bù léi zhèn yǔ rì yuè liàng léi zhèn yǔ jīn tiān yǒu léi zhèn yǔ",
-        "katakana": "シオンマオフェイチャンケーアイユータシーフアンヤンユーインフアインフアシェンカイメイグエイフアメイグエイフアカイデージェンハオカンティエンチーユーバオティエンチーユーバオザオシャンティンティエンチーユーバオユエリアンユエジンワンデーユエリアンテービエユエンチンティエンチンティエンシーチューゴンユエンサンブーレイジェンユーリーユエリアンレイジェンユージンティエンヨウレイジェンユー"
-      },
+      "example": null,
       "wordClip": "/clips/035-03-w.mp3",
-      "exampleClip": "/clips/035-03-e.mp3"
-    },
-    {
-      "id": "036-02",
-      "section": "036",
-      "group": "名詞",
-      "subgroup": "動植物・自然",
-      "source": "動物",
-      "hanzi": "老鼠",
-      "pinyin": "lǎo shǔ",
-      "katakana": "ラオシュー",
-      "meaning": "ネズミ",
-      "example": {
-        "hanzi": "牛老虎蛇羊猴子猿鸡鶏狗犬猪",
-        "pinyin": "niú lǎo hǔ shé yáng hóu zi yuán jī jī gǒu quǎn zhū",
-        "katakana": "ニウラオフーシェーヤンホウズーユエンジージーゴウチュエンジュー"
-      },
-      "wordClip": "/clips/036-02-w.mp3",
-      "exampleClip": "/clips/036-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "036-03",
@@ -6184,31 +6125,9 @@
       "pinyin": "shī zi",
       "katakana": "シーズー",
       "meaning": "ライオン",
-      "example": {
-        "hanzi": "大象猫鸟",
-        "pinyin": "dà xiàng māo niǎo",
-        "katakana": "ダシアンマオニアオ"
-      },
+      "example": null,
       "wordClip": "/clips/036-03-w.mp3",
-      "exampleClip": "/clips/036-03-e.mp3"
-    },
-    {
-      "id": "036-04",
-      "section": "036",
-      "group": "名詞",
-      "subgroup": "動植物・自然",
-      "source": "動物",
-      "hanzi": "鸟",
-      "pinyin": "niǎo",
-      "katakana": "ニアオ",
-      "meaning": "うや、カラス",
-      "example": {
-        "hanzi": "蛇鸟",
-        "pinyin": "shé niǎo",
-        "katakana": "シェーニアオ"
-      },
-      "wordClip": "/clips/036-04-w.mp3",
-      "exampleClip": "/clips/036-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "036-05",
@@ -6234,13 +6153,9 @@
       "pinyin": "xiā",
       "katakana": "シア",
       "meaning": "エビ",
-      "example": {
-        "hanzi": "螃蟹",
-        "pinyin": "páng xiè",
-        "katakana": "パンシエ"
-      },
+      "example": null,
       "wordClip": "/clips/036-06-w.mp3",
-      "exampleClip": "/clips/036-06-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "037-02",
@@ -6252,13 +6167,9 @@
       "pinyin": "yáng shù",
       "katakana": "ヤンシュー",
       "meaning": "ポプラ 白樺",
-      "example": {
-        "hanzi": "松",
-        "pinyin": "sōng",
-        "katakana": "ソン"
-      },
+      "example": null,
       "wordClip": "/clips/037-02-w.mp3",
-      "exampleClip": "/clips/037-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "038-02",
@@ -6270,13 +6181,9 @@
       "pinyin": "yù mǐ",
       "katakana": "ユーミー",
       "meaning": "とうもろこし",
-      "example": {
-        "hanzi": "黄豆大豆小豆棉花花生落花生",
-        "pinyin": "huáng dòu dà dòu xiǎo dòu mián huā huā shēng luò huā shēng",
-        "katakana": "フアンドウダドウシアオドウミエンフアフアシェンルオフアシェン"
-      },
+      "example": null,
       "wordClip": "/clips/038-02-w.mp3",
-      "exampleClip": "/clips/038-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "039-02",
@@ -6288,13 +6195,9 @@
       "pinyin": "yīn tiān",
       "katakana": "インティエン",
       "meaning": "曇り",
-      "example": {
-        "hanzi": "梅雨台风台风洪水高气压高气圧低气压沙尘暴砂岚",
-        "pinyin": "méi yǔ tái fēng tái fēng hóng shuǐ gāo qì yā gāo qì yā dī qì yā shā chén bào shā lán",
-        "katakana": "メイユータイフェンタイフェンホンシュエイガオチーヤガオチーヤディーチーヤシャチェンバオシャラン"
-      },
+      "example": null,
       "wordClip": "/clips/039-02-w.mp3",
-      "exampleClip": "/clips/039-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "039-03",
@@ -6306,13 +6209,9 @@
       "pinyin": "wù mái",
       "katakana": "ウーマイ",
       "meaning": "スモグ",
-      "example": {
-        "hanzi": "地震海啸津波",
-        "pinyin": "dì zhèn hǎi xiào jīn bō",
-        "katakana": "ディージェンハイシアオジンボ"
-      },
+      "example": null,
       "wordClip": "/clips/039-03-w.mp3",
-      "exampleClip": "/clips/039-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "040-01",
@@ -6327,7 +6226,8 @@
       "example": {
         "hanzi": "我要一杯咖啡",
         "pinyin": "wǒ yào yì bēi kā fēi",
-        "katakana": "ウォヤオイーベイカフェイ"
+        "katakana": "ウォヤオイーベイカフェイ",
+        "jp": "コーヒーを1杯ください。"
       },
       "wordClip": "/clips/040-01-w.mp3",
       "exampleClip": "/clips/040-01-e.mp3"
@@ -6342,13 +6242,9 @@
       "pinyin": "chéng zhī",
       "katakana": "チェンジー",
       "meaning": "オレンジジュース",
-      "example": {
-        "hanzi": "有橙汁吗日餐和食咱们去吃日餐吧水果果物水果的种类很多西瓜我喜欢吃西瓜蔬菜在超市买了一些蔬菜",
-        "pinyin": "yǒu chéng zhī ma rì cān hé shí zán men qù chī rì cān ba shuǐ guǒ guǒ wù shuǐ guǒ de zhǒng lèi hěn duō xī guā wǒ xǐ huan chī xī guā shū cài zài chāo shì mǎi le yì xiē shū cài",
-        "katakana": "ヨウチェンジーマリーツァンヘーシーザンメンチューチーリーツァンバシュエイグオグオウーシュエイグオデージョンレイヘンドゥオシーグアウォシーフアンチーシーグアシューツァイザイチャオシーマイレーイーシエシューツァイ"
-      },
+      "example": null,
       "wordClip": "/clips/040-02-w.mp3",
-      "exampleClip": "/clips/040-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "040-03",
@@ -6377,7 +6273,8 @@
       "example": {
         "hanzi": "西红柿炒鸡蛋",
         "pinyin": "xī hóng shì chǎo jī dàn",
-        "katakana": "シーホンシーチャオジーダン"
+        "katakana": "シーホンシーチャオジーダン",
+        "jp": "トマトと卵の炒め物。"
       },
       "wordClip": "/clips/040-04-w.mp3",
       "exampleClip": "/clips/040-04-e.mp3"
@@ -6406,13 +6303,9 @@
       "pinyin": "dàn gāo",
       "katakana": "ダンガオ",
       "meaning": "ケーキ",
-      "example": {
-        "hanzi": "巧克力蛋糕没有了海鲜今天吃海鲜火锅香油胡麻油放一点香油",
-        "pinyin": "qiǎo kè lì dàn gāo méi yǒu le hǎi xiān jīn tiān chī hǎi xiān huǒ guō xiāng yóu hú má yóu fàng yì diǎn xiāng yóu",
-        "katakana": "チアオケーリーダンガオメイヨウレーハイシエンジンティエンチーハイシエンフオグオシアンヨウフーマヨウファンイーディエンシアンヨウ"
-      },
+      "example": null,
       "wordClip": "/clips/040-06-w.mp3",
-      "exampleClip": "/clips/040-06-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "041-02",
@@ -6438,13 +6331,9 @@
       "pinyin": "wēn yǐn",
       "katakana": "ウェンイン",
       "meaning": "温かい飲物",
-      "example": {
-        "hanzi": "可乐红茶花茶绿茶黒茶乌龙茶矿泉水白开水",
-        "pinyin": "kě lè hóng chá huā chá lǜ chá hēi chá wū lóng chá kuàng quán shuǐ bái kāi shuǐ",
-        "katakana": "ケーレーホンチャフアチャリューチャヘイチャウーロンチャクアンチュエンシュエイバイカイシュエイ"
-      },
+      "example": null,
       "wordClip": "/clips/041-03-w.mp3",
-      "exampleClip": "/clips/041-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "041-04",
@@ -6489,24 +6378,6 @@
       "exampleClip": null
     },
     {
-      "id": "041-08",
-      "section": "041",
-      "group": "名詞",
-      "subgroup": "食べる・飲む",
-      "source": "飲み物",
-      "hanzi": "红酒",
-      "pinyin": "hóng jiǔ",
-      "katakana": "ホンジウ",
-      "meaning": "赤ワイン",
-      "example": {
-        "hanzi": "绍兴酒商工酒",
-        "pinyin": "shào xīng jiǔ shāng gōng jiǔ",
-        "katakana": "シャオシンジウシャンゴンジウ"
-      },
-      "wordClip": "/clips/041-08-w.mp3",
-      "exampleClip": "/clips/041-08-e.mp3"
-    },
-    {
       "id": "041-09",
       "section": "041",
       "group": "名詞",
@@ -6530,13 +6401,9 @@
       "pinyin": "mǐ fàn",
       "katakana": "ミーファン",
       "meaning": "ご飯 ライス",
-      "example": {
-        "hanzi": "馒头",
-        "pinyin": "mán tou",
-        "katakana": "マントウ"
-      },
+      "example": null,
       "wordClip": "/clips/042-02-w.mp3",
-      "exampleClip": "/clips/042-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "042-03",
@@ -6579,24 +6446,6 @@
       "example": null,
       "wordClip": "/clips/042-05-w.mp3",
       "exampleClip": null
-    },
-    {
-      "id": "042-06",
-      "section": "042",
-      "group": "名詞",
-      "subgroup": "食べる・飲む",
-      "source": "食べ物",
-      "hanzi": "包子",
-      "pinyin": "bāo zǐ",
-      "katakana": "バオズー",
-      "meaning": "肉まん",
-      "example": {
-        "hanzi": "饺子",
-        "pinyin": "jiǎo zǐ",
-        "katakana": "ジアオズー"
-      },
-      "wordClip": "/clips/042-06-w.mp3",
-      "exampleClip": "/clips/042-06-e.mp3"
     },
     {
       "id": "042-07",
@@ -6692,13 +6541,9 @@
       "pinyin": "cǎo méi",
       "katakana": "ツァオメイ",
       "meaning": "いちご",
-      "example": {
-        "hanzi": "梨",
-        "pinyin": "lí",
-        "katakana": "リー"
-      },
+      "example": null,
       "wordClip": "/clips/043-04-w.mp3",
-      "exampleClip": "/clips/043-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "043-05",
@@ -6710,13 +6555,9 @@
       "pinyin": "pú táo",
       "katakana": "プータオ",
       "meaning": "ぶどう",
-      "example": {
-        "hanzi": "桃",
-        "pinyin": "táo",
-        "katakana": "タオ"
-      },
+      "example": null,
       "wordClip": "/clips/043-05-w.mp3",
-      "exampleClip": "/clips/043-05-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "043-06",
@@ -6812,13 +6653,9 @@
       "pinyin": "suàn",
       "katakana": "スアン",
       "meaning": "にんにく",
-      "example": {
-        "hanzi": "生姜茄子",
-        "pinyin": "shēng jiāng qié zi",
-        "katakana": "シェンジアンチエズー"
-      },
+      "example": null,
       "wordClip": "/clips/044-05-w.mp3",
-      "exampleClip": "/clips/044-05-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "044-06",
@@ -6847,24 +6684,6 @@
       "example": null,
       "wordClip": "/clips/044-07-w.mp3",
       "exampleClip": null
-    },
-    {
-      "id": "044-08",
-      "section": "044",
-      "group": "名詞",
-      "subgroup": "食べる・飲む",
-      "source": "野菜",
-      "hanzi": "胡萝卜",
-      "pinyin": "hú luó bo",
-      "katakana": "フールオボ",
-      "meaning": "にんじん",
-      "example": {
-        "hanzi": "白萝卜大根",
-        "pinyin": "bái luó bo dà gēn",
-        "katakana": "バイルオボダゲン"
-      },
-      "wordClip": "/clips/044-08-w.mp3",
-      "exampleClip": "/clips/044-08-e.mp3"
     },
     {
       "id": "044-09",
@@ -6974,13 +6793,9 @@
       "pinyin": "yáng ròu",
       "katakana": "ヤンロウ",
       "meaning": "ラム",
-      "example": {
-        "hanzi": "塩糖醤酢酱油醤油辣油",
-        "pinyin": "yán táng jiàng cù jiàng yóu jiàng yóu là yóu",
-        "katakana": "イエンタンジアンツージアンヨウジアンヨウラヨウ"
-      },
+      "example": null,
       "wordClip": "/clips/046-02-w.mp3",
-      "exampleClip": "/clips/046-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "047-02",
@@ -6992,13 +6807,9 @@
       "pinyin": "dà yī",
       "katakana": "ダイー",
       "meaning": "コート",
-      "example": {
-        "hanzi": "我想试一下这件大衣蓝色青有蓝色的吗紫色紫我要这件紫色的",
-        "pinyin": "wǒ xiǎng shì yí xià zhè jiàn dà yī lán sè qīng yǒu lán sè de ma zǐ sè zǐ wǒ yào zhè jiàn zǐ sè de",
-        "katakana": "ウォシアンシーイーシアジェージエンダイーランセーチンヨウランセーデーマズーセーズーウォヤオジェージエンズーセーデー"
-      },
+      "example": null,
       "wordClip": "/clips/047-02-w.mp3",
-      "exampleClip": "/clips/047-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "047-03",
@@ -7013,7 +6824,8 @@
       "example": {
         "hanzi": "请问收银台在哪儿",
         "pinyin": "qǐng wèn shōu yín tái zài nǎ ér",
-        "katakana": "チンウェンショウインタイザイナアル"
+        "katakana": "チンウェンショウインタイザイナアル",
+        "jp": "すみません、レジはどこですか？"
       },
       "wordClip": "/clips/047-03-w.mp3",
       "exampleClip": "/clips/047-03-e.mp3"
@@ -7031,7 +6843,8 @@
       "example": {
         "hanzi": "他喜欢这个名牌",
         "pinyin": "tā xǐ huan zhè ge míng pái",
-        "katakana": "タシーフアンジェーゲーミンパイ"
+        "katakana": "タシーフアンジェーゲーミンパイ",
+        "jp": "彼はこのブランドが好きだ。"
       },
       "wordClip": "/clips/047-04-w.mp3",
       "exampleClip": "/clips/047-04-e.mp3"
@@ -7049,7 +6862,8 @@
       "example": {
         "hanzi": "可以用信用卡吗",
         "pinyin": "kě yǐ yòng xìn yòng kǎ ma",
-        "katakana": "ケーイーヨンシンヨンカマ"
+        "katakana": "ケーイーヨンシンヨンカマ",
+        "jp": "クレジットカードは使えますか？"
       },
       "wordClip": "/clips/047-05-w.mp3",
       "exampleClip": "/clips/047-05-e.mp3"
@@ -7067,28 +6881,11 @@
       "example": {
         "hanzi": "附近有两家便利店",
         "pinyin": "fù jìn yǒu liǎng jiā biàn lì diàn",
-        "katakana": "フージンヨウリアンジアビエンリーディエン"
+        "katakana": "フージンヨウリアンジアビエンリーディエン",
+        "jp": "近くにコンビニが2軒ある。"
       },
       "wordClip": "/clips/047-06-w.mp3",
       "exampleClip": "/clips/047-06-e.mp3"
-    },
-    {
-      "id": "048-03",
-      "section": "048",
-      "group": "名詞",
-      "subgroup": "ショッピング",
-      "source": "服装",
-      "hanzi": "婴儿用品",
-      "pinyin": "yīng ér yòng pǐn",
-      "katakana": "インアルヨンピン",
-      "meaning": "ベビー用品",
-      "example": {
-        "hanzi": "儿童服装子供服",
-        "pinyin": "ér tóng fú zhuāng zǐ gòng fú",
-        "katakana": "アルトンフージュアンズーゴンフー"
-      },
-      "wordClip": "/clips/048-03-w.mp3",
-      "exampleClip": "/clips/048-03-e.mp3"
     },
     {
       "id": "048-04",
@@ -7119,24 +6916,6 @@
       "exampleClip": null
     },
     {
-      "id": "048-06",
-      "section": "048",
-      "group": "名詞",
-      "subgroup": "ショッピング",
-      "source": "服装",
-      "hanzi": "毛衣",
-      "pinyin": "máo yī",
-      "katakana": "マオイー",
-      "meaning": "セーター、ニット",
-      "example": {
-        "hanzi": "内衣下着",
-        "pinyin": "nèi yī xià zhe",
-        "katakana": "ネイイーシアジェー"
-      },
-      "wordClip": "/clips/048-06-w.mp3",
-      "exampleClip": "/clips/048-06-e.mp3"
-    },
-    {
       "id": "048-07",
       "section": "048",
       "group": "名詞",
@@ -7160,13 +6939,9 @@
       "pinyin": "chèn shān",
       "katakana": "チェンシャン",
       "meaning": "シャツ",
-      "example": {
-        "hanzi": "袜子靴下帽子",
-        "pinyin": "wà zi xuē xià mào zi",
-        "katakana": "ワズーシュエシアマオズー"
-      },
+      "example": null,
       "wordClip": "/clips/048-09-w.mp3",
-      "exampleClip": "/clips/048-09-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "048-10",
@@ -7178,13 +6953,9 @@
       "pinyin": "wéi jīn",
       "katakana": "ウェイジン",
       "meaning": "マフラー",
-      "example": {
-        "hanzi": "手套手袋鞋靴",
-        "pinyin": "shǒu tào shǒu dài xié xuē",
-        "katakana": "ショウタオショウダイシエシュエ"
-      },
+      "example": null,
       "wordClip": "/clips/048-10-w.mp3",
-      "exampleClip": "/clips/048-10-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "048-11",
@@ -7224,13 +6995,9 @@
       "pinyin": "liáng xié",
       "katakana": "リアンシエ",
       "meaning": "サンダル",
-      "example": {
-        "hanzi": "帽子",
-        "pinyin": "mào zi",
-        "katakana": "マオズー"
-      },
+      "example": null,
       "wordClip": "/clips/048-13-w.mp3",
-      "exampleClip": "/clips/048-13-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "049-02",
@@ -7242,13 +7009,9 @@
       "pinyin": "fěn hóng sè",
       "katakana": "フェンホンセー",
       "meaning": "ピンク",
-      "example": {
-        "hanzi": "棕色茶色绿色金黄色金色银色金色",
-        "pinyin": "zōng sè chá sè lǜ sè jīn huáng sè jīn sè yín sè jīn sè",
-        "katakana": "ゾンセーチャセーリューセージンフアンセージンセーインセージンセー"
-      },
+      "example": null,
       "wordClip": "/clips/049-02-w.mp3",
-      "exampleClip": "/clips/049-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "049-03",
@@ -7316,13 +7079,9 @@
       "pinyin": "fā piào",
       "katakana": "ファピアオ",
       "meaning": "領収書、レシート",
-      "example": {
-        "hanzi": "现金",
-        "pinyin": "xiàn jīn",
-        "katakana": "シエンジン"
-      },
+      "example": null,
       "wordClip": "/clips/050-05-w.mp3",
-      "exampleClip": "/clips/050-05-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "050-06",
@@ -7353,24 +7112,6 @@
       "exampleClip": null
     },
     {
-      "id": "051-03",
-      "section": "051",
-      "group": "名詞",
-      "subgroup": "ショッピング",
-      "source": "店名",
-      "hanzi": "购物中心",
-      "pinyin": "gòu wù zhōng xīn",
-      "katakana": "ゴウウージョンシン",
-      "meaning": "デパート、ショッピングモール",
-      "example": {
-        "hanzi": "自由市场免税店证券公司证券会社",
-        "pinyin": "zì yóu shì chǎng miǎn shuì diàn zhèng quàn gōng sī zhèng quàn huì shè",
-        "katakana": "ズーヨウシーチャンミエンシュエイディエンジェンチュエンゴンスージェンチュエンフエイシェー"
-      },
-      "wordClip": "/clips/051-03-w.mp3",
-      "exampleClip": "/clips/051-03-e.mp3"
-    },
-    {
       "id": "055-02",
       "section": "055",
       "group": "名詞",
@@ -7394,13 +7135,9 @@
       "pinyin": "kè tīng",
       "katakana": "ケーティン",
       "meaning": "リビング大雪ま",
-      "example": {
-        "hanzi": "客厅很大卧室寝室卧室布置得很漂亮厨房台所厨房用起来很方便家具买家具花了很多钱书架本棚书架上摆满了书家电家电在三楼冰箱冷蔵库这台冰箱用了很久了空调这个空调是最新型的吹风机吹风机坏了",
-        "pinyin": "kè tīng hěn dà wò shì qǐn shì wò shì bù zhì dé hěn piào liang chú fáng tái suǒ chú fáng yòng qǐ lái hěn fāng biàn jiā jù mǎi jiā jù huā le hěn duō qián shū jià běn péng shū jià shàng bǎi mǎn le shū jiā diàn jiā diàn zài sān lóu bīng xiāng lěng zàng kù zhè tái bīng xiāng yòng le hěn jiǔ le kōng tiáo zhè ge kōng tiáo shì zuì xīn xíng de chuī fēng jī chuī fēng jī huài le",
-        "katakana": "ケーティンヘンダウォシーチンシーウォシーブージーデーヘンピアオリアンチューファンタイスオチューファンヨンチーライヘンファンビエンジアジューマイジアジューフアレーヘンドゥオチエンシュージアベンペンシュージアシャンバイマンレーシュージアディエンジアディエンザイサンロウビンシアンレンザンクージェータイビンシアンヨンレーヘンジウレーコンティアオジェーゲーコンティアオシーズエイシンシンデーチュエイフェンジーチュエイフェンジーフアイレー"
-      },
+      "example": null,
       "wordClip": "/clips/056-02-w.mp3",
-      "exampleClip": "/clips/056-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "057-02",
@@ -7412,13 +7149,9 @@
       "pinyin": "dà mén",
       "katakana": "ダメン",
       "meaning": "玄関のドア",
-      "example": {
-        "hanzi": "窗户窓院子庭浴室",
-        "pinyin": "chuāng hù chuāng yuàn zi tíng yù shì",
-        "katakana": "チュアンフーチュアンユエンズーティンユーシー"
-      },
+      "example": null,
       "wordClip": "/clips/057-02-w.mp3",
-      "exampleClip": "/clips/057-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "057-03",
@@ -7491,60 +7224,6 @@
       "exampleClip": null
     },
     {
-      "id": "058-05",
-      "section": "058",
-      "group": "名詞",
-      "subgroup": "生活",
-      "source": "家具",
-      "hanzi": "茶机",
-      "pinyin": "chá jī",
-      "katakana": "チャジー",
-      "meaning": "小型のテーブル",
-      "example": {
-        "hanzi": "茶宅收妆台化粧台",
-        "pinyin": "chá zhái shōu zhuāng tái huà zhuāng tái",
-        "katakana": "チャジャイショウジュアンタイフアジュアンタイ"
-      },
-      "wordClip": "/clips/058-05-w.mp3",
-      "exampleClip": "/clips/058-05-e.mp3"
-    },
-    {
-      "id": "059-01",
-      "section": "059",
-      "group": "名詞",
-      "subgroup": "生活",
-      "source": "家電",
-      "hanzi": "家电电视",
-      "pinyin": "jiā diàn diàn shì",
-      "katakana": "ジアディエンディエンシー",
-      "meaning": "テレビ 洗衣機",
-      "example": {
-        "hanzi": "洗濯机电饭包",
-        "pinyin": "xǐ zhuó jī diàn fàn bāo",
-        "katakana": "シージュオジーディエンファンバオ"
-      },
-      "wordClip": "/clips/059-01-w.mp3",
-      "exampleClip": "/clips/059-01-e.mp3"
-    },
-    {
-      "id": "059-02",
-      "section": "059",
-      "group": "名詞",
-      "subgroup": "生活",
-      "source": "家電",
-      "hanzi": "炊饭器微波炉",
-      "pinyin": "chuī fàn qì wēi bō lú",
-      "katakana": "チュエイファンチーウェイボルー",
-      "meaning": "電子レンジ 吸塵器",
-      "example": {
-        "hanzi": "电気扫除机电风扇扇风机",
-        "pinyin": "diàn qì sǎo chú jī diàn fēng shàn shān fēng jī",
-        "katakana": "ディエンチーサオチュージーディエンフェンシャンシャンフェンジー"
-      },
-      "wordClip": "/clips/059-02-w.mp3",
-      "exampleClip": "/clips/059-02-e.mp3"
-    },
-    {
       "id": "060-02",
       "section": "060",
       "group": "名詞",
@@ -7554,13 +7233,9 @@
       "pinyin": "máo jīn",
       "katakana": "マオジン",
       "meaning": "タオル",
-      "example": {
-        "hanzi": "雨伞伞遮阳伞日伞钥匙键",
-        "pinyin": "yǔ sǎn sǎn zhē yáng sǎn rì sǎn yào shi jiàn",
-        "katakana": "ユーサンサンジェーヤンサンリーサンヤオシージエン"
-      },
+      "example": null,
       "wordClip": "/clips/060-02-w.mp3",
-      "exampleClip": "/clips/060-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "060-03",
@@ -7586,31 +7261,9 @@
       "pinyin": "yá gāo",
       "katakana": "ヤガオ",
       "meaning": "歯磨き",
-      "example": {
-        "hanzi": "香皂石鹸",
-        "pinyin": "xiāng zào shí jiǎn",
-        "katakana": "シアンザオシージエン"
-      },
+      "example": null,
       "wordClip": "/clips/060-04-w.mp3",
-      "exampleClip": "/clips/060-04-e.mp3"
-    },
-    {
-      "id": "060-05",
-      "section": "060",
-      "group": "名詞",
-      "subgroup": "生活",
-      "source": "生活用品",
-      "hanzi": "隐形眼镜",
-      "pinyin": "yǐn xíng yǎn jìng",
-      "katakana": "インシンイエンジン",
-      "meaning": "コンタクトレンズ",
-      "example": {
-        "hanzi": "指甲刀爪切妇女用品生理用品",
-        "pinyin": "zhǐ jiǎ dāo zhuǎ qiè fù nǚ yòng pǐn shēng lǐ yòng pǐn",
-        "katakana": "ジージアダオジュアチエフーニューヨンピンシェンリーヨンピン"
-      },
-      "wordClip": "/clips/060-05-w.mp3",
-      "exampleClip": "/clips/060-05-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "060-06",
@@ -7625,24 +7278,6 @@
       "example": null,
       "wordClip": "/clips/060-06-w.mp3",
       "exampleClip": null
-    },
-    {
-      "id": "060-07",
-      "section": "060",
-      "group": "名詞",
-      "subgroup": "生活",
-      "source": "生活用品",
-      "hanzi": "皮包",
-      "pinyin": "pí bāo",
-      "katakana": "ピーバオ",
-      "meaning": "バッグ",
-      "example": {
-        "hanzi": "前包财布",
-        "pinyin": "qián bāo cái bù",
-        "katakana": "チエンバオツァイブー"
-      },
-      "wordClip": "/clips/060-07-w.mp3",
-      "exampleClip": "/clips/060-07-e.mp3"
     },
     {
       "id": "060-08",
@@ -7668,13 +7303,9 @@
       "pinyin": "kǒu zhào",
       "katakana": "コウジャオ",
       "meaning": "マスク",
-      "example": {
-        "hanzi": "充电器",
-        "pinyin": "chōng diàn qì",
-        "katakana": "チョンディエンチー"
-      },
+      "example": null,
       "wordClip": "/clips/060-09-w.mp3",
-      "exampleClip": "/clips/060-09-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "060-10",
@@ -7714,13 +7345,9 @@
       "pinyin": "chá bēi",
       "katakana": "チャベイ",
       "meaning": "コップ",
-      "example": {
-        "hanzi": "茶壶夜间筷子箸",
-        "pinyin": "chá hú yè jiān kuài zi zhù",
-        "katakana": "チャフーイエジエンクアイズージュー"
-      },
+      "example": null,
       "wordClip": "/clips/061-03-w.mp3",
-      "exampleClip": "/clips/061-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "061-04",
@@ -7774,31 +7401,9 @@
       "pinyin": "bēi zi",
       "katakana": "ベイズー",
       "meaning": "カップ",
-      "example": {
-        "hanzi": "盘子皿",
-        "pinyin": "pán zi mǐn",
-        "katakana": "パンズーミン"
-      },
+      "example": null,
       "wordClip": "/clips/061-07-w.mp3",
-      "exampleClip": "/clips/061-07-e.mp3"
-    },
-    {
-      "id": "062-01",
-      "section": "062",
-      "group": "名詞",
-      "subgroup": "生活",
-      "source": "寝具",
-      "hanzi": "寝陀枕枕",
-      "pinyin": "qǐn tuó zhěn zhěn",
-      "katakana": "チントゥオジェンジェン",
-      "meaning": "床单 シーツ",
-      "example": {
-        "hanzi": "被子布团羽毛被羽毛布团毛毯毛布",
-        "pinyin": "bèi zi bù tuán yǔ máo bèi yǔ máo bù tuán máo tǎn máo bù",
-        "katakana": "ベイズーブートゥアンユーマオベイユーマオブートゥアンマオタンマオブー"
-      },
-      "wordClip": "/clips/062-01-w.mp3",
-      "exampleClip": "/clips/062-01-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "062-02",
@@ -7824,13 +7429,9 @@
       "pinyin": "bǐ jì běn",
       "katakana": "ビージーベン",
       "meaning": "ノート",
-      "example": {
-        "hanzi": "图章版印鉴",
-        "pinyin": "tú zhāng bǎn yìn jiàn",
-        "katakana": "トゥージャンバンインジエン"
-      },
+      "example": null,
       "wordClip": "/clips/063-03-w.mp3",
-      "exampleClip": "/clips/063-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "064-02",
@@ -7845,7 +7446,8 @@
       "example": {
         "hanzi": "大家都盼着他来",
         "pinyin": "dà jiā dōu pàn zhe tā lái",
-        "katakana": "ダジアドウパンジェータライ"
+        "katakana": "ダジアドウパンジェータライ",
+        "jp": "みんな彼が来るのを待ち望んでいる。"
       },
       "wordClip": "/clips/064-02-w.mp3",
       "exampleClip": "/clips/064-02-e.mp3"
@@ -7860,13 +7462,9 @@
       "pinyin": "lǎo rén",
       "katakana": "ラオレン",
       "meaning": "お年寄 老人",
-      "example": {
-        "hanzi": "老人在公园打太极拳年轻人若者青年年轻人都喜欢他孩子子供孩子玩得很高兴女孩女子女子他有一个女孩",
-        "pinyin": "lǎo rén zài gōng yuán dǎ tài jí quán nián qīng rén ruò zhě qīng nián nián qīng rén dōu xǐ huan tā hái zi zǐ gòng hái zi wán dé hěn gāo xìng nǚ hái nǚ zǐ nǚ zǐ tā yǒu yí gè nǚ hái",
-        "katakana": "ラオレンザイゴンユエンダタイジーチュエンニエンチンレンルオジェーチンニエンニエンチンレンドウシーフアンタハイズーズーゴンハイズーワンデーヘンガオシンニューハイニューズーニューズータヨウイーゲーニューハイ"
-      },
+      "example": null,
       "wordClip": "/clips/064-03-w.mp3",
-      "exampleClip": "/clips/064-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "064-04",
@@ -7881,7 +7479,8 @@
       "example": {
         "hanzi": "今天家里来客人了",
         "pinyin": "jīn tiān jiā lǐ lái kè rén le",
-        "katakana": "ジンティエンジアリーライケーレンレー"
+        "katakana": "ジンティエンジアリーライケーレンレー",
+        "jp": "今日、家にお客さんが来た。"
       },
       "wordClip": "/clips/064-04-w.mp3",
       "exampleClip": "/clips/064-04-e.mp3"
@@ -7899,7 +7498,8 @@
       "example": {
         "hanzi": "他是我大学的同学",
         "pinyin": "tā shì wǒ dà xué de tóng xué",
-        "katakana": "タシーウォダシュエデートンシュエ"
+        "katakana": "タシーウォダシュエデートンシュエ",
+        "jp": "彼は私の大学の同級生だ。"
       },
       "wordClip": "/clips/064-05-w.mp3",
       "exampleClip": "/clips/064-05-e.mp3"
@@ -7928,13 +7528,9 @@
       "pinyin": "nǎi nai",
       "katakana": "ナイナイ",
       "meaning": "祖母 おばあさん",
-      "example": {
-        "hanzi": "爷爷奶奶身体都很好妹妹我妹妹今年考大学",
-        "pinyin": "yé ye nǎi nai shēn tǐ dōu hěn hǎo mèi mei wǒ mèi mei jīn nián kǎo dà xué",
-        "katakana": "イエイエナイナイシェンティードウヘンハオメイメイウォメイメイジンニエンカオダシュエ"
-      },
+      "example": null,
       "wordClip": "/clips/064-07-w.mp3",
-      "exampleClip": "/clips/064-07-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "064-08",
@@ -7946,13 +7542,9 @@
       "pinyin": "jiā xiāng",
       "katakana": "ジアシアン",
       "meaning": "ふるさと 故郷",
-      "example": {
-        "hanzi": "家乡变化很大优优独播剧场——YoYoTelevisionSeriesExclusive",
-        "pinyin": "jiā xiāng biàn huà hěn dà yōu yōu dú bō jù chǎng — — Y o Y o T e l e v i s i o n S e r i e s E x c l u s i v e",
-        "katakana": "ジアシアンビエンフアヘンダヨウヨウドゥーボジューチャン"
-      },
+      "example": null,
       "wordClip": "/clips/064-08-w.mp3",
-      "exampleClip": "/clips/064-08-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "065-02",
@@ -7978,13 +7570,9 @@
       "pinyin": "lǎo dà niáng",
       "katakana": "ラオダニアン",
       "meaning": "おばあさん",
-      "example": {
-        "hanzi": "大人成人児童子供男子息子娘孙子孙孙女孙娘",
-        "pinyin": "dà rén chéng rén ér tóng zǐ gòng nán zǐ xī zǐ niáng sūn zi sūn sūn nǚ sūn niáng",
-        "katakana": "ダレンチェンレンアルトンズーゴンナンズーシーズーニアンスンズースンスンニュースンニアン"
-      },
+      "example": null,
       "wordClip": "/clips/065-03-w.mp3",
-      "exampleClip": "/clips/065-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "066-02",
@@ -8010,13 +7598,9 @@
       "pinyin": "nǚ shì",
       "katakana": "ニューシー",
       "meaning": "何々さん女性を指す",
-      "example": {
-        "hanzi": "朋友友达",
-        "pinyin": "péng yǒu yǒu dá",
-        "katakana": "ペンヨウヨウダ"
-      },
+      "example": null,
       "wordClip": "/clips/066-03-w.mp3",
-      "exampleClip": "/clips/066-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "066-04",
@@ -8028,13 +7612,9 @@
       "pinyin": "tóng shì",
       "katakana": "トンシー",
       "meaning": "職場の同僚",
-      "example": {
-        "hanzi": "师父师匠先生徒弟弟子生徒老师先生学生学生生徒小学生中学生中高校生初中生中学生高中生高校生大学生",
-        "pinyin": "shī fu shī jiàng xiān shēng tú dì di zǐ shēng tú lǎo shī xiān shēng xué shēng xué shēng shēng tú xiǎo xué shēng zhōng xué shēng zhōng gāo xiào shēng chū zhōng shēng zhōng xué shēng gāo zhōng shēng gāo xiào shēng dà xué shēng",
-        "katakana": "シーフーシージアンシエンシェントゥーディーディーズーシェントゥーラオシーシエンシェンシュエシェンシュエシェンシェントゥーシアオシュエシェンジョンシュエシェンジョンガオシアオシェンチュージョンシェンジョンシュエシェンガオジョンシェンガオシアオシェンダシュエシェン"
-      },
+      "example": null,
       "wordClip": "/clips/066-04-w.mp3",
-      "exampleClip": "/clips/066-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "067-02",
@@ -8046,13 +7626,9 @@
       "pinyin": "fù qīn",
       "katakana": "フーチン",
       "meaning": "お父さん",
-      "example": {
-        "hanzi": "妈妈母亲哥哥兄姐姐姉弟弟",
-        "pinyin": "mā ma mǔ qīn gē ge xiōng jiě jie zǐ dì di",
-        "katakana": "ママムーチンゲーゲーシオンジエジエズーディーディー"
-      },
+      "example": null,
       "wordClip": "/clips/067-02-w.mp3",
-      "exampleClip": "/clips/067-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "067-03",
@@ -8078,13 +7654,9 @@
       "pinyin": "zhàng fu",
       "katakana": "ジャンフー",
       "meaning": "夫ご主人",
-      "example": {
-        "hanzi": "家庭老家故郷実家",
-        "pinyin": "jiā tíng lǎo jiā gù xiāng shí jiā",
-        "katakana": "ジアティンラオジアグーシアンシージア"
-      },
+      "example": null,
       "wordClip": "/clips/067-04-w.mp3",
-      "exampleClip": "/clips/067-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "069-02",
@@ -8096,31 +7668,9 @@
       "pinyin": "shòu piào yuán",
       "katakana": "ショウピアオユエン",
       "meaning": "チケット販売員",
-      "example": {
-        "hanzi": "售货员店员贩売员公司职员会社员",
-        "pinyin": "shòu huò yuán diàn yuán fàn mài yuán gōng sī zhí yuán huì shè yuán",
-        "katakana": "ショウフオユエンディエンユエンファンマイユエンゴンスージーユエンフエイシェーユエン"
-      },
+      "example": null,
       "wordClip": "/clips/069-02-w.mp3",
-      "exampleClip": "/clips/069-02-e.mp3"
-    },
-    {
-      "id": "070-02",
-      "section": "070",
-      "group": "名詞",
-      "subgroup": "仕事",
-      "source": "業種",
-      "hanzi": "服务行业",
-      "pinyin": "fú wù háng yè",
-      "katakana": "フーウーハンイエ",
-      "meaning": "サービス業",
-      "example": {
-        "hanzi": "饮食业金融业教育文化财政财政金融",
-        "pinyin": "yǐn shí yè jīn róng yè jiào yù wén huà cái zhèng cái zhèng jīn róng",
-        "katakana": "インシーイエジンロンイエジアオユーウェンフアツァイジェンツァイジェンジンロン"
-      },
-      "wordClip": "/clips/070-02-w.mp3",
-      "exampleClip": "/clips/070-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "071-02",
@@ -8151,24 +7701,6 @@
       "exampleClip": null
     },
     {
-      "id": "071-04",
-      "section": "071",
-      "group": "名詞",
-      "subgroup": "仕事",
-      "source": "金融",
-      "hanzi": "美金",
-      "pinyin": "měi jīn",
-      "katakana": "メイジン",
-      "meaning": "アメリカドル",
-      "example": {
-        "hanzi": "存折预金通帐帐号口座番号",
-        "pinyin": "cún zhé yù jīn tōng zhàng zhàng hào kǒu zuò fān hào",
-        "katakana": "ツンジェーユージントンジャンジャンハオコウズオファンハオ"
-      },
-      "wordClip": "/clips/071-04-w.mp3",
-      "exampleClip": "/clips/071-04-e.mp3"
-    },
-    {
       "id": "071-05",
       "section": "071",
       "group": "名詞",
@@ -8178,13 +7710,9 @@
       "pinyin": "yòng hù",
       "katakana": "ヨンフー",
       "meaning": "ユーザー",
-      "example": {
-        "hanzi": "加入者利息外货自动提款机",
-        "pinyin": "jiā rù zhě lì xī wài huò zì dòng tí kuǎn jī",
-        "katakana": "ジアルージェーリーシーワイフオズードンティークアンジー"
-      },
+      "example": null,
       "wordClip": "/clips/071-05-w.mp3",
-      "exampleClip": "/clips/071-05-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "071-06",
@@ -8196,13 +7724,9 @@
       "pinyin": "A T M",
       "katakana": "",
       "meaning": "現金自動預け払機",
-      "example": {
-        "hanzi": "请不吝点赞订阅转发打赏支持明镜与点点栏目",
-        "pinyin": "qǐng bú lìn diǎn zàn dìng yuè zhuǎn fā dǎ shǎng zhī chí míng jìng yǔ diǎn diǎn lán mù",
-        "katakana": "チンブーリンディエンザンディンユエジュアンファダシャンジーチーミンジンユーディエンディエンランムー"
-      },
+      "example": null,
       "wordClip": "/clips/071-06-w.mp3",
-      "exampleClip": "/clips/071-06-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "072-02",
@@ -8214,13 +7738,9 @@
       "pinyin": "diàn nǎo",
       "katakana": "ディエンナオ",
       "meaning": "パソコン、ノートパソコン",
-      "example": {
-        "hanzi": "台式机",
-        "pinyin": "tái shì jī",
-        "katakana": "タイシージー"
-      },
+      "example": null,
       "wordClip": "/clips/072-02-w.mp3",
-      "exampleClip": "/clips/072-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "072-05",
@@ -8246,13 +7766,9 @@
       "pinyin": "mǎ lù",
       "katakana": "マルー",
       "meaning": "通り、道路",
-      "example": {
-        "hanzi": "这条马路很宽步行街歩行者天国周末步行街很热闹地铁站地铁站在前面机场空空到机场要一个小时飞机飞行机飞机准时起飞",
-        "pinyin": "zhè tiáo mǎ lù hěn kuān bù xíng jiē bù xíng zhě tiān guó zhōu mò bù xíng jiē hěn rè nào dì tiě zhàn dì tiě zhàn zài qián miàn jī chǎng kōng kōng dào jī chǎng yào yí gè xiǎo shí fēi jī fēi xíng jī fēi jī zhǔn shí qǐ fēi",
-        "katakana": "ジェーティアオマルーヘンクアンブーシンジエブーシンジェーティエングオジョウモブーシンジエヘンレーナオディーティエジャンディーティエジャンザイチエンミエンジーチャンコンコンダオジーチャンヤオイーゲーシアオシーフェイジーフェイシンジーフェイジージュンシーチーフェイ"
-      },
+      "example": null,
       "wordClip": "/clips/073-02-w.mp3",
-      "exampleClip": "/clips/073-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "073-03",
@@ -8265,9 +7781,10 @@
       "katakana": "ゴンジアオチェー",
       "meaning": "バス",
       "example": {
-        "hanzi": "坐公交车很便宜往返往复",
-        "pinyin": "zuò gōng jiāo chē hěn pián yi wǎng fǎn wǎng fù",
-        "katakana": "ズオゴンジアオチェーヘンピエンイーワンファンワンフー"
+        "hanzi": "坐公交车很便宜",
+        "pinyin": "zuò gōng jiāo chē hěn pián yi",
+        "katakana": "ズオゴンジアオチェーヘンピエンイー",
+        "jp": "バスに乗るのはとても安い。"
       },
       "wordClip": "/clips/073-03-w.mp3",
       "exampleClip": "/clips/073-03-e.mp3"
@@ -8285,7 +7802,8 @@
       "example": {
         "hanzi": "我买一张往返票",
         "pinyin": "wǒ mǎi yì zhāng wǎng fǎn piào",
-        "katakana": "ウォマイイージャンワンファンピアオ"
+        "katakana": "ウォマイイージャンワンファンピアオ",
+        "jp": "往復切符を1枚買う。"
       },
       "wordClip": "/clips/073-04-w.mp3",
       "exampleClip": "/clips/073-04-e.mp3"
@@ -8303,7 +7821,8 @@
       "example": {
         "hanzi": "这家餐厅很火",
         "pinyin": "zhè jiā cān tīng hěn huǒ",
-        "katakana": "ジェージアツァンティンヘンフオ"
+        "katakana": "ジェージアツァンティンヘンフオ",
+        "jp": "このレストランは大人気だ。"
       },
       "wordClip": "/clips/073-05-w.mp3",
       "exampleClip": "/clips/073-05-e.mp3"
@@ -8318,13 +7837,9 @@
       "pinyin": "jiē dào",
       "katakana": "ジエダオ",
       "meaning": "大通り 街路",
-      "example": {
-        "hanzi": "道路天桥歩道桥停车场驻车场红绿灯信号十字路口交差点人行行道横断歩道车车自动车车站駅",
-        "pinyin": "dào lù tiān qiáo bù dào qiáo tíng chē chǎng zhù chē chǎng hóng lǜ dēng xìn hào shí zì lù kǒu jiāo chāi diǎn rén xíng háng dào héng duàn bù dào chē chē zì dòng chē chē zhàn yì",
-        "katakana": "ダオルーティエンチアオブーダオチアオティンチェーチャンジューチェーチャンホンリューデンシンハオシーズールーコウジアオチャイディエンレンシンハンダオヘンドゥアンブーダオチェーチェーズードンチェーチェージャンイー"
-      },
+      "example": null,
       "wordClip": "/clips/074-02-w.mp3",
-      "exampleClip": "/clips/074-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "074-03",
@@ -8336,13 +7851,9 @@
       "pinyin": "zhàn tái",
       "katakana": "ジャンタイ",
       "meaning": "プラットホーム",
-      "example": {
-        "hanzi": "检票口改札口",
-        "pinyin": "jiǎn piào kǒu gǎi zhá kǒu",
-        "katakana": "ジエンピアオコウガイジャコウ"
-      },
+      "example": null,
       "wordClip": "/clips/074-03-w.mp3",
-      "exampleClip": "/clips/074-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "074-04",
@@ -8354,13 +7865,9 @@
       "pinyin": "diàn tī",
       "katakana": "ディエンティー",
       "meaning": "エレベーター",
-      "example": {
-        "hanzi": "地铁地下鉄海关税関国际航班国际便国内航班国内便火火车电车",
-        "pinyin": "dì tiě dì xià tiě hǎi guān shuì guān guó jì háng bān guó jì biàn guó nèi háng bān guó nèi biàn huǒ huǒ chē diàn chē",
-        "katakana": "ディーティエディーシアティエハイグアンシュエイグアングオジーハンバングオジービエングオネイハンバングオネイビエンフオフオチェーディエンチェー"
-      },
+      "example": null,
       "wordClip": "/clips/074-04-w.mp3",
-      "exampleClip": "/clips/074-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "074-05",
@@ -8372,13 +7879,9 @@
       "pinyin": "chū zū chē",
       "katakana": "チューズーチェー",
       "meaning": "タクシー",
-      "example": {
-        "hanzi": "船船自行车自転车海关票驾票价运赁乘客行李荷物时刻表单程片道驾驶执照运転免许证",
-        "pinyin": "chuán chuán zì xíng chē zì zhuàn chē hǎi guān piào jià piào jià yùn lìn chéng kè xíng li hé wù shí kè biǎo dān chéng piàn dào jià shǐ zhí zhào yùn zhuàn miǎn xǔ zhèng",
-        "katakana": "チュアンチュアンズーシンチェーズージュアンチェーハイグアンピアオジアピアオジアユンリンチェンケーシンリーヘーウーシーケービアオダンチェンピエンダオジアシージージャオユンジュアンミエンシュージェン"
-      },
+      "example": null,
       "wordClip": "/clips/074-05-w.mp3",
-      "exampleClip": "/clips/074-05-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "075-02",
@@ -8404,13 +7907,9 @@
       "pinyin": "fàn diàn",
       "katakana": "ファンディエン",
       "meaning": "ホテル、レストラン",
-      "example": {
-        "hanzi": "币场広场公园动物园游乐园游园地",
-        "pinyin": "bì chǎng guǎng chǎng gōng yuán dòng wù yuán yóu lè yuán yóu yuán dì",
-        "katakana": "ビーチャングアンチャンゴンユエンドンウーユエンヨウレーユエンヨウユエンディー"
-      },
+      "example": null,
       "wordClip": "/clips/075-03-w.mp3",
-      "exampleClip": "/clips/075-03-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "075-04",
@@ -8436,13 +7935,9 @@
       "pinyin": "yīn yuè huì",
       "katakana": "インユエフエイ",
       "meaning": "コンサート",
-      "example": {
-        "hanzi": "音乐会七点开演京剧强剧他是京剧演员乒乓球卓球乒乓球很普及比赛试合比赛已经开始了",
-        "pinyin": "yīn yuè huì qī diǎn kāi yǎn jīng jù qiáng jù tā shì jīng jù yǎn yuán pīng pāng qiú zhuó qiú pīng pāng qiú hěn pǔ jí bǐ sài shì hé bǐ sài yǐ jīng kāi shǐ le",
-        "katakana": "インユエフエイチーディエンカイイエンジンジューチアンジュータシージンジューイエンユエンピンパンチウジュオチウピンパンチウヘンプージービーサイシーヘービーサイイージンカイシーレー"
-      },
+      "example": null,
       "wordClip": "/clips/076-01-w.mp3",
-      "exampleClip": "/clips/076-01-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "076-02",
@@ -8454,13 +7949,9 @@
       "pinyin": "jiào liàn",
       "katakana": "ジアオリエン",
       "meaning": "コーチ、監督",
-      "example": {
-        "hanzi": "教练是外国人媒体媒体有很大很大的影响力电影映画电影的市场很大",
-        "pinyin": "jiào liàn shì wài guó rén méi tǐ méi tǐ yǒu hěn dà hěn dà de yǐng xiǎng lì diàn yǐng yìng huà diàn yǐng de shì chǎng hěn dà",
-        "katakana": "ジアオリエンシーワイグオレンメイティーメイティーヨウヘンダヘンダデーインシアンリーディエンインインフアディエンインデーシーチャンヘンダ"
-      },
+      "example": null,
       "wordClip": "/clips/076-02-w.mp3",
-      "exampleClip": "/clips/076-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "076-03",
@@ -8489,7 +7980,8 @@
       "example": {
         "hanzi": "这是综艺频道",
         "pinyin": "zhè shì zōng yì pín dào",
-        "katakana": "ジェーシーゾンイーピンダオ"
+        "katakana": "ジェーシーゾンイーピンダオ",
+        "jp": "これはバラエティ番組のチャンネルだ。"
       },
       "wordClip": "/clips/076-04-w.mp3",
       "exampleClip": "/clips/076-04-e.mp3"
@@ -8504,31 +7996,9 @@
       "pinyin": "diàn shì jù",
       "katakana": "ディエンシージュー",
       "meaning": "ドラマ",
-      "example": {
-        "hanzi": "这个电视剧很有意思直辖市中国有四个直辖市",
-        "pinyin": "zhè ge diàn shì jù hěn yǒu yì sī zhí xiá shì zhōng guó yǒu sì gè zhí xiá shì",
-        "katakana": "ジェーゲーディエンシージューヘンヨウイースージーシアシージョングオヨウスーゲージーシアシー"
-      },
+      "example": null,
       "wordClip": "/clips/076-05-w.mp3",
-      "exampleClip": "/clips/076-05-e.mp3"
-    },
-    {
-      "id": "077-02",
-      "section": "077",
-      "group": "名詞",
-      "subgroup": "趣味・ニュース",
-      "source": "音楽",
-      "hanzi": "古典音乐",
-      "pinyin": "gǔ diǎn yīn yuè",
-      "katakana": "グーディエンインユエ",
-      "meaning": "クラシック音乐",
-      "example": {
-        "hanzi": "交响乐公共曲",
-        "pinyin": "jiāo xiǎng yuè gōng gòng qǔ",
-        "katakana": "ジアオシアンユエゴンゴンチュー"
-      },
-      "wordClip": "/clips/077-02-w.mp3",
-      "exampleClip": "/clips/077-02-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "077-03",
@@ -8554,13 +8024,9 @@
       "pinyin": "xiǎo tí qín",
       "katakana": "シアオティーチン",
       "meaning": "バイオリン",
-      "example": {
-        "hanzi": "歌心歌手歌曲歌谣曲",
-        "pinyin": "gē xīn gē shǒu gē qǔ gē yáo qǔ",
-        "katakana": "ゲーシンゲーショウゲーチューゲーヤオチュー"
-      },
+      "example": null,
       "wordClip": "/clips/077-04-w.mp3",
-      "exampleClip": "/clips/077-04-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "077-05",
@@ -8575,24 +8041,6 @@
       "example": null,
       "wordClip": "/clips/077-05-w.mp3",
       "exampleClip": null
-    },
-    {
-      "id": "078-01",
-      "section": "078",
-      "group": "名詞",
-      "subgroup": "趣味・ニュース",
-      "source": "スポーツ",
-      "hanzi": "网球",
-      "pinyin": "wǎng qiú",
-      "katakana": "ワンチウ",
-      "meaning": "テニス",
-      "example": {
-        "hanzi": "棒球野球",
-        "pinyin": "bàng qiú yě qiú",
-        "katakana": "バンチウイエチウ"
-      },
-      "wordClip": "/clips/078-01-w.mp3",
-      "exampleClip": "/clips/078-01-e.mp3"
     },
     {
       "id": "078-02",
@@ -8635,24 +8083,6 @@
       "example": null,
       "wordClip": "/clips/078-04-w.mp3",
       "exampleClip": null
-    },
-    {
-      "id": "078-05",
-      "section": "078",
-      "group": "名詞",
-      "subgroup": "趣味・ニュース",
-      "source": "スポーツ",
-      "hanzi": "高尔夫球",
-      "pinyin": "gāo ěr fū qiú",
-      "katakana": "ガオアルフーチウ",
-      "meaning": "ゴルフ、マラソン",
-      "example": {
-        "hanzi": "太极拳体操游泳水泳",
-        "pinyin": "tài jí quán tǐ cāo yóu yǒng shuǐ yǒng",
-        "katakana": "タイジーチュエンティーツァオヨウヨンシュエイヨン"
-      },
-      "wordClip": "/clips/078-05-w.mp3",
-      "exampleClip": "/clips/078-05-e.mp3"
     },
     {
       "id": "078-06",
@@ -8706,13 +8136,9 @@
       "pinyin": "yùn dòng yuán",
       "katakana": "ユンドンユエン",
       "meaning": "アスリート",
-      "example": {
-        "hanzi": "运动选手",
-        "pinyin": "yùn dòng xuǎn shǒu",
-        "katakana": "ユンドンシュエンショウ"
-      },
+      "example": null,
       "wordClip": "/clips/078-09-w.mp3",
-      "exampleClip": "/clips/078-09-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "079-01",
@@ -8724,13 +8150,9 @@
       "pinyin": "xīn wén",
       "katakana": "シンウェン",
       "meaning": "ニュース",
-      "example": {
-        "hanzi": "报纸新闻杂志信息情报广告広告节目番组",
-        "pinyin": "bào zhǐ xīn wén zá zhì xìn xī qíng bào guǎng gào guǎng gào jié mù fān zǔ",
-        "katakana": "バオジーシンウェンザジーシンシーチンバオグアンガオグアンガオジエムーファンズー"
-      },
+      "example": null,
       "wordClip": "/clips/079-01-w.mp3",
-      "exampleClip": "/clips/079-01-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "079-02",
@@ -8761,24 +8183,6 @@
       "exampleClip": null
     },
     {
-      "id": "079-04",
-      "section": "079",
-      "group": "名詞",
-      "subgroup": "趣味・ニュース",
-      "source": "テレビ・マスコミ",
-      "hanzi": "电视节目",
-      "pinyin": "diàn shì jié mù",
-      "katakana": "ディエンシージエムー",
-      "meaning": "テレビ番組",
-      "example": {
-        "hanzi": "视频动画",
-        "pinyin": "shì pín dòng huà",
-        "katakana": "シーピンドンフア"
-      },
-      "wordClip": "/clips/079-04-w.mp3",
-      "exampleClip": "/clips/079-04-e.mp3"
-    },
-    {
       "id": "079-05",
       "section": "079",
       "group": "名詞",
@@ -8802,13 +8206,9 @@
       "pinyin": "jiā bīn",
       "katakana": "ジアビン",
       "meaning": "ゲスト",
-      "example": {
-        "hanzi": "观众観客听众聴取者",
-        "pinyin": "guān zhòng guān kè tīng zhòng tīng qǔ zhě",
-        "katakana": "グアンジョングアンケーティンジョンティンチュージェー"
-      },
+      "example": null,
       "wordClip": "/clips/079-06-w.mp3",
-      "exampleClip": "/clips/079-06-e.mp3"
+      "exampleClip": null
     },
     {
       "id": "079-07",
