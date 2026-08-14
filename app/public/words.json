@@ -1,6 +1,6 @@
 {
   "book": "新ゼロからスタート中国語単語 BASIC 1000",
-  "count": 755,
+  "count": 756,
   "words": [
     {
       "id": "003-01",
@@ -786,10 +786,10 @@
       "group": "動詞",
       "subgroup": null,
       "source": "3 足の動作・移動",
-      "hanzi": "帰宅",
-      "pinyin": "guī zhái",
-      "katakana": "グエイジャイ",
-      "meaning": "する 家に帰宝",
+      "hanzi": "回家",
+      "pinyin": "huí jiā",
+      "katakana": "フエイジア",
+      "meaning": "家に帰る・帰宅する",
       "example": null,
       "wordClip": "/clips/005-12-w.mp3",
       "exampleClip": null
@@ -959,7 +959,7 @@
       "hanzi": "自行车",
       "pinyin": "zì xíng chē",
       "katakana": "ズーシンチェー",
-      "meaning": "自天車に乗る",
+      "meaning": "自転車",
       "example": {
         "hanzi": "他每天骑车上班",
         "pinyin": "tā měi tiān qí chē shàng bān",
@@ -1738,13 +1738,18 @@
       "group": "動詞",
       "subgroup": null,
       "source": "5 日常生活",
-      "hanzi": "片付",
-      "pinyin": "piàn fù",
-      "katakana": "ピエンフー",
-      "meaning": "を借りる",
-      "example": null,
+      "hanzi": "收拾",
+      "pinyin": "shōu shí",
+      "katakana": "ショウシー",
+      "meaning": "片付ける・整理する",
+      "example": {
+        "hanzi": "行李收拾好了吗",
+        "pinyin": "xíng li shōu shí hǎo le ma",
+        "katakana": "シンリーショウシーハオレーマ",
+        "jp": null
+      },
       "wordClip": "/clips/007-28-w.mp3",
-      "exampleClip": null
+      "exampleClip": "/clips/007-28-e.mp3"
     },
     {
       "id": "007-29",
@@ -2519,7 +2524,7 @@
       "hanzi": "下班",
       "pinyin": "xià bān",
       "katakana": "シアバン",
-      "meaning": "体験する、仕事が終わる",
+      "meaning": "退勤する・仕事が終わる",
       "example": {
         "hanzi": "每天六点下班",
         "pinyin": "měi tiān liù diǎn xià bān",
@@ -3487,7 +3492,7 @@
       "hanzi": "胖",
       "pinyin": "pàng",
       "katakana": "パン",
-      "meaning": "太っている、超える",
+      "meaning": "太っている",
       "example": {
         "hanzi": "他很胖",
         "pinyin": "tā hěn pàng",
@@ -3615,7 +3620,7 @@
       "hanzi": "难看",
       "pinyin": "nán kàn",
       "katakana": "ナンカン",
-      "meaning": "見栄えが悪い 味噌もない",
+      "meaning": "みっともない・見苦しい",
       "example": {
         "hanzi": "他这身打扮真难看",
         "pinyin": "tā zhè shēn dǎ bàn zhēn nán kàn",
@@ -3843,7 +3848,7 @@
       "hanzi": "懒",
       "pinyin": "lǎn",
       "katakana": "ラン",
-      "meaning": "物腐である、武将である",
+      "meaning": "無精である・怠け者だ（ものぐさ）",
       "example": {
         "hanzi": "这个人很懒",
         "pinyin": "zhè ge rén hěn lǎn",
@@ -4763,20 +4768,6 @@
       "exampleClip": null
     },
     {
-      "id": "024-10",
-      "section": "024",
-      "group": "副詞",
-      "subgroup": null,
-      "source": "2 程度を表す",
-      "hanzi": "少々",
-      "pinyin": "shǎo shǎo",
-      "katakana": "シャオシャオ",
-      "meaning": "どうも",
-      "example": null,
-      "wordClip": "/clips/024-10-w.mp3",
-      "exampleClip": null
-    },
-    {
       "id": "024-11",
       "section": "024",
       "group": "副詞",
@@ -5088,7 +5079,7 @@
       "hanzi": "杯",
       "pinyin": "bēi",
       "katakana": "ベイ",
-      "meaning": "カップに入っているもの、一杯カフェ",
+      "meaning": "杯（カップに入った飲み物を数える量詞）",
       "example": null,
       "wordClip": "/clips/027-05-w.mp3",
       "exampleClip": null
@@ -5151,6 +5142,25 @@
       "exampleClip": "/clips/027-08-e.mp3"
     },
     {
+      "id": "027-09",
+      "section": "027",
+      "group": "文法語",
+      "subgroup": null,
+      "source": "量詞",
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "katakana": "ジャン",
+      "meaning": "枚（紙・切符など平らな物を数える量詞）",
+      "example": {
+        "hanzi": "两张票",
+        "pinyin": "liǎng zhāng piào",
+        "katakana": "リアンジャンピアオ",
+        "jp": null
+      },
+      "wordClip": "/clips/027-09-w.mp3",
+      "exampleClip": "/clips/027-09-e.mp3"
+    },
+    {
       "id": "027-10",
       "section": "027",
       "group": "文法語",
@@ -5194,13 +5204,18 @@
       "group": "文法語",
       "subgroup": null,
       "source": "量詞",
-      "hanzi": "革",
-      "pinyin": "gé",
-      "katakana": "ゲー",
-      "meaning": "傘、椅子、扇子など",
-      "example": null,
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "katakana": "バ",
+      "meaning": "本（傘・椅子など柄のある物を数える量詞）",
+      "example": {
+        "hanzi": "一把雨伞",
+        "pinyin": "yì bǎ yǔ sǎn",
+        "katakana": "イーバユーサン",
+        "jp": null
+      },
       "wordClip": "/clips/027-12-w.mp3",
-      "exampleClip": null
+      "exampleClip": "/clips/027-12-e.mp3"
     },
     {
       "id": "027-13",
@@ -5211,7 +5226,7 @@
       "hanzi": "辆",
       "pinyin": "liàng",
       "katakana": "リアン",
-      "meaning": "車などの乗り物",
+      "meaning": "台（車を数える量詞）",
       "example": {
         "hanzi": "一辆汽车",
         "pinyin": "yí liàng qì chē",
@@ -5249,7 +5264,7 @@
       "hanzi": "碗",
       "pinyin": "wǎn",
       "katakana": "ワン",
-      "meaning": "に盛ったもの",
+      "meaning": "杯（お椀に盛った物を数える量詞）",
       "example": {
         "hanzi": "三碗米饭",
         "pinyin": "sān wǎn mǐ fàn",
@@ -5284,13 +5299,18 @@
       "group": "文法語",
       "subgroup": null,
       "source": "量詞",
-      "hanzi": "快",
+      "hanzi": "块",
       "pinyin": "kuài",
       "katakana": "クアイ",
-      "meaning": "石鹸、時計、肉など塊のもの",
-      "example": null,
+      "meaning": "個（石けん・肉など塊状の物を数える量詞）",
+      "example": {
+        "hanzi": "一块肉",
+        "pinyin": "yí kuài ròu",
+        "katakana": "イークアイロウ",
+        "jp": null
+      },
       "wordClip": "/clips/027-17-w.mp3",
-      "exampleClip": null
+      "exampleClip": "/clips/027-17-e.mp3"
     },
     {
       "id": "027-18",
@@ -5298,13 +5318,37 @@
       "group": "文法語",
       "subgroup": null,
       "source": "量詞",
-      "hanzi": "和",
+      "hanzi": "盒",
       "pinyin": "hé",
       "katakana": "ヘー",
-      "meaning": "飴、お菓子、マッチなど、箱に入っているもの",
-      "example": null,
+      "meaning": "箱（飴・マッチなど箱入りの物を数える量詞）",
+      "example": {
+        "hanzi": "一盒点心",
+        "pinyin": "yì hé diǎn xīn",
+        "katakana": "イーヘーディエンシン",
+        "jp": null
+      },
       "wordClip": "/clips/027-18-w.mp3",
-      "exampleClip": null
+      "exampleClip": "/clips/027-18-e.mp3"
+    },
+    {
+      "id": "027-19",
+      "section": "027",
+      "group": "文法語",
+      "subgroup": null,
+      "source": "量詞",
+      "hanzi": "顿",
+      "pinyin": "dùn",
+      "katakana": "ドゥン",
+      "meaning": "回（食事・叱責などの回数を数える量詞）",
+      "example": {
+        "hanzi": "三顿饭",
+        "pinyin": "sān dùn fàn",
+        "katakana": "サンドゥンファン",
+        "jp": null
+      },
+      "wordClip": "/clips/027-19-w.mp3",
+      "exampleClip": "/clips/027-19-e.mp3"
     },
     {
       "id": "027-20",
@@ -5971,7 +6015,7 @@
       "exampleClip": null
     },
     {
-      "id": "031-05",
+      "id": "031-06",
       "section": "031",
       "group": "文法語",
       "subgroup": null,
@@ -5979,9 +6023,9 @@
       "hanzi": "何々",
       "pinyin": "hé hé",
       "katakana": "ヘーヘー",
-      "meaning": "さえ、あれば何々",
+      "meaning": "さえ、すれば何々",
       "example": null,
-      "wordClip": "/clips/031-05-w.mp3",
+      "wordClip": "/clips/031-06-w.mp3",
       "exampleClip": null
     },
     {
@@ -6544,10 +6588,10 @@
       "group": "名詞",
       "subgroup": "仕事",
       "source": "通信",
-      "hanzi": "予算",
-      "pinyin": "yǔ suàn",
-      "katakana": "ユースアン",
-      "meaning": "メールボックス",
+      "hanzi": "邮箱",
+      "pinyin": "yóu xiāng",
+      "katakana": "ヨウシアン",
+      "meaning": "メールボックス・郵便受け",
       "example": null,
       "wordClip": "/clips/072-05-w.mp3",
       "exampleClip": null
